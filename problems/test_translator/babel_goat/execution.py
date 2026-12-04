@@ -56,6 +56,9 @@ def run_tests(solution_path, tests_dir, language, timeout=30.0, tolerance=0.0):
             if node is None:
                 return error_result(ids)
             command = [node, "--no-warnings", "--experimental-vm-modules", str(tester)]
+        if cases.sources is not None:
+            from .dynamic import run_program
+            return run_program(command, solution, cases, timeout, tolerance)
         with tempfile.TemporaryDirectory(prefix="babel-goat-") as temporary:
             result_path = Path(temporary) / "result.json"
             command.extend([str(solution), str(result_path)])

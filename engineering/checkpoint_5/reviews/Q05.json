@@ -1,0 +1,16 @@
+{
+  "question_id": "Q05",
+  "question_sha256": "62e1538822db55a634dc1bd9ad72fd987d9a76b85d0ab4e3ff39778bcd72f347",
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "independent_reasoning": "The persistent runtime uses one elapsed deadline and marks interrupted requests and later knowable groups failed. Real death and timeout tests preserve prior pass outcomes. Fixture loops retain the 10000-step operational limit. Parent primitive cost, large retained object graphs, detached children and unavailable future mutation-driven iteration counts remain resource/coverage limitations; no universal sandbox or exhaustive bound is claimed.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "raw/suite_boundary_001.stdout",
+    "raw/suite_review_fixed.stdout",
+    "helper_review/probe_output.jsonl",
+    "helper_review/review.md",
+    "sensors/python_final.stdout",
+    "release_review.md"
+  ],
+  "disposition": "Demonstrated defects corrected; retain precisely scoped unresolved interpretation/capability limits."
+}

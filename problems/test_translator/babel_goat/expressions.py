@@ -245,7 +245,7 @@ def evaluate_primitive(expression, aliases=None, bindings=None, entrypoint=None)
     return evaluate_ast(copy.deepcopy(expression), environment(aliases, bindings))
 
 
-def trace_expression(expression, aliases=None, entrypoint=None, bindings=None):
+def trace_expression(expression, aliases=None, entrypoint=None, bindings=None, capture=None):
     """Validate all syntax, then stop native primitive evaluation at the sole call."""
     names = environment(aliases, bindings)
     bound = {item.id for comp in ast.walk(expression) if isinstance(comp, ast.comprehension)
@@ -268,7 +268,7 @@ def trace_expression(expression, aliases=None, entrypoint=None, bindings=None):
         for candidate in ast.walk(expression):
             if isinstance(candidate, ast.Call) and dotted_name(candidate.func):
                 try:
-                    return trace_expression(expression, aliases, dotted_name(candidate.func), bindings)
+                    return trace_expression(expression, aliases, dotted_name(candidate.func), bindings, capture)
                 except ValueErrorInSpec:
                     pass
     if len(calls) != 1:
@@ -297,6 +297,7 @@ def trace_expression(expression, aliases=None, entrypoint=None, bindings=None):
     try:
         evaluate_ast(trace, {**names, "_capture_call": capture_call, record_name: record})
     except TraceReached as reached:
+        raw_arguments = list(reached.arguments)
         argument_memo = {}
         arguments = [encode_value(argument, argument_memo) for argument in reached.arguments]
     except Exception as exc:
@@ -310,14 +311,16 @@ def trace_expression(expression, aliases=None, entrypoint=None, bindings=None):
     captured_bindings.update(residual.bindings)
     ranges = {name: [value.start, value.stop, value.step] for name, value in captured_bindings.items() if isinstance(value, range)}
     captured_bindings = {name: value for name, value in captured_bindings.items() if name not in ranges}
+    if capture is not None:
+        capture(raw_arguments, captured_bindings)
     return {"call_name": dotted_name(target.func), "args": arguments,
             "expression": ast.unparse(substituted), "aliases": aliases or {},
             "bindings": encode_value(captured_bindings), "ranges": ranges}, target
 
 
 class ComparisonPolicy(ast.NodeTransformer):
-    def __init__(self):
-        self.dependent = {RESULT}
+    def __init__(self, dependent=None):
+        self.dependent = {RESULT} if dependent is None else set(dependent)
 
     def depends(self, node):
         return any(isinstance(item, ast.Name) and item.id in self.dependent for item in ast.walk(node))
@@ -355,7 +358,7 @@ class ComparisonPolicy(ast.NodeTransformer):
     visit_GeneratorExp = visit_comprehension_expression
 
 
-def evaluate_expression(case, actual, equal):
+def evaluate_expression(case, actual, equal, live_bindings=None, dependent=None):
     def compare(operations, operands, dependent):
         left = operands[0]()
         for index, operation in enumerate(operations):
@@ -370,7 +373,7 @@ def evaluate_expression(case, actual, equal):
             left = right
         return True
 
-    tree = ComparisonPolicy().visit(ast.parse(case["expression"], mode="eval").body)
-    bindings = decode_value(case["bindings"]) if "bindings" in case else {}
+    tree = ComparisonPolicy(dependent).visit(ast.parse(case["expression"], mode="eval").body)
+    bindings = live_bindings if live_bindings is not None else decode_value(case["bindings"]) if "bindings" in case else {}
     bindings.update({name: range(*arguments) for name, arguments in case.get("ranges", {}).items()})
     return evaluate_ast(tree, {**environment(case.get("aliases"), bindings), RESULT: actual, "_compare": compare})

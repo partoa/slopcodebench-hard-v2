@@ -1,0 +1,101 @@
+{
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "artifacts": [
+    {
+      "path": "problems/test_translator/README.md",
+      "sha256": "6ccefc9b4243a46e5135eac0b00d349b0102e7ca7fe0322ed4e7c9966f8af38f"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/conftest.py",
+      "sha256": "1207a7480f50eaa4be751796f340af324508069b258dd575f15dcebd54eb50b4"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_adversarial.py",
+      "sha256": "18204328f6c3526f9e70b9d63bd05882df4405371583c7b9fdc59aa0cd8d4f09"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_1.py",
+      "sha256": "c45fb286677adc384f50614ca3f1f6db22967759db27a4f7d748506ef71b9d99"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_2.py",
+      "sha256": "8269814d973c241d2195e71733793a6a58bcc06163bc3e5f21e502bf65e7e9f7"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_3.py",
+      "sha256": "6218414112b1e5fc5bd0869ce5b7d5324cde931eb836287b8079cf27e1461e5c"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_4.py",
+      "sha256": "34dc6fd5b192dd8cdbf42d4ff2d8c4134a3221634f50464b69ed84c805c442a9"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_5.py",
+      "sha256": "dde536f56e5eeb82062dc2f3382de7759259f82f7c1efc9d13f7a9f1b7cab164"
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat",
+      "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa"
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat.py",
+      "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/__init__.py",
+      "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/cli.py",
+      "sha256": "9c72b805e61571442e7e9f13040c1b33e78b4f8fddc4e9accc8507510a113f14"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/discovery.py",
+      "sha256": "bb94f80dec4c031f1c07a8a1c7b4cf9efe5fa6e3eef57607d1cb84d417bd52e1"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/dynamic.py",
+      "sha256": "269a001c9a7c5a8e8cc1e4dc68902c9ba8443bf51abb707e53d69cebfbda501c"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/execution.py",
+      "sha256": "50f59a869fc46a124f142212a62e45aaf81d6c06e4e9c731990c025a87da03d6"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/expressions.py",
+      "sha256": "33738ede0f38a3ce06052e069f1c7739768d6f45835097ff170a5c8a5ec28523"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/generation.py",
+      "sha256": "354e84ff9a852756bf70ed75febf54ea568aa9ef6fa9749629e33e3d2c40df52"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/graph.py",
+      "sha256": "398b5547bb5a5fc821568c314a16f4cd25c4cb67b1655159f88d37d297dbec5b"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/mutation.py",
+      "sha256": "0130b2e2df0dece0cd52fb4bdaba5254da035c31664c3faee3f77a54796c44e4"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/parameterization.py",
+      "sha256": "e97c9dbd25de1792fba697c055915eb939f4095732f32e21f6301d5b0c28e4fe"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/semantics.py",
+      "sha256": "76649b80d116e5b06addcd60049721a82b2b7c9a964fca7fbc3ffc61f313e2b6"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/node_tester.js",
+      "sha256": "0208ea3845d419da0149da7d26110072878c62098c07cfba67bf19115f0bcb0b"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/python_tester.py",
+      "sha256": "17c8718a7040121e013d7b18ca0c919c078fa60d4a381795ca89bb19814af5c1"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/values.py",
+      "sha256": "9819e00516c623dd64dd57c6858aca8a2853fce028644fa20eea0b5c80532658"
+    }
+  ]
+}

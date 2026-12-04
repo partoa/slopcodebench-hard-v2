@@ -90,11 +90,11 @@ def parse_legacy_assert(node, aliases=None):
     raise DiscoveryError("unsupported assertion form")
 
 
-def parse_assert(node, aliases=None, entrypoint=None, bindings=None):
+def parse_assert(node, aliases=None, entrypoint=None, bindings=None, capture=None):
     if node.msg is not None:
         raise DiscoveryError("assertion messages are outside the test grammar")
     original = ast.parse(ast.unparse(node), mode="exec").body[0]
-    traced, target = trace_expression(node.test, aliases, entrypoint, bindings)
+    traced, target = trace_expression(node.test, aliases, entrypoint, bindings, capture)
     try:
         legacy = parse_legacy_assert(original, aliases)
         if legacy["call_name"] == traced["call_name"]:
@@ -166,7 +166,7 @@ def parse_message(node, exception_name, aliases):
     raise DiscoveryError("unsupported exception message assertion")
 
 
-def parse_raise(node, aliases=None, entrypoint=None, bindings=None):
+def parse_raise(node, aliases=None, entrypoint=None, bindings=None, capture=None):
     valid = (len(node.body) == 2 and isinstance(node.body[0], ast.Expr)
              and isinstance(node.body[1], ast.Assert) and isinstance(node.body[1].test, ast.Constant)
              and node.body[1].test.value is False and node.body[1].msg is None
@@ -185,7 +185,7 @@ def parse_raise(node, aliases=None, entrypoint=None, bindings=None):
         messages = [parse_message(statement, handler.name, aliases) for statement in handler.body]
     expression = node.body[0].value
     direct = isinstance(expression, ast.Call) and callable_name_safe(expression.func)
-    traced, target = trace_expression(expression, aliases, entrypoint, bindings)
+    traced, target = trace_expression(expression, aliases, entrypoint, bindings, capture)
     case = {**traced, "op": "raises", "exception": {"types": types, "messages": messages}}
     if direct != traced["call_name"]:
         case["raise_expression"] = True
@@ -240,45 +240,105 @@ def collect_imports(statements, inherited):
     return aliases
 
 
+class DiscoveredCases(list):
+    """Cases plus validated source plans when stateful expansion is needed."""
+    sources = None
+    entrypoint = None
+
+
+def load_sources(tests_dir):
+    import fnmatch
+    root = Path(tests_dir)
+    if not root.is_dir():
+        raise DiscoveryError("tests directory does not exist")
+    sources = []
+    for path in sorted(root.rglob("*"), key=lambda value: value.relative_to(root).as_posix()):
+        if not path.is_file():
+            continue
+        relative = path.relative_to(root).as_posix()
+        if relative in {"tester.py", "tester.js", "tester.ts"}:
+            continue
+        if path.suffix != ".py":
+            if any(fnmatch.fnmatchcase(path.name, pattern) for pattern in
+                   ("test*.*", "*_test.*", "tests.*", "*_tests.*")):
+                raise DiscoveryError("non-Python test-like file: " + relative)
+            continue
+        source = path.read_text(encoding="utf-8")
+        sources.append({"path": relative, "tree": ast.parse(source, filename=relative),
+                        "comments": standalone_comments(source)})
+    return sources
+
+
+def source_callbacks(source, entrypoint, capture=None):
+    def parse_case(node, aliases, bindings):
+        try:
+            if isinstance(node, ast.Assert):
+                case = parse_assert(node, aliases, entrypoint, bindings, capture)
+            elif isinstance(node, ast.Try):
+                case = parse_raise(node, aliases, entrypoint, bindings, capture)
+            else:
+                case = {"op": "loop", "loop_passed": False}
+            case["streams"] = stream_expectations(node.lineno, source["comments"])
+            return case
+        except (DiscoveryError, ValueErrorInSpec) as error:
+            raise ParameterizationError(str(error)) from error
+
+    def collect_scope(statements, aliases):
+        try:
+            return collect_imports(statements, aliases)
+        except DiscoveryError as error:
+            raise ParameterizationError(str(error)) from error
+    return parse_case, collect_scope
+
+
+def assign_ids(found, relative):
+    origins = {}
+    for case in found:
+        node = case["_node"]
+        origins.setdefault(node.lineno, set()).add(node.col_offset)
+    for case in found:
+        node = case.pop("_node")
+        columns = sorted(origins[node.lineno])
+        case["id"] = relative + ":" + str(node.lineno)
+        if len(columns) > 1:
+            case["id"] += "#" + str(columns.index(node.col_offset))
+        case["id"] += "".join(":" + str(index) for index in case.pop("_indices"))
+    for case in found:
+        if "_members" in case:
+            case["members"] = [member["id"] for member in case.pop("_members")]
+    return found
+
+
 def discover(tests_dir, entrypoint=None):
     try:
-        source = (Path(tests_dir) / "tests.py").read_text(encoding="utf-8")
-        tree = ast.parse(source, filename="tests.py")
-        comments = standalone_comments(source)
-        def parse_case(node, aliases, bindings):
-            try:
-                if isinstance(node, ast.Assert):
-                    case = parse_assert(node, aliases, entrypoint, bindings)
-                elif isinstance(node, ast.Try):
-                    case = parse_raise(node, aliases, entrypoint, bindings)
-                else:
-                    case = {"op": "loop", "loop_passed": False}
-                case["streams"] = stream_expectations(node.lineno, comments)
-                return case
-            except (DiscoveryError, ValueErrorInSpec) as error:
-                raise ParameterizationError(str(error)) from error
-
-        def collect_scope(statements, aliases):
-            try:
-                return collect_imports(statements, aliases)
-            except DiscoveryError as error:
-                raise ParameterizationError(str(error)) from error
-
-        found = expand(tree, parse_case, collect_scope, entrypoint)
-        origins = {}
-        for case in found:
-            node = case["_node"]
-            origins.setdefault(node.lineno, set()).add(node.col_offset)
-        for case in found:
-            node = case.pop("_node")
-            columns = sorted(origins[node.lineno])
-            case["id"] = "tests.py:" + str(node.lineno)
-            if len(columns) > 1:
-                case["id"] += "#" + str(columns.index(node.col_offset))
-            case["id"] += "".join(":" + str(index) for index in case.pop("_indices"))
-        for case in found:
-            if "_members" in case:
-                case["members"] = [member["id"] for member in case.pop("_members")]
+        from .mutation import MutationExpander, groups_in, infer_mutation_entrypoint, root_call, structural_statements
+        sources = load_sources(tests_dir)
+        inferred = infer_mutation_entrypoint(sources, entrypoint)
+        mutable = inferred and any(root_call(node, inferred) is not None
+                                   for source in sources for node in structural_statements(source["tree"].body))
+        found = DiscoveredCases()
+        if mutable:
+            for source in sources:
+                source["groups"] = groups_in(source["tree"], inferred)
+                for node in structural_statements(source["tree"].body):
+                    if isinstance(node, (ast.Assert, ast.Try, ast.For, ast.While)) or id(node) in source["groups"]:
+                        stream_expectations(node.lineno, source["comments"])
+            found.sources, found.entrypoint = sources, inferred
+        for source in sources:
+            parse_case, collect_scope = source_callbacks(source, inferred if mutable else entrypoint)
+            if mutable:
+                expander = MutationExpander(parse_case, collect_scope, inferred, source["groups"])
+                try:
+                    expander.block(source["tree"].body, {}, {})
+                except (TypeError, ValueError, ArithmeticError, KeyError, IndexError, AttributeError):
+                    # The return of an unexecuted call may be required by a later fixture.
+                    pass
+                cases = expander.cases
+            else:
+                cases = expand(source["tree"], parse_case, collect_scope, entrypoint)
+            found.extend(assign_ids(cases, source["path"]))
+        if not found:
+            raise DiscoveryError("no tests discovered recursively")
         if entrypoint is not None:
             validate_binding(found, entrypoint)
         return found

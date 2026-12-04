@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 5,
+  "benchmark_source_sha": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "requirement_blob_sha": "778101578c287556c5d0b4aa9dba57390011bede",
+  "requirement_sha256": "3540b97ce2f3b73b36457c5301d43bd9b53f58f6fc7a26d67166f0d08d3bb6ae",
+  "prior_implementation_sha": "f0a8a02e3a7dc0f57af42e00ae050b42da6a55a1",
+  "implementation_sha": "sha256:cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "implementation_git_commit": "PENDING_COORDINATOR_PUBLICATION",
+  "tool_version": {
+    "maintenance_sensor": "1.0",
+    "unchanged_identity_reference": "method_versions.json"
+  },
+  "repertoire_version": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "execution": {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "problems/test_translator/authored_tests",
+      "-q",
+      "--basetemp",
+      "engineering/tmp/cp5_final",
+      "--junitxml",
+      "engineering/checkpoint_5/raw/suite_final.junit.xml"
+    ],
+    "cwd": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+    "timeout_seconds": 240.0,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_path": "engineering/checkpoint_5/raw/suite_final.stdout",
+    "stderr_path": "engineering/checkpoint_5/raw/suite_final.stderr",
+    "environment": {
+      "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+      "TMPDIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/tmp",
+      "PYTHONPATH": null,
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "ARMC_EVIDENCE_DIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/checkpoint_5/raw/final",
+      "LC_ALL": "C.UTF-8",
+      "TZ": "UTC"
+    },
+    "tests": "492 passed",
+    "scope": "local real CLI/runtimes, authored specs only"
+  },
+  "measurement": {
+    "source_files_scanned": 15,
+    "parse_failures": 0,
+    "complexity_max": 39,
+    "high_complexity_mass": 2930.873962543711,
+    "concentration": 0.6880212472731024,
+    "changed_responsibilities": [
+      "recursive source classification/relative IDs",
+      "static mutation adjacency and variable relations",
+      "persistent real-runtime requests and live fixture state",
+      "shared graph identity synchronization",
+      "shared invocation stream aggregation"
+    ],
+    "dependency_changes": [],
+    "coordinated_edit_sites": [
+      "problems/test_translator/README.md",
+      "problems/test_translator/authored_tests/test_checkpoint_5.py",
+      "problems/test_translator/babel_goat/discovery.py",
+      "problems/test_translator/babel_goat/dynamic.py",
+      "problems/test_translator/babel_goat/execution.py",
+      "problems/test_translator/babel_goat/expressions.py",
+      "problems/test_translator/babel_goat/generation.py",
+      "problems/test_translator/babel_goat/graph.py",
+      "problems/test_translator/babel_goat/mutation.py",
+      "problems/test_translator/babel_goat/parameterization.py",
+      "problems/test_translator/babel_goat/semantics.py",
+      "problems/test_translator/babel_goat/templates/node_tester.js",
+      "problems/test_translator/babel_goat/templates/python_tester.py"
+    ],
+    "rework": "Three demonstrated defects corrected: builtin-shaped fixture eligibility, ordinary-call state synchronization, and Node dictionary key-shape conversion. Stream validation retained at generation boundary. Raw pre-fix evidence preserved.",
+    "limitations": [
+      "Python named functions only; module execution and lambda bodies are not profiled.",
+      "CC is the documented AST decision proxy, not exact scb-check compatibility.",
+      "Calls are lexical sites, not resolved dependencies or runtime execution counts.",
+      "Repeated syntax does not establish stable values, purity, reachability or safe reuse.",
+      "Comparison matches file and qualified name; renames/moves appear as removals/additions.",
+      "Duplicate qualified names use source-order ordinals; their cross-version identity is uncertain.",
+      "No maintenance effort, domain necessity, semantic coupling or defect is inferred.",
+      "Node implementation excluded; expanded source scope makes aggregate deltas incomparable; no maintenance trial performed."
+    ]
+  },
+  "skills": {
+    "considered": [
+      "Inherited eight core axes and applicable source/path/lifecycle/temporal/type/error/migration/integration methods",
+      "data-and-relational-constraints"
+    ],
+    "applied": [
+      "Per-obligation crosswalk and current contract inventory",
+      "Free-name/assignment relation model and contrary controls",
+      "Stateful native/real-runtime probes and source-order graph synchronization",
+      "Bounded isolated helper review",
+      "Current regression, source identity and scope-aware sensors"
+    ],
+    "revised": [],
+    "retired": [],
+    "negative_transfer": [
+      "Helper-name classification was initially reused as fixture eligibility without respecting source bindings; corrected using direct-variable counterexamples."
+    ]
+  },
+  "freeze": {
+    "official_policy": "NOT_RUN / sealed",
+    "supplemental_regression": "PASS",
+    "tool_tests": "PASS (35)",
+    "source_verified": true,
+    "limitations": [
+      "Conformance is representative local authored evidence. Official evaluator tests, scores, observational findings and future specifications remain sealed and were not inputs.",
+      "Each mutation assertion retains its line ID. Grouping consumes consecutive no-call assertions, then permits a later ordinary call assertion. Argument-expression free names and unpacked targets are accepted eligibility interpretations; alias-only references are rejected unless the alias was passed or assigned.",
+      "Root tester.py/tester.js/tester.ts are reserved artifacts excluded from recursive source classification. Files use isolated fixture scopes and lexical relative-path ordering. Nested loop #ordinal/colon suffix composition, filesystem symlinks and uncommon filename conventions are not exhaustively prescribed or verified.",
+      "Mutation-dependent while counts and return-dependent future iteration counts cannot be fully forecast before the solution runs. If the solution hard-exits/times out before revealing the controlling state, exact unseen occurrence IDs are unavailable; fixed known pending IDs are covered by authored failure controls.",
+      "Mutation programs synchronize tested standard-container graphs, including mixed ordinary calls and returned aliases. Node dictionaries promoted from plain objects to Map retain typed keys, but a solution holding the former host object cannot rely on universal identity through that representation change. Arbitrary custom objects, immutable-container cycles and universal cross-language type identity remain unestablished.",
+      "Pure ordinary-assertion programs retain inherited snapshot expansion. Primitive evaluation and retained graph size are not fully resource-bounded. The 10000-step loop budget is operational, not a released threshold; detached subprocess descendants and arbitrary native/background stream writers remain outside established control.",
+      "Inherited absolute-default tolerance, structural equality, nominal cross-language exceptions and native Node arithmetic interpretations remain. New mutation programs require regenerated artifacts; complete historical-artifact interoperability and standalone execution of mutation forecasts are not claimed.",
+      "The Python sensor scans 15 explicit files and excludes Node. Scope grows by three modules, making aggregate checkpoint comparisons incomparable. Branch/call metrics do not prove alias correctness, runtime cost, semantic completeness or maintenance improvement.",
+      "MAINTENANCE_TRACKING.md remains absent from the authorized baseline; supplied self-contained procedures and restored companions were reused without inventing content. All original skills/tools remain unchanged; no transferable technique or maintenance gain is claimed.",
+      "Publication and a verified checkpoint-5 destination commit remain coordinator-owned and pending at local freeze."
+    ]
+  },
+  "declared_scoring_policy": {
+    "source": "release/config.yaml",
+    "numeric_score": "NOT_RUN; no formula inferred"
+  },
+  "isolation": {
+    "no_unexpected_exposure": true,
+    "helper": "Same clean continuing helper; stopped before freeze",
+    "future_specs": "unopened",
+    "official_tests_results": "unopened"
+  }
+}

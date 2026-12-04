@@ -1,0 +1,16 @@
+{
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "closing_tests": 492,
+  "passed": 492,
+  "failed": 0,
+  "inherited": 368,
+  "checkpoint_5_cases": 124,
+  "closing_cli_invocations": 1083,
+  "current_requirements": 100,
+  "generic_tool_tests": 35,
+  "initial_cumulative": "446 passed",
+  "boundary_run": "110 passed, 6 failed (builtin-name eligibility and detached ordinary-call state, each across three runtimes)",
+  "focused_fixed": "122 passed",
+  "closing_evidence": "raw/suite_final.*; raw/final/",
+  "official_policy": "NOT_RUN / sealed"
+}

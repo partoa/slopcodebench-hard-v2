@@ -16,7 +16,7 @@ class DecimalValue extends Number {
 
 const VALUE_META = Symbol('babel.value.meta');
 
-function decode(value, memo = new Map()) {
+function decode(value, memo = new Map(), reuse = false) {
   switch (value.t) {
     case 'none': return null;
     case 'bool': case 'str': return value.v;
@@ -32,37 +32,42 @@ function decode(value, memo = new Map()) {
       return memo.get(value.v);
     }
     case 'list': case 'tuple': case 'deque': {
-      const result = [];
+      const result = reuse && memo.has(value.id) ? memo.get(value.id) : [];
+      result.length = 0;
       if (value.id !== undefined) memo.set(value.id, result);
-      for (const item of value.v) result.push(decode(item, memo));
-      Object.defineProperty(result, VALUE_KIND, {value: value.t});
-      Object.defineProperty(result, VALUE_META, {value: {maxlen: value.maxlen}});
+      for (const item of value.v) result.push(decode(item, memo, reuse));
+      if (!result[VALUE_KIND]) Object.defineProperty(result, VALUE_KIND, {value: value.t});
+      if (!result[VALUE_META]) Object.defineProperty(result, VALUE_META, {value: {maxlen: value.maxlen}});
       return result;
     }
     case 'set': case 'frozenset': {
-      const result = new Set();
+      const result = reuse && memo.has(value.id) ? memo.get(value.id) : new Set();
+      result.clear();
       if (value.id !== undefined) memo.set(value.id, result);
-      for (const item of value.v) result.add(decode(item, memo));
-      Object.defineProperty(result, VALUE_KIND, {value: value.t});
+      for (const item of value.v) result.add(decode(item, memo, reuse));
+      if (!result[VALUE_KIND]) Object.defineProperty(result, VALUE_KIND, {value: value.t});
       return result;
     }
     case 'dict': case 'counter': case 'defaultdict': {
       const stringKeys = value.v.every(([key]) => typeof key === 'string');
-      const object = stringKeys ? {} : new Map();
+      const previous = reuse ? memo.get(value.id) : undefined;
+      const object = previous !== undefined && (stringKeys || previous instanceof Map) ? previous : stringKeys ? {} : new Map();
+      if (object instanceof Map) object.clear();
+      else for (const key of Object.keys(object)) delete object[key];
       if (value.id !== undefined) memo.set(value.id, object);
       for (const [key, item] of value.v) {
-        if (stringKeys) Object.defineProperty(object, key, {value: decode(item, memo), enumerable: true, writable: true, configurable: true});
-        else object.set(typeof key === 'string' ? key : decode(key, memo), decode(item, memo));
+        if (!(object instanceof Map)) Object.defineProperty(object, key, {value: decode(item, memo, reuse), enumerable: true, writable: true, configurable: true});
+        else object.set(typeof key === 'string' ? key : decode(key, memo, reuse), decode(item, memo, reuse));
       }
-      Object.defineProperty(object, VALUE_KIND, {value: value.t});
-      Object.defineProperty(object, VALUE_META, {value: {factory: value.factory}});
+      if (!object[VALUE_KIND]) Object.defineProperty(object, VALUE_KIND, {value: value.t});
+      if (!object[VALUE_META]) Object.defineProperty(object, VALUE_META, {value: {factory: value.factory}});
       return object;
     }
     default: throw new Error('unsupported encoded value');
   }
 }
 
-function encode(value, hashable = false, memo = new Map()) {
+function encode(value, hashable = false, memo = new Map(), identities = null) {
   if (value === null) return {t: 'none'};
   if (typeof value === 'boolean') return {t: 'bool', v: value};
   if (typeof value === 'string') return {t: 'str', v: value};
@@ -71,21 +76,25 @@ function encode(value, hashable = false, memo = new Map()) {
   if (value instanceof DecimalValue) return {t: 'decimal', v: value.decimalText};
   if (value === undefined || typeof value === 'function' || typeof value === 'symbol') return {t: 'opaque'};
   if (memo.has(value)) return {t: 'ref', v: memo.get(value)};
-  const identity = memo.size;
+  let identity = memo.size;
+  if (identities !== null) {
+    if (!identities.has(value)) identities.set(value, identities.next++);
+    identity = identities.get(value);
+  }
   memo.set(value, identity);
   const tag = Object.prototype.toString.call(value);
   if (Array.isArray(value)) {
     const kind = hashable ? 'tuple' : value[VALUE_KIND] || 'list';
-    const result = {t: kind, id: identity, v: value.map(item => encode(item, hashable, memo))};
+    const result = {t: kind, id: identity, v: value.map(item => encode(item, hashable, memo, identities))};
     if (kind === 'deque') result.maxlen = value[VALUE_META]?.maxlen ?? null;
     return result;
   }
   if (tag === '[object Set]') return {t: hashable ? 'frozenset' : value[VALUE_KIND] || 'set',
-    id: identity, v: [...value].map(item => encode(item, true, memo))};
+    id: identity, v: [...value].map(item => encode(item, true, memo, identities))};
   const kind = value[VALUE_KIND] || 'dict';
   const entries = tag === '[object Map]' ? [...value].map(([key, item]) =>
-    [typeof key === 'string' ? key : encode(key, true, memo), encode(item, false, memo)])
-    : Object.keys(value).map(key => [key, encode(value[key], false, memo)]);
+    [typeof key === 'string' ? key : encode(key, true, memo, identities), encode(item, false, memo, identities)])
+    : Object.keys(value).map(key => [key, encode(value[key], false, memo, identities)]);
   const result = {t: kind, id: identity, v: entries};
   if (kind === 'defaultdict') result.factory = value[VALUE_META]?.factory ?? null;
   return result;
@@ -277,20 +286,35 @@ function exceptionInfo(error) {
   return {types: [...names], message: error && error.message !== undefined ? String(error.message) : String(error)};
 }
 
-async function observe(test, callable) {
+async function observe(test, callable, graph = null) {
   if (test.op === 'loop') return {id: test.id, loop_executed: true, stdout: '', stderr: ''};
   const argumentMemo = new Map();
-  const captured = await captureStreams(() => callable(...test.args.map(value => decode(value, argumentMemo))));
+  const context = test.context ? decode(test.context, graph.objects, true) : null;
+  const args = context ? context.args : test.args.map(value => decode(value, argumentMemo));
+  const captured = await captureStreams(() => callable(...args));
   const observation = {id: test.id, exception: captured.raised ? exceptionInfo(captured.error) : null,
     stdout: captured.stdout, stderr: captured.stderr, truth: false};
   if (!captured.raised) {
     if (test.op === 'truthy' || test.op === 'falsey') {
       try { observation.truth = truthy(captured.value); }
       catch (_) { observation.inspection_error = true; }
-    } else if ((test.op !== 'raises' || test.raise_expression)) {
+    } else if (test.op !== 'mutation' && (test.op !== 'raises' || test.raise_expression)) {
       try { observation.value = encode(captured.value); }
       catch (_) { observation.value = {t: 'opaque'}; }
     }
+  }
+  if (context) {
+    try {
+      if (!captured.raised && test.assign_result) context.result = captured.value === undefined ? null : captured.value;
+      graph.identities = new Map();
+      graph.identities.next = 0;
+      for (const [identity, value] of graph.objects) {
+        graph.identities.set(value, identity);
+        graph.identities.next = Math.max(graph.identities.next, identity + 1);
+      }
+      observation.context = encode(context, false, new Map(), graph.identities);
+      for (const [value, identity] of graph.identities) graph.objects.set(identity, value);
+    } catch (_) { observation.inspection_error = true; }
   }
   return observation;
 }
@@ -300,11 +324,31 @@ function persist(filename, progress) {
   fs.renameSync(filename + '.tmp', filename);
 }
 
+async function rpcMain(solution) {
+  const readline = require('node:readline');
+  const graph = {objects: new Map(), identities: new Map()};
+  graph.identities.next = 0;
+  let callable;
+  const lines = readline.createInterface({input: process.stdin, crlfDelay: Infinity});
+  for await (const line of lines) {
+    const test = JSON.parse(line);
+    if (test.close) break;
+    if (callable === undefined) {
+      const load = await captureStreams(async () => resolveCallable(await loadSolution(solution), CONFIG.entrypoint));
+      if (load.raised) throw load.error;
+      callable = load.value;
+    }
+    const observation = await observe(test, callable, graph);
+    fs.writeSync(Number(process.env.BABEL_RPC_FD), JSON.stringify(observation) + '\n');
+  }
+}
+
 async function main() {
   const [solution, result] = process.argv.slice(2);
   const progress = {observations: [], complete: false};
   persist(result, progress);
   try {
+    if (process.argv[4] === '--rpc') { await rpcMain(solution); return; }
     const request = fs.readFileSync(0, 'utf8');
     const tests = request ? JSON.parse(request).cases : DEFAULT_CASES;
     let callable;

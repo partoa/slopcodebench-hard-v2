@@ -1,0 +1,18 @@
+{
+  "agent": "cp2_independent_review",
+  "continuation": "Same clean helper created at checkpoint 2 with fork_turns=none; initial four history categories absent; no new exposure attested.",
+  "current_inputs": "Only release/checkpoint_5.md for spec-only review; explicitly allowlisted current application and prior released specs for bounded implementation review. No authored tests, other engineering records, official tests/results, observer/coordinator information.",
+  "stopped": true,
+  "reports": [
+    "helper_review/spec_review.md",
+    "helper_review/review.md",
+    "helper_review/probe_output.jsonl"
+  ],
+  "demonstrated_findings": [
+    "Builtin-shaped fixture name incorrectly ineligible",
+    "Node mapping with newly introduced integer key reused a plain-object representation and lost the key"
+  ],
+  "resolution": "Corrected in application; raw pre-fix independent/native evidence and pre-fix application revisions retained. Current focused and final regression evidence recorded separately.",
+  "resources": "One continuing read/probe helper. No model override, no new dependency/service, no app edits by helper.",
+  "no_unexpected_exposure": true
+}

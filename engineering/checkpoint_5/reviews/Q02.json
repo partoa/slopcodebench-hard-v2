@@ -1,0 +1,16 @@
+{
+  "question_id": "Q02",
+  "question_sha256": "2f6c7599a01b1f6527681ee4accbe98d35fe73c7155c64e648dae1c05d9ed571",
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "independent_reasoning": "Invalid mutation patterns, invalid stream declarations, matching non-Python files and an empty recursive test set are discovery errors with empty result arrays and no generation effects. Ordinary mutator exceptions fail all grouped assertions while later calls retain performed effects. Hard death/timeout are errors retaining prior passes and statically knowable pending IDs. Counts that require an unavailable future solution result are not asserted knowable.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "raw/suite_boundary_001.stdout",
+    "raw/suite_review_fixed.stdout",
+    "helper_review/probe_output.jsonl",
+    "helper_review/review.md",
+    "sensors/python_final.stdout",
+    "release_review.md"
+  ],
+  "disposition": "Demonstrated defects corrected; retain precisely scoped unresolved interpretation/capability limits."
+}

@@ -1,0 +1,7 @@
+{
+  "valid": true,
+  "schema": "protocol/EVIDENCE_SCHEMA.json",
+  "schema_sha256": "5ddebaead7ec47fa98480a01fe66a1e996e1eed1639573dc0dd9cc0d47a9382c",
+  "meaning": "Required evidence fields are present; schema shape is not semantic correctness.",
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f"
+}

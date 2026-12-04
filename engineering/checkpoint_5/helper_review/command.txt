@@ -1,0 +1,1 @@
+PYTHONDONTWRITEBYTECODE=1 TMPDIR="$PWD/engineering/checkpoint_5/helper_review" python -B engineering/checkpoint_5/helper_review/probe.py > engineering/checkpoint_5/helper_review/probe_output.jsonl 2>&1

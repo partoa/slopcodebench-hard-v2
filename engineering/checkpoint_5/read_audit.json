@@ -1,0 +1,26 @@
+{
+  "checkpoint": 5,
+  "allowed_root": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+  "released_inputs": [
+    "release/ACTIVE.json",
+    "release/checkpoint_1.md",
+    "release/checkpoint_3.md",
+    "release/checkpoint_4.md",
+    "release/checkpoint_5.md"
+  ],
+  "inherited_release_2": "Previously read; reused through own frozen records, app and regressions.",
+  "protocol_and_method_retrieval": [
+    "protocol/REQUIREMENTS_GATE.md",
+    "protocol/RELEASE_AND_FREEZE.md",
+    "protocol/EVIDENCE_SCHEMA.json",
+    "skills/obligation-method-crosswalk/references/core-crosswalk.md",
+    "baseline/repertoire/skills/data-and-relational-constraints/SKILL.md"
+  ],
+  "other_reads": "Own current/earlier authored app and engineering records; immutable registered skill/tool files for hash verification; generic tool source/help/tests; authorized clean helper current reports; installed runtime identities.",
+  "future_specs_opened": false,
+  "official_tests_or_results_opened": false,
+  "account_history_or_personal_context_accessed": false,
+  "library_github_web_used": false,
+  "unexpected_exposure": false,
+  "method_tool_input_correction": "knowledge_audit rejected an unsupported stage:5 scope qualifier. Exact failure retained in raw/knowledge_plan_invalid_scope.* and revisions/knowledge_invalid_scope.json; corrected by removing unsupported qualifiers, without changing the tool."
+}

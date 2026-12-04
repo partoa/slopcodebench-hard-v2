@@ -19,6 +19,8 @@ DEFAULT_CASES = json.loads(__CASES_LITERAL__)
 
 __VALUE_CODEC_SOURCE__
 
+__GRAPH_CODEC_SOURCE__
+
 
 @contextmanager
 def capture_streams():
@@ -99,14 +101,16 @@ def resolve_callable(module, name):
     raise ValueError("no callable found for entrypoint " + name)
 
 
-def observe(case, function):
+def observe(case, function, graph=None):
     if case["op"] == "loop":
         return {"id": case["id"], "loop_executed": True, "stdout": "", "stderr": ""}
     observation = {"id": case["id"], "exception": None, "truth": False}
     with capture_streams() as streams:
         try:
             argument_memo = {}
-            actual = function(*(decode_value(arg, argument_memo) for arg in case["args"]))
+            context = graph.decode(case["context"]) if "context" in case else None
+            arguments = context["args"] if context is not None else [decode_value(arg, argument_memo) for arg in case["args"]]
+            actual = function(*arguments)
             if inspect.isawaitable(actual):
                 actual = asyncio.run(actual)
         except Exception as error:
@@ -118,11 +122,18 @@ def observe(case, function):
                     observation["truth"] = bool(actual)
                 except Exception:
                     observation["inspection_error"] = True
-            elif case["op"] != "raises" or case.get("raise_expression"):
+            elif case["op"] != "mutation" and (case["op"] != "raises" or case.get("raise_expression")):
                 try:
                     observation["value"] = encode_value(actual)
                 except (ValueError, TypeError, RecursionError):
                     observation["value"] = {"t": "opaque"}
+        if context is not None:
+            try:
+                if observation['exception'] is None and case.get('assign_result'):
+                    context['result'] = actual
+                observation['context'] = graph.encode(context)
+            except (ValueError, TypeError, RecursionError):
+                observation['inspection_error'] = True
     observation.update(streams)
     return observation
 
@@ -133,12 +144,31 @@ def persist(path, progress):
     os.replace(temporary, path)
 
 
+def rpc_main(solution):
+    graph = GraphCodec()
+    descriptor = int(os.environ['BABEL_RPC_FD'])
+    function = None
+    with os.fdopen(descriptor, 'w', encoding='utf-8', buffering=1) as responses:
+        for line in sys.stdin:
+            case = json.loads(line)
+            if case.get('close'):
+                return 0
+            if function is None:
+                with capture_streams():
+                    function = resolve_callable(load_solution(solution), CONFIG['entrypoint'])
+            observation = observe(case, function, graph)
+            responses.write(json.dumps(observation) + '\n')
+    return 0
+
+
 def main():
     solution, result = sys.argv[1:3]
     result = Path(result)
     progress = {"observations": [], "complete": False}
     persist(result, progress)
     try:
+        if len(sys.argv) > 3 and sys.argv[3] == '--rpc':
+            return rpc_main(solution)
         request = sys.stdin.read()
         cases = json.loads(request)["cases"] if request else DEFAULT_CASES
         function = None

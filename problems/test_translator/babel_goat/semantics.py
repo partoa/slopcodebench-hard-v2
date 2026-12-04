@@ -107,6 +107,8 @@ def evaluate_case(case, observation, tolerance):
             return False
         error = observation.get("exception")
         operation = case["op"]
+        if operation == "mutation":
+            return observation.get("mutation_passed") is True
         if operation == "loop":
             return case["loop_passed"] is True and observation.get("loop_executed") is True
         policy = case.get("tolerance", {"abs": tolerance, "rel": 0.0, "strict": False})
@@ -123,6 +125,8 @@ def evaluate_case(case, observation, tolerance):
         if operation in ("truthy", "falsey"):
             truth = observation.get("truth")
             return truth is (operation == "truthy")
+        if operation == "expression" and "expression_passed" in observation:
+            return observation["expression_passed"] is True
         actual = decode_value(observation["value"])
         if operation == "expression":
             return bool(evaluate_expression(case, actual, equal_values))
@@ -156,8 +160,12 @@ def interpret_progress(cases, progress, tolerance):
         if case["op"] == "loop" and case["streams"]:
             members = [observed_by_id.get(member) for member in case["members"]]
             observation = {**observation, "inspection_error": any(member is None for member in members)}
+            unique = {}
+            for member in members:
+                if member is not None:
+                    unique.setdefault(member.get("invocation_id", member["id"]), member)
             for stream in ("stdout", "stderr"):
-                observation[stream] = "".join(member.get(stream, "") for member in members if member is not None)
+                observation[stream] = "".join(member.get(stream, "") for member in unique.values())
         passed = evaluate_case(case, observation, tolerance)
         result["passed" if passed else "failed"].append(identity)
     return result

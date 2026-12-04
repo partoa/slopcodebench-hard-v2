@@ -22,8 +22,9 @@ def generate(tests_dir, entrypoint, language):
     cases_json = json.dumps(cases, ensure_ascii=True, separators=(",", ":"))
     substitutions = {"CONFIG_JSON": config_json, "CONFIG_LITERAL": repr(config_json),
                      "CASES_LITERAL": repr(cases_json), "CASES_JSON": cases_json,
-                     "VALUE_CODEC_SOURCE": (Path(__file__).parent / "values.py").read_text(encoding="utf-8")}
-    source = re.sub(r"__(CONFIG_JSON|CONFIG_LITERAL|CASES_LITERAL|CASES_JSON|VALUE_CODEC_SOURCE)__",
+                     "VALUE_CODEC_SOURCE": (Path(__file__).parent / "values.py").read_text(encoding="utf-8"),
+                     "GRAPH_CODEC_SOURCE": (Path(__file__).parent / "graph.py").read_text(encoding="utf-8").replace("from .values import decode_value, encode_value", "")}
+    source = re.sub(r"__(CONFIG_JSON|CONFIG_LITERAL|CASES_LITERAL|CASES_JSON|VALUE_CODEC_SOURCE|GRAPH_CODEC_SOURCE)__",
                     lambda match: substitutions[match.group(1)], source)
     target = Path(tests_dir) / ("tester." + EXTENSIONS[language])
     temporary = None

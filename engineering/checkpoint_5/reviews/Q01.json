@@ -1,0 +1,16 @@
+{
+  "question_id": "Q01",
+  "question_sha256": "648c168987e0d56889a48b17ad0ce0b2cc95157d243fe3361d8af1412bf99b85",
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "independent_reasoning": "The new source relationships are defined by executable adjacency and lexical free-variable links, not the spelling of a builtin helper. Sequential groups and mixed ordinary calls must share actual state. Independent review and local controls corrected builtin-name filtering, detached ordinary arguments and Node numeric-key promotion. Nested paths and same-line identities are tested. Complex argument eligibility, host identity across Map promotion and arbitrary immutable/cyclic graphs remain scoped interpretations/limits.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "raw/suite_boundary_001.stdout",
+    "raw/suite_review_fixed.stdout",
+    "helper_review/probe_output.jsonl",
+    "helper_review/review.md",
+    "sensors/python_final.stdout",
+    "release_review.md"
+  ],
+  "disposition": "Demonstrated defects corrected; retain precisely scoped unresolved interpretation/capability limits."
+}

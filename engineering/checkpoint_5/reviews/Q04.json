@@ -1,0 +1,16 @@
+{
+  "question_id": "Q04",
+  "question_sha256": "8f0670385f93946243b7fcd3db9b58808d931cff35cba93e18a9142496d193c8",
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "independent_reasoning": "Several mutation assertions share one real call, so repeating observation streams per assertion must not repeat streams in a loop aggregate. An invocation identity deduplicates loop aggregation while individual raw stream comparisons remain exact. Per-call directives feed each group assertion; assertion directives override that stream. These are documented attribution interpretations; arbitrary native/asynchronous writers remain outside established capture coverage.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "raw/suite_boundary_001.stdout",
+    "raw/suite_review_fixed.stdout",
+    "helper_review/probe_output.jsonl",
+    "helper_review/review.md",
+    "sensors/python_final.stdout",
+    "release_review.md"
+  ],
+  "disposition": "Demonstrated defects corrected; retain precisely scoped unresolved interpretation/capability limits."
+}

@@ -1,0 +1,20 @@
+{
+  "unchanged_registry_reference": "engineering/checkpoint_1/method_versions.json",
+  "skill_registry_sha256": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "prior_retrieval_reference": "engineering/checkpoint_4/method_versions.json",
+  "additional_retrieved_applied_skills": [
+    {
+      "path": "baseline/repertoire/skills/data-and-relational-constraints/SKILL.md",
+      "sha256": "c6b5bb21d363a9db406309e9541102fa3c1d557b37fe1a57730b1abac099917e",
+      "actual_application": "Call/argument/assigned-name/assertion free-name relation inventory, shadowed-name contrary controls, sequential graph dependencies and key-shape review."
+    }
+  ],
+  "reread_companion": "skills/obligation-method-crosswalk/references/core-crosswalk.md",
+  "skill_changes": [],
+  "tool_changes": [],
+  "transfer_gain_claim": false,
+  "all_original_skill_and_tool_hashes_reverified": true,
+  "original_files_reverified": 48,
+  "negative_transfer_review": "Initial eligibility reused helper-name exclusion without accounting for fixture bindings. Independent and self-authored controls disproved that application. The supplied relational/contract methods already require source relationships; no method revision or transferable benefit is claimed.",
+  "missing_reference": "MAINTENANCE_TRACKING.md remains genuinely unavailable; prior disclosed self-contained procedures reused."
+}

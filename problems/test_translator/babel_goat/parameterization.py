@@ -32,6 +32,7 @@ class Expander:
         self.entrypoint = entrypoint
         self.cases = []
         self.steps = 0
+        self.groups = {}
 
     def value(self, expression, aliases, bindings):
         return evaluate_primitive(expression, aliases, bindings, self.entrypoint)
@@ -90,7 +91,16 @@ class Expander:
 
     def block(self, statements, aliases, bindings, indices=(), in_loop=False):
         aliases.update(self.collect_imports(statements, aliases))
+        skip = 0
         for node in statements:
+            if skip:
+                skip -= 1
+                continue
+            if id(node) in self.groups:
+                assertions, eligible = self.groups[id(node)]
+                self.mutation(node, assertions, eligible, aliases, bindings, indices)
+                skip = len(assertions)
+                continue
             if isinstance(node, (ast.Import, ast.ImportFrom, ast.Pass)):
                 continue
             if isinstance(node, ast.FunctionDef):
@@ -152,6 +162,7 @@ class Expander:
         except Exception as error:
             case['loop_passed'] = False
             case['evaluation_error'] = type(error).__name__ + ': ' + str(error)
+        case['iterations'] = count
         case['_members'] = [child for child in self.cases[children_start:] if child['op'] != 'loop']
 
 

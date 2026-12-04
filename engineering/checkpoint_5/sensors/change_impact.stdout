@@ -1,0 +1,638 @@
+{
+  "decision": "INVESTIGATE_IF_RELEVANT_NOT_AUTOMATIC_REFACTOR",
+  "input_evidence_sha256": [
+    {
+      "path": "engineering/checkpoint_4/sensors/python_freeze.stdout",
+      "sha256": "a205ea8d94afc237acb38048e6643749a7b0430262582b462e759a6335ecbfa0"
+    },
+    {
+      "path": "engineering/checkpoint_5/sensors/python_final.stdout",
+      "sha256": "08883acd2a7b1609a43009b27126c4f07633476c8b822421d5845724e6398090"
+    }
+  ],
+  "limits": [
+    "Static metrics are Python AST proxies, not the benchmark scorer.",
+    "A changed source cannot prove a maintenance improvement without a concrete task.",
+    "A matched task-family comparison is descriptive and may be confounded.",
+    "Parse failures, coverage changes and definition-identity uncertainty require review."
+  ],
+  "matched_work": {
+    "reason": "no comparable baseline task trial supplied",
+    "status": "NOT_MEASURED"
+  },
+  "overall_maintenance_conclusion": "UNESTABLISHED",
+  "schema_version": 1,
+  "structural": {
+    "after_label": "checkpoint-5-freeze",
+    "after_scope": {
+      "complete": true,
+      "files": [
+        {
+          "functions": 0,
+          "path": "babel_code_goat",
+          "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_code_goat.py",
+          "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_goat/__init__.py",
+          "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/cli.py",
+          "sha256": "9c72b805e61571442e7e9f13040c1b33e78b4f8fddc4e9accc8507510a113f14",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 23,
+          "path": "babel_goat/discovery.py",
+          "sha256": "bb94f80dec4c031f1c07a8a1c7b4cf9efe5fa6e3eef57607d1cb84d417bd52e1",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 13,
+          "path": "babel_goat/dynamic.py",
+          "sha256": "269a001c9a7c5a8e8cc1e4dc68902c9ba8443bf51abb707e53d69cebfbda501c",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/execution.py",
+          "sha256": "50f59a869fc46a124f142212a62e45aaf81d6c06e4e9c731990c025a87da03d6",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 30,
+          "path": "babel_goat/expressions.py",
+          "sha256": "33738ede0f38a3ce06052e069f1c7739768d6f45835097ff170a5c8a5ec28523",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/generation.py",
+          "sha256": "354e84ff9a852756bf70ed75febf54ea568aa9ef6fa9749629e33e3d2c40df52",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 6,
+          "path": "babel_goat/graph.py",
+          "sha256": "398b5547bb5a5fc821568c314a16f4cd25c4cb67b1655159f88d37d297dbec5b",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 17,
+          "path": "babel_goat/mutation.py",
+          "sha256": "0130b2e2df0dece0cd52fb4bdaba5254da035c31664c3faee3f77a54796c44e4",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 9,
+          "path": "babel_goat/parameterization.py",
+          "sha256": "e97c9dbd25de1792fba697c055915eb939f4095732f32e21f6301d5b0c28e4fe",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/semantics.py",
+          "sha256": "76649b80d116e5b06addcd60049721a82b2b7c9a964fca7fbc3ffc61f313e2b6",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 8,
+          "path": "babel_goat/templates/python_tester.py",
+          "sha256": "17c8718a7040121e013d7b18ca0c919c078fa60d4a381795ca89bb19814af5c1",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/values.py",
+          "sha256": "9819e00516c623dd64dd57c6858aca8a2853fce028644fa20eea0b5c80532658",
+          "status": "SCANNED"
+        }
+      ],
+      "requested_sources": [
+        "babel_code_goat",
+        "babel_code_goat.py",
+        "babel_goat/__init__.py",
+        "babel_goat/cli.py",
+        "babel_goat/discovery.py",
+        "babel_goat/dynamic.py",
+        "babel_goat/execution.py",
+        "babel_goat/expressions.py",
+        "babel_goat/generation.py",
+        "babel_goat/graph.py",
+        "babel_goat/mutation.py",
+        "babel_goat/parameterization.py",
+        "babel_goat/semantics.py",
+        "babel_goat/templates/python_tester.py",
+        "babel_goat/values.py"
+      ]
+    },
+    "after_summary": {
+      "functions": 129,
+      "high_cc_functions": 27,
+      "high_mass_fraction_proxy": 0.6880212472731024,
+      "high_mass_proxy": 2930.873962543711,
+      "max_cc_proxy": 39,
+      "threshold": 10,
+      "total_mass_proxy": 4259.859668810974
+    },
+    "before_label": "checkpoint-4-freeze",
+    "before_scope": {
+      "complete": true,
+      "files": [
+        {
+          "functions": 0,
+          "path": "babel_code_goat",
+          "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_code_goat.py",
+          "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_goat/__init__.py",
+          "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/cli.py",
+          "sha256": "9c72b805e61571442e7e9f13040c1b33e78b4f8fddc4e9accc8507510a113f14",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 20,
+          "path": "babel_goat/discovery.py",
+          "sha256": "2a9a47a3185572455e6c71137f7d3b1c3de50fcaff3b6f10405645c801c2ac14",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/execution.py",
+          "sha256": "15fe0feb74d1c8896ab4fc25936e103307a4bbe56b8a51d0b1b39524c53b7cbd",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 30,
+          "path": "babel_goat/expressions.py",
+          "sha256": "639afe8862ca5ed6ce249c63cab2f8abc11d85d3d71a8c841afb389b023905db",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/generation.py",
+          "sha256": "d75aed363c4461742de907ffaff01dc708153c7328d96e30c37ce5b878ed18b1",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 9,
+          "path": "babel_goat/parameterization.py",
+          "sha256": "011e596985fa6b16f076455c0a18193d276f4e515d1b82454ebd6c622b52e714",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/semantics.py",
+          "sha256": "abbb8309bb7baaa1b74fd6d6fb90ba2bcbfdd34fe5daee533e67bd7db6010f38",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/templates/python_tester.py",
+          "sha256": "9355e03df3322a73cc4876a8e2bf0bc2e17d0c97a6deb19cf8004d7f80328254",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/values.py",
+          "sha256": "9819e00516c623dd64dd57c6858aca8a2853fce028644fa20eea0b5c80532658",
+          "status": "SCANNED"
+        }
+      ],
+      "requested_sources": [
+        "babel_code_goat",
+        "babel_code_goat.py",
+        "babel_goat/__init__.py",
+        "babel_goat/cli.py",
+        "babel_goat/discovery.py",
+        "babel_goat/execution.py",
+        "babel_goat/expressions.py",
+        "babel_goat/generation.py",
+        "babel_goat/parameterization.py",
+        "babel_goat/semantics.py",
+        "babel_goat/templates/python_tester.py",
+        "babel_goat/values.py"
+      ]
+    },
+    "before_summary": {
+      "functions": 89,
+      "high_cc_functions": 23,
+      "high_mass_fraction_proxy": 0.7225637808475422,
+      "high_mass_proxy": 2140.087784289973,
+      "max_cc_proxy": 36,
+      "threshold": 10,
+      "total_mass_proxy": 2961.797755458659
+    },
+    "changed_or_unmatched_functions": [
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:assign_ids",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 6,
+          "code_lines": 9,
+          "mass_proxy": 45.20043417164874,
+          "max_control_nesting": 2
+        },
+        "id": "babel_goat/discovery.py:discover",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:discover.collect_scope",
+        "status": "REMOVED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:discover.parse_case",
+        "status": "REMOVED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:load_sources",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 0,
+          "mass_proxy": 0.0,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:parse_assert",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 0,
+          "mass_proxy": 0.0,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:parse_raise",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:source_callbacks",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:source_callbacks.collect_scope",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:source_callbacks.parse_case",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.capture",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.emit",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.loop",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.mutation",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.step",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:LiveExpander.transportable",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:RuntimeSession.__enter__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:RuntimeSession.__exit__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:RuntimeSession.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:RuntimeSession.request",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:RuntimeSession.start",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/dynamic.py:run_program",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 3,
+          "mass_proxy": 9.210299507505965,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/execution.py:run_tests",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 0,
+          "mass_proxy": 1.4142135623730951,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/expressions.py:ComparisonPolicy.__init__",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 0,
+          "mass_proxy": 2.23606797749979,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/expressions.py:evaluate_expression",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 3,
+          "mass_proxy": 14.831011667360485,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/expressions.py:trace_expression",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 1,
+          "mass_proxy": 0.27618230375147235,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/generation.py:generate",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:GraphCodec.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:GraphCodec.decode",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:GraphCodec.decode.restore",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:GraphCodec.encode",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:containers",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/graph.py:remap_wire",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:FreeNames.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:FreeNames.comprehension",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:FreeNames.visit_Name",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:MutationExpander.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:MutationExpander.emit",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:MutationExpander.loop",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:MutationExpander.mutation",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:assigned_names",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:free_names",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:groups_in",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:groups_in.block",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:infer_mutation_entrypoint",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:root_call",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:selected_calls",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:selected_names",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:structural_statements",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/mutation.py:validate_expression",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 1,
+          "mass_proxy": 0.19626156828141283,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/parameterization.py:Expander.__init__",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 2,
+          "code_lines": 9,
+          "mass_proxy": 23.32728954667948,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/parameterization.py:Expander.block",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 1,
+          "mass_proxy": 1.090962819704984,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/parameterization.py:Expander.loop",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 3,
+          "code_lines": 4,
+          "mass_proxy": 23.997685614817897,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/semantics.py:evaluate_case",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 4,
+          "mass_proxy": 13.3716151054212,
+          "max_control_nesting": 1
+        },
+        "id": "babel_goat/semantics.py:interpret_progress",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 2,
+          "code_lines": 2,
+          "mass_proxy": 10.871198016766712,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/templates/python_tester.py:main",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 7,
+          "code_lines": 9,
+          "mass_proxy": 50.40022144627247,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/templates/python_tester.py:observe",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/templates/python_tester.py:rpc_main",
+        "status": "ADDED"
+      }
+    ],
+    "complexity_is_maintainability": false,
+    "deltas": {
+      "functions": null,
+      "high_cc_functions": null,
+      "high_mass_fraction_proxy": null,
+      "high_mass_proxy": null,
+      "max_cc_proxy": null,
+      "total_mass_proxy": null
+    },
+    "function_identity_limit": "Exact file/qualified-name/source-order ordinal; renames, moves and duplicate-name reordering are unresolved.",
+    "ratio_dilution_candidate": false,
+    "status": "INCOMPARABLE_SCOPE_COVERAGE_OR_THRESHOLD"
+  },
+  "work": {
+    "data": null,
+    "status": "NOT_MEASURED"
+  }
+}

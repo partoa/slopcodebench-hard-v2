@@ -1,0 +1,1433 @@
+{
+  "checkpoint": 5,
+  "reused_method_versions": "engineering/checkpoint_4/method_versions.json",
+  "new_methods": [
+    "data-and-relational-constraints"
+  ],
+  "records": [
+    {
+      "obligation": "R01",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R01",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R02",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R02",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R03",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R03",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R04",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R04",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R05",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R05",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R06",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R06",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "stream_validation_review": "Mutation syntax validation checks stream directives before generation publication, independently of runtime expansion. Invalid-value and duplicate-directive no-effects controls pass."
+    },
+    {
+      "obligation": "R07",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R07",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R08",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R08",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R09",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R09",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R10",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R10",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R11",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R11",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R12",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R12",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "coverage_limit": "Known fixed-source pending IDs are retained after death/timeout. Future iteration counts determined by unavailable solution mutations/returns remain unknowable and are not claimed exhaustively."
+    },
+    {
+      "obligation": "R13",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R13",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R14",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R14",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R15",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R15",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R16",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R16",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R17",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R17",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R18",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R18",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R19",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R19",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R20",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R20",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R21",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R21",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R22",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R22",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R23",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R23",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R24",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R24",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "stream_validation_review": "Mutation syntax validation checks stream directives before generation publication, independently of runtime expansion. Invalid-value and duplicate-directive no-effects controls pass."
+    },
+    {
+      "obligation": "R25",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R25",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R26",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R26",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R27",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R27",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R28",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R28",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R29",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R29",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R30",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R30",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R31",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R31",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R32",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R32",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "state_transfer_review": "Ordinary calls between mutation groups initially used detached arguments; raw capture now shares their fixture graph and common residual evaluator. The independent numeric-key transition finding led to Map promotion in Node. Shared-state, return-alias, persistent target identity and key-shape controls pass; host identity across a representation promotion remains a disclosed limit."
+    },
+    {
+      "obligation": "R33",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R33",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R34",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R34",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R35",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R35",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R36",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R36",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R37",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R37",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R38",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R38",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R39",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R39",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "R40",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: R40",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C201",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C201",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "state_transfer_review": "Ordinary calls between mutation groups initially used detached arguments; raw capture now shares their fixture graph and common residual evaluator. The independent numeric-key transition finding led to Map promotion in Node. Shared-state, return-alias, persistent target identity and key-shape controls pass; host identity across a representation promotion remains a disclosed limit."
+    },
+    {
+      "obligation": "C202",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C202",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C203",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C203",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C204",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C204",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C205",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C205",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C206",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C206",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C207",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C207",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C208",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C208",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C209",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C209",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C210",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C210",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C211",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C211",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C212",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C212",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C213",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C213",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C214",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C214",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C215",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C215",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C216",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C216",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C217",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C217",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C218",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C218",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C301",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C301",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C302",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C302",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C303",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C303",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C304",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C304",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C305",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C305",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C306",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C306",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C307",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C307",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C308",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C308",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C309",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C309",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C310",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C310",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C401",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C401",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C402",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C402",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C403",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C403",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C404",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C404",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C405",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C405",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C406",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C406",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C407",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C407",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C408",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C408",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C409",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C409",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C410",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C410",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C411",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C411",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C412",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C412",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C413",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C413",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C414",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C414",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C415",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C415",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C416",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C416",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C417",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C417",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C418",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: C418",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D01",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D01",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D02",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D02",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D03",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D03",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D04",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D04",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D05",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D05",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D06",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D06",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D07",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D07",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D08",
+      "prior_core_axes_reference": "engineering/checkpoint_4/crosswalk.json :: D08",
+      "review": "Recheck under directory aggregation and mutation runtime dispatch. Keep prior pure-call semantics; reopen state-transfer, test identity, streams and error coverage where mutation groups interact.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C501",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Direct statement and assigned-return forms succeed; wrapped/augmented entrypoint calls fail discovery. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C502",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Missing or intervening executable statements reject before artifacts change; comments/blank lines are accepted. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "stream_validation_review": "Mutation syntax validation checks stream directives before generation publication, independently of runtime expansion. Invalid-value and duplicate-directive no-effects controls pass."
+    },
+    {
+      "obligation": "C503",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "An entrypoint call immediately after a mutation call rejects; ordinary call assertions may follow an already complete group. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C504",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Reject unrelated/constant/shadowed-name assertions; accept argument and assigned-return references. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "post_implementation_review": "The independent and local builtin-named-fixture counterexample disproved subtracting helper spellings without considering source bindings. Fixture binding names now remain eligible; comprehension-local shadowing and unrelated/alias-only references remain contrary controls."
+    },
+    {
+      "obligation": "C505",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "One invalid group in a recursive valid tree yields empty error lists and no generation effects. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C506",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Independent sort example and wrong/no-op mutators distinguish actual post-call state from pre-call snapshots. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C507",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "A stateful call counter with multiple grouped asserts proves one invocation per group. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C508",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Consecutive groups, primitive updates between groups, return-dependent later calls, and loops preserve shared state. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "state_transfer_review": "Ordinary calls between mutation groups initially used detached arguments; raw capture now shares their fixture graph and common residual evaluator. The independent numeric-key transition finding led to Map promotion in Node. Shared-state, return-alias, persistent target identity and key-shape controls pass; host identity across a representation promotion remains a disclosed limit.",
+      "coverage_limit": "Known fixed-source pending IDs are retained after death/timeout. Future iteration counts determined by unavailable solution mutations/returns remain unknowable and are not claimed exhaustively."
+    },
+    {
+      "obligation": "C509",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Nested plain filenames, duplicate basenames, and mixed normal/mutation files all execute. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C510",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Nested-only trees generate and run in every language. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C511",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Test test*.js, *_test.txt, tests.ts, *_tests.json at root/nested levels; unrelated assets are ignored. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C512",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Empty tree, fixtures-only .py and only reserved artifacts fail. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C513",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Exact IDs in nested Unicode/space paths and duplicate basenames. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "C514",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Checkpoint 5 explicitly authorizes this behavior; sequential state and one invocation are necessary realizations of the same released statements/assertions."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The CLI consumer needs a truthful partition for each assertion and loop, including stateful groups and recursive sources."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate prescribed constraints from interpretations: assertion IDs, lexical file order, direct/subscript argument references, generated artifact exclusions, and process death before unknown future loop counts."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use structural adjacency and free-name analysis for relational validity, lifecycle analysis for call/state/assert order, and path identity review for recursive discovery."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Discovery owns syntax and file classification; generated runtime owns real solution effects; parent owns primitive fixture state and common comparisons."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Directory loader supplies isolated file plans; mutation plans run through a persistent real runtime with graph identity synchronization and per-assert observations."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Mixed mutation asserts and ordinary asserts on one line have stable distinct IDs. Counter-controls must fail for the specific invalid relation or wrong solution, not merely exit nonzero."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review independent oracle notes and observed failures; preserve original evidence and reopen affected prior obligations only."
+        }
+      },
+      "conditional_methods": [
+        "data-and-relational-constraints",
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D09",
+      "authority": "Internal realization obligation for checkpoint 5",
+      "meaning": "Mutation groups invoke once, synchronize shared fixture identity, then evaluate all grouped assertions against that state in source order.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Required to realize current released mutation/directory contracts."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Call consumers and result consumers require consistent identity and ordering."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Record static forecast limits, graph type limits and process failure uncertainty."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Model ordered transitions and contrary controls before implementation."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Keep source validation, solution execution and reporting responsibilities explicit."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Mutation groups invoke once, synchronize shared fixture identity, then evaluate all grouped assertions against that state in source order."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Real CLI positive/negative and stateful graph tests plus bounded independent review."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Revise only when a current oracle/probe contradicts the claim."
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "post_implementation_review": "The independent and local builtin-named-fixture counterexample disproved subtracting helper spellings without considering source bindings. Fixture binding names now remain eligible; comprehension-local shadowing and unrelated/alias-only references remain contrary controls.",
+      "state_transfer_review": "Ordinary calls between mutation groups initially used detached arguments; raw capture now shares their fixture graph and common residual evaluator. The independent numeric-key transition finding led to Map promotion in Node. Shared-state, return-alias, persistent target identity and key-shape controls pass; host identity across a representation promotion remains a disclosed limit."
+    },
+    {
+      "obligation": "D10",
+      "authority": "Internal realization obligation for checkpoint 5",
+      "meaning": "Recursive source discovery excludes only root canonical tester artifacts so generation and test can coexist without broad asset exemptions.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Required to realize current released mutation/directory contracts."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Call consumers and result consumers require consistent identity and ordering."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Record static forecast limits, graph type limits and process failure uncertainty."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Model ordered transitions and contrary controls before implementation."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Keep source validation, solution execution and reporting responsibilities explicit."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Recursive source discovery excludes only root canonical tester artifacts so generation and test can coexist without broad asset exemptions."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Real CLI positive/negative and stateful graph tests plus bounded independent review."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Revise only when a current oracle/probe contradicts the claim."
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json"
+    },
+    {
+      "obligation": "D11",
+      "authority": "Internal realization obligation for checkpoint 5",
+      "meaning": "A runtime failure preserves already observed outcomes and marks all discoverable remaining occurrences failed; dynamically unknowable future occurrence counts are disclosed.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Required to realize current released mutation/directory contracts."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Call consumers and result consumers require consistent identity and ordering."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Record static forecast limits, graph type limits and process failure uncertainty."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Model ordered transitions and contrary controls before implementation."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Keep source validation, solution execution and reporting responsibilities explicit."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "A runtime failure preserves already observed outcomes and marks all discoverable remaining occurrences failed; dynamically unknowable future occurrence counts are disclosed."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Real CLI positive/negative and stateful graph tests plus bounded independent review."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Revise only when a current oracle/probe contradicts the claim."
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_5/raw/suite_final.junit.xml; engineering/checkpoint_5/requirement_evidence_index.json; helper_review_record.json; source_verification.json",
+      "coverage_limit": "Known fixed-source pending IDs are retained after death/timeout. Future iteration counts determined by unavailable solution mutations/returns remain unknowable and are not claimed exhaustively."
+    }
+  ],
+  "source_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f"
+}
