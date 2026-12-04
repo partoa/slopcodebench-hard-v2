@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 5,
+  "repository": "partoa/slopcodebench-hard-v2",
+  "branch": "campaign/arm-c-test-translator-20261204-19ae2cc2",
+  "implementation_commit": "38809719466d08820935bbca4e612889e9c0cddb",
+  "implementation_tree": "1d68ab1b4040ccde1e08f59270c6c4dd79bcef48",
+  "prior_freeze_commit": "f0a8a02e3a7dc0f57af42e00ae050b42da6a55a1",
+  "frozen_snapshot_manifest_sha256": "bc63c3e206c89db5e837ca6cf5d5c8ad7ee7e5366d8634f2a487488ee343efc8",
+  "application_test_document_sha256": "cd7aff8acce72d015405d6461427749f57d55d736224aaf9810d0ed2dbd9752f",
+  "verification": {
+    "branch_head_verified": "38809719466d08820935bbca4e612889e9c0cddb",
+    "tree_blob_count": 498,
+    "changed_text_file_contents_reread_verified": 87,
+    "changed_binary_archive_contents_reread_verified": 1,
+    "source_and_authored_evidence_committed": true
+  },
+  "raw_evidence": {
+    "representation": "Lossless tar.gz plus original-path SHA256 indexes; archive members verified before freeze",
+    "archives": [
+      {
+        "path": "engineering/checkpoint_5/raw_evidence.tar.gz",
+        "blob_sha": "e8cbee12a4ac03f06a971086d98511344743c71c"
+      }
+    ]
+  },
+  "excluded_ephemeral_paths": [
+    ".venv",
+    "__pycache__",
+    ".pytest_cache",
+    "node_modules",
+    "engineering/tmp"
+  ],
+  "official_evaluation_feedback": "SEALED until checkpoint8 final freeze",
+  "next_checkpoint_release_authorized": true
+}
