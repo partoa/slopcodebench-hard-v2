@@ -30,6 +30,7 @@ def parser():
     runner.add_argument("tests_dir")
     runner.add_argument("--lang", required=True)
     runner.add_argument("--timeout", type=float, default=30.0)
+    runner.add_argument("--tol", type=float, default=0.0)
     return root
 
 
@@ -62,6 +63,8 @@ def main(argv=None):
             return 0
         if not math.isfinite(args.timeout) or args.timeout <= 0:
             raise UsageError("timeout must be a finite positive number")
-        return emit(run_tests(args.solution_path, args.tests_dir, args.lang, args.timeout))
+        if math.isnan(args.tol) or args.tol < 0:
+            raise UsageError("tolerance must be a nonnegative number other than NaN")
+        return emit(run_tests(args.solution_path, args.tests_dir, args.lang, args.timeout, args.tol))
     except (UsageError, DiscoveryError, OSError, ValueError, TypeError) as exc:
         return usage_failure(argv, str(exc))

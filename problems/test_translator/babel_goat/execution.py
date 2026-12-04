@@ -8,6 +8,7 @@ import tempfile
 
 from .discovery import DiscoveryError, discover, validate_binding
 from .generation import EXTENSIONS, read_config
+from .semantics import interpret_progress
 
 
 def error_result(ids=()):
@@ -32,7 +33,7 @@ def reconcile(ids, progress, process_failed):
             "failed": [item for item in ids if item not in pass_set]}
 
 
-def run_tests(solution_path, tests_dir, language, timeout=30.0):
+def run_tests(solution_path, tests_dir, language, timeout=30.0, tolerance=0.0):
     try:
         cases = discover(tests_dir)
     except DiscoveryError:
@@ -70,6 +71,6 @@ def run_tests(solution_path, tests_dir, language, timeout=30.0):
                 progress = json.loads(result_path.read_text(encoding="utf-8"))
             except (OSError, ValueError):
                 progress = None
-            return reconcile(ids, progress, failed)
+            return reconcile(ids, interpret_progress(cases, progress, tolerance), failed)
     except (OSError, ValueError, TypeError, KeyError):
         return error_result(ids)

@@ -1,11 +1,14 @@
-"""Discover tests without executing tests.py or its function definitions."""
+"""Discover declarative Python tests without executing their source."""
 import ast
 from collections import Counter
+from decimal import Decimal
 import io
+import math
 from pathlib import Path
+import re
 import tokenize
 
-from .values import ValueErrorInSpec, encode_literal
+from .values import ValueErrorInSpec, encode_literal, expression_name, literal_value
 
 
 class DiscoveryError(ValueError):
@@ -20,44 +23,139 @@ def callable_name(node):
     raise DiscoveryError("test calls must name the entrypoint")
 
 
-def parse_call(node):
+def parse_call(node, aliases=None):
     if not isinstance(node, ast.Call):
         raise DiscoveryError("assertions must call the entrypoint")
     if node.keywords or any(isinstance(arg, ast.Starred) for arg in node.args):
-        raise DiscoveryError("only positional literal arguments are supported")
-    return {"call_name": callable_name(node.func),
-            "args": [encode_literal(arg) for arg in node.args]}
+        raise DiscoveryError("only positional value arguments are supported")
+    return {"call_name": callable_name(node.func), "args": [encode_literal(arg, aliases) for arg in node.args]}
 
 
-def parse_assert(node):
+def call_and_expected(left, right, aliases):
+    for candidate, expected in ((left, right), (right, left)):
+        try:
+            return {**parse_call(candidate, aliases), "expected": encode_literal(expected, aliases)}
+        except (DiscoveryError, ValueErrorInSpec):
+            pass
+    raise DiscoveryError("comparison needs one entrypoint call and one allowed value")
+
+
+def tolerance_value(node, aliases):
+    value = literal_value(node, aliases)
+    if not isinstance(value, (bool, int, float, Decimal)) or value < 0:
+        raise DiscoveryError("tolerance must be a nonnegative numeric value")
+    nan = value.is_nan() if isinstance(value, Decimal) else math.isnan(value) if isinstance(value, float) else False
+    if nan:
+        raise DiscoveryError("tolerance must not be NaN")
+    return encode_literal(node, aliases)
+
+
+def parse_isclose(node, aliases):
+    if len(node.args) != 2 or any(keyword.arg not in ("abs_tol", "rel_tol") for keyword in node.keywords):
+        raise DiscoveryError("isclose requires two values and abs_tol/rel_tol keywords")
+    policy = {"abs": {"t": "int", "v": "0"}, "rel": {"t": "float", "v": "1e-9"}, "strict": False, "kind": "isclose"}
+    for keyword in node.keywords:
+        policy["abs" if keyword.arg == "abs_tol" else "rel"] = tolerance_value(keyword.value, aliases)
+    return {**call_and_expected(*node.args, aliases), "op": "close", "tolerance": policy}
+
+
+def parse_assert(node, aliases=None):
     if node.msg is not None:
         raise DiscoveryError("assertion messages are outside the test grammar")
     expression = node.test
     if isinstance(expression, ast.Call):
-        return {**parse_call(expression), "op": "truthy"}
+        if expression_name(expression.func, aliases) == "math.isclose":
+            return parse_isclose(expression, aliases)
+        return {**parse_call(expression, aliases), "op": "truthy"}
     if isinstance(expression, ast.UnaryOp) and isinstance(expression.op, ast.Not):
-        return {**parse_call(expression.operand), "op": "falsey"}
-    if (isinstance(expression, ast.Compare) and len(expression.ops) == 1
-            and isinstance(expression.ops[0], (ast.Eq, ast.NotEq))):
-        return {**parse_call(expression.left),
-                "op": "eq" if isinstance(expression.ops[0], ast.Eq) else "ne",
-                "expected": encode_literal(expression.comparators[0])}
+        operand = expression.operand
+        if isinstance(operand, ast.Call) and expression_name(operand.func, aliases) == "math.isclose":
+            return {**parse_isclose(operand, aliases), "op": "not_close"}
+        return {**parse_call(operand, aliases), "op": "falsey"}
+    if isinstance(expression, ast.Compare) and len(expression.ops) == 1:
+        operation = expression.ops[0]
+        if isinstance(operation, (ast.Eq, ast.NotEq)):
+            return {**parse_call(expression.left, aliases), "op": "eq" if isinstance(operation, ast.Eq) else "ne",
+                    "expected": encode_literal(expression.comparators[0], aliases)}
+        left = expression.left
+        if (isinstance(operation, (ast.Lt, ast.LtE)) and isinstance(left, ast.Call)
+                and callable_name(left.func) == "abs" and len(left.args) == 1 and not left.keywords
+                and isinstance(left.args[0], ast.BinOp) and isinstance(left.args[0].op, ast.Sub)):
+            pair = left.args[0]
+            return {**call_and_expected(pair.left, pair.right, aliases), "op": "close",
+                    "tolerance": {"abs": tolerance_value(expression.comparators[0], aliases),
+                                  "rel": {"t": "int", "v": "0"}, "strict": isinstance(operation, ast.Lt), "kind": "absolute"}}
     raise DiscoveryError("unsupported assertion form")
 
 
-def parse_raise(node):
+def exception_string(node, name):
+    return (isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "str"
+            and len(node.args) == 1 and not node.keywords and isinstance(node.args[0], ast.Name)
+            and node.args[0].id == name)
+
+
+def regex_flags(node, aliases):
+    if isinstance(node, ast.BinOp) and isinstance(node.op, ast.BitOr):
+        return regex_flags(node.left, aliases) | regex_flags(node.right, aliases)
+    if isinstance(node, ast.Constant) and isinstance(node.value, int):
+        return node.value
+    name = expression_name(node, aliases)
+    flag = name.removeprefix("re.")
+    allowed = {"I", "IGNORECASE", "M", "MULTILINE", "S", "DOTALL", "X", "VERBOSE", "A", "ASCII", "U", "UNICODE"}
+    if name.startswith("re.") and flag in allowed:
+        return int(getattr(re, flag))
+    raise DiscoveryError("unsupported regex flag")
+
+
+def parse_message(node, exception_name, aliases):
+    if not isinstance(node, ast.Assert) or node.msg is not None:
+        raise DiscoveryError("exception handlers require message assertions or pass")
+    expression = node.test
+    if isinstance(expression, ast.Compare) and len(expression.ops) == 1:
+        left, right, operation = expression.left, expression.comparators[0], expression.ops[0]
+        if isinstance(operation, ast.In) and exception_string(right, exception_name):
+            value = literal_value(left, aliases)
+            if isinstance(value, str):
+                return {"op": "contains", "value": value}
+        if isinstance(operation, (ast.Eq, ast.NotEq)) and exception_string(left, exception_name):
+            value = literal_value(right, aliases)
+            if isinstance(value, str):
+                return {"op": "eq" if isinstance(operation, ast.Eq) else "ne", "value": value}
+    if isinstance(expression, ast.Call) and expression_name(expression.func, aliases) == "re.search":
+        if len(expression.args) not in (2, 3) or not exception_string(expression.args[1], exception_name):
+            raise DiscoveryError("regex messages must search str(the caught exception)")
+        pattern = literal_value(expression.args[0], aliases)
+        flags = regex_flags(expression.args[2], aliases) if len(expression.args) == 3 else 0
+        for keyword in expression.keywords:
+            if keyword.arg != "flags":
+                raise DiscoveryError("unsupported regex keyword")
+            flags = regex_flags(keyword.value, aliases)
+        if not isinstance(pattern, str):
+            raise DiscoveryError("regex pattern must be a string")
+        re.compile(pattern, flags)
+        return {"op": "regex", "value": pattern, "flags": flags}
+    raise DiscoveryError("unsupported exception message assertion")
+
+
+def parse_raise(node, aliases=None):
     valid = (len(node.body) == 2 and isinstance(node.body[0], ast.Expr)
-             and isinstance(node.body[1], ast.Assert)
-             and isinstance(node.body[1].test, ast.Constant)
+             and isinstance(node.body[1], ast.Assert) and isinstance(node.body[1].test, ast.Constant)
              and node.body[1].test.value is False and node.body[1].msg is None
              and len(node.handlers) == 1 and not node.orelse and not node.finalbody)
     if not valid:
         raise DiscoveryError("unsupported raise expectation block")
     handler = node.handlers[0]
-    if not (isinstance(handler.type, ast.Name) and handler.type.id == "Exception"
-            and len(handler.body) == 1 and isinstance(handler.body[0], ast.Pass)):
-        raise DiscoveryError("raise expectations require except Exception: pass")
-    return {**parse_call(node.body[0].value), "op": "raises"}
+    if handler.type is None:
+        raise DiscoveryError("raise expectations require an exception type")
+    type_nodes = handler.type.elts if isinstance(handler.type, ast.Tuple) else [handler.type]
+    types = [callable_name(item).rsplit(".", 1)[-1] for item in type_nodes]
+    messages = []
+    if not (len(handler.body) == 1 and isinstance(handler.body[0], ast.Pass)):
+        if handler.name is None:
+            raise DiscoveryError("message assertions require a caught exception name")
+        messages = [parse_message(statement, handler.name, aliases) for statement in handler.body]
+    return {**parse_call(node.body[0].value, aliases), "op": "raises",
+            "exception": {"types": types, "messages": messages}}
 
 
 def standalone_comments(source):
@@ -89,32 +187,52 @@ def stream_expectations(line, comments):
     return result
 
 
+def collect_imports(statements, inherited):
+    aliases = dict(inherited)
+    allowed = {"math", "collections", "decimal", "re"}
+    for node in statements:
+        if isinstance(node, ast.Import):
+            for entry in node.names:
+                if entry.name not in allowed:
+                    raise DiscoveryError("only released value/comparison imports are allowed")
+                aliases[entry.asname or entry.name] = entry.name
+        elif isinstance(node, ast.ImportFrom):
+            if node.module not in allowed or node.level:
+                raise DiscoveryError("unsupported test import")
+            for entry in node.names:
+                if entry.name == "*":
+                    raise DiscoveryError("wildcard imports are not supported")
+                aliases[entry.asname or entry.name] = node.module + "." + entry.name
+    return aliases
+
+
 def discover(tests_dir, entrypoint=None):
-    path = Path(tests_dir) / "tests.py"
     try:
-        source = path.read_text(encoding="utf-8")
+        source = (Path(tests_dir) / "tests.py").read_text(encoding="utf-8")
         tree = ast.parse(source, filename="tests.py")
         comments = standalone_comments(source)
         found = []
 
-        def visit(statements):
+        def visit(statements, inherited):
+            aliases = collect_imports(statements, inherited)
             for node in statements:
+                if isinstance(node, (ast.Import, ast.ImportFrom)):
+                    continue
                 if isinstance(node, ast.FunctionDef):
                     if node.decorator_list:
                         raise DiscoveryError("decorators are outside the test grammar")
-                    visit(node.body)
+                    visit(node.body, aliases)
                     continue
                 if isinstance(node, ast.Assert):
-                    case = parse_assert(node)
+                    case = parse_assert(node, aliases)
                 elif isinstance(node, ast.Try):
-                    case = parse_raise(node)
+                    case = parse_raise(node, aliases)
                 else:
                     raise DiscoveryError("unsupported statement on line " + str(node.lineno))
-                case.update(line=node.lineno, column=node.col_offset,
-                            streams=stream_expectations(node.lineno, comments))
+                case.update(line=node.lineno, column=node.col_offset, streams=stream_expectations(node.lineno, comments))
                 found.append(case)
 
-        visit(tree.body)
+        visit(tree.body, {})
         found.sort(key=lambda case: (case["line"], case["column"]))
         counts = Counter(case["line"] for case in found)
         ordinal = Counter()
@@ -131,7 +249,7 @@ def discover(tests_dir, entrypoint=None):
     except DiscoveryError:
         raise
     except (OSError, UnicodeError, SyntaxError, tokenize.TokenError,
-            ValueErrorInSpec, RecursionError) as exc:
+            ValueError, TypeError, OverflowError, ArithmeticError, RecursionError, re.error) as exc:
         raise DiscoveryError(str(exc)) from exc
 
 

@@ -17,34 +17,7 @@ CONFIG = json.loads(__CONFIG_LITERAL__)
 DEFAULT_CASES = json.loads(__CASES_LITERAL__)
 
 
-def decode(value):
-    kind = value["t"]
-    if kind == "none":
-        return None
-    if kind in ("bool", "str"):
-        return value["v"]
-    if kind == "int":
-        return int(value["v"])
-    if kind == "float":
-        return float(value["v"])
-    if kind in ("list", "tuple"):
-        items = [decode(item) for item in value["v"]]
-        return tuple(items) if kind == "tuple" else items
-    if kind == "dict":
-        return {key: decode(item) for key, item in value["v"]}
-    raise ValueError("unsupported encoded value")
-
-
-def deep_equal(actual, expected):
-    if isinstance(expected, (list, tuple)):
-        return (isinstance(actual, (list, tuple)) and len(actual) == len(expected)
-                and all(deep_equal(a, b) for a, b in zip(actual, expected)))
-    if isinstance(expected, dict):
-        return (isinstance(actual, dict) and actual.keys() == expected.keys()
-                and all(deep_equal(actual[key], item) for key, item in expected.items()))
-    if isinstance(expected, (bool, int, float)):
-        return isinstance(actual, (bool, int, float)) and actual == expected
-    return type(actual) is type(expected) and actual == expected
+__VALUE_CODEC_SOURCE__
 
 
 @contextmanager
@@ -126,29 +99,29 @@ def resolve_callable(module, name):
     raise ValueError("no callable found for entrypoint " + name)
 
 
-def evaluate(case, function):
-    raised = False
-    actual = None
+def observe(case, function):
+    observation = {"id": case["id"], "exception": None, "truth": False}
     with capture_streams() as streams:
         try:
-            actual = function(*(decode(arg) for arg in case["args"]))
+            actual = function(*(decode_value(arg) for arg in case["args"]))
             if inspect.isawaitable(actual):
                 actual = asyncio.run(actual)
-        except Exception:
-            raised = True
-    operation = case["op"]
-    if operation == "raises":
-        passed = raised
-    elif raised:
-        passed = False
-    elif operation == "truthy":
-        passed = bool(actual)
-    elif operation == "falsey":
-        passed = not actual
-    else:
-        equal = deep_equal(actual, decode(case["expected"]))
-        passed = equal if operation == "eq" else not equal
-    return passed and all(streams[name] == text for name, text in case["streams"].items())
+        except Exception as error:
+            observation["exception"] = {"types": [kind.__name__ for kind in type(error).__mro__],
+                                        "message": str(error)}
+        else:
+            if case["op"] in ("truthy", "falsey"):
+                try:
+                    observation["truth"] = bool(actual)
+                except Exception:
+                    observation["inspection_error"] = True
+            elif case["op"] != "raises":
+                try:
+                    observation["value"] = encode_value(actual)
+                except (ValueError, TypeError, RecursionError):
+                    observation["value"] = {"t": "opaque"}
+    observation.update(streams)
+    return observation
 
 
 def persist(path, progress):
@@ -160,7 +133,7 @@ def persist(path, progress):
 def main():
     solution, result = sys.argv[1:3]
     result = Path(result)
-    progress = {"passed": [], "failed": [], "complete": False}
+    progress = {"observations": [], "complete": False}
     persist(result, progress)
     try:
         request = sys.stdin.read()
@@ -169,8 +142,7 @@ def main():
             module = load_solution(solution)
             function = resolve_callable(module, CONFIG["entrypoint"])
         for case in cases:
-            passed = evaluate(case, function)
-            progress["passed" if passed else "failed"].append(case["id"])
+            progress["observations"].append(observe(case, function))
             persist(result, progress)
         progress["complete"] = True
         persist(result, progress)

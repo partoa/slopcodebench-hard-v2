@@ -1,0 +1,2 @@
+PYTHONDONTWRITEBYTECODE=1 TMPDIR="$PWD/engineering/checkpoint_2/helper_review" python -B engineering/checkpoint_2/helper_review/probe.py > engineering/checkpoint_2/helper_review/probe_output.txt 2>&1
+PYTHONDONTWRITEBYTECODE=1 TMPDIR="$PWD/engineering/checkpoint_2/helper_review" python -B engineering/checkpoint_2/helper_review/native_oracle.py > engineering/checkpoint_2/helper_review/native_oracle_output.txt 2>&1

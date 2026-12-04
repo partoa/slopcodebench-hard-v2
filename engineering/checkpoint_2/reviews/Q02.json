@@ -1,0 +1,13 @@
+{
+  "question_id": "Q02",
+  "question_sha256": "eb4ce2bd54e8276db11aebb32808896f164967f72d69e4a607be2395194076df",
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "independent_reasoning": "Typed/message raises require the exception to originate from invoking the solution. The helper showed that converting a normal return value to bool could manufacture a matching ValueError. The invocation handler is now separate from inspection, and the final normal-return/real-raise contrast passes. Wrong type or message remains a failed test; malformed discovery, including regex syntax, emits an empty error result. Broader fail/error taxonomy remains an explicit policy where not specified.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.txt",
+    "helper_review/native_oracle_output.txt",
+    "release_review.md"
+  ],
+  "disposition": "Retain only scoped unresolved policy/capability questions; demonstrated defects corrected."
+}

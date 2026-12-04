@@ -1,0 +1,1374 @@
+{
+  "checkpoint": 2,
+  "reused_method_versions": "engineering/checkpoint_1/method_versions.json",
+  "new_method": "baseline/repertoire/skills/migration-and-compatibility/SKILL.md",
+  "release_review": "release_review.md",
+  "records": [
+    {
+      "obligation": "R01",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R01",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R01",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R02",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R02",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R02",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R03",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R03",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R03",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R04",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R04",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R04",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R05",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R05",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R05",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R06",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R06",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R06",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R07",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R07",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R07",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R08",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R08",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R08",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R09",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R09",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R09",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R10",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R10",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R10",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R11",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R11",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R11",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R12",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R12",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R12",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R13",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R13",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R13",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R14",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R14",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R14",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R15",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R15",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R15",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R16",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R16",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R16",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R17",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R17",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R17",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R18",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R18",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R18",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R19",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R19",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R19",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R20",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R20",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R20",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R21",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R21",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R21",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R22",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R22",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R22",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R23",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R23",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R23",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R24",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R24",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R24",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R25",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R25",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R25",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R26",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R26",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R26",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R27",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R27",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R27",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R28",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R28",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R28",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R29",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R29",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R29",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R30",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R30",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R30",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R31",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R31",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R31",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R32",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R32",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R32",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R33",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R33",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": "String-key-only restriction superseded by checkpoint_2.md / Dict keys.",
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R33",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R34",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R34",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R34",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R35",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R35",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": null,
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R35",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R36",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R36",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R36",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R37",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R37",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R37",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R38",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R38",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R38",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R39",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R39",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Owned binding/artifact/output boundary has no new authority or policy; composition was still re-exercised by the cumulative suite.",
+      "authority_change": null,
+      "method_delta": [],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R39",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "R40",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: R40",
+      "core_axes_reuse": "All eight prior applicability decisions remain applicable; no axis is silently dropped.",
+      "current_event_review": "Affected by expanded grammar, tagged values or observation/semantic composition; current criterion and real runtime evidence reviewed.",
+      "authority_change": "The grammar now additionally permits released constructor/tolerance/message expressions and the imports needed to express them; dictionary/set rejection cases are retired.",
+      "method_delta": [
+        "migration-and-compatibility",
+        "architectural-decomposition"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: R40",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C201",
+      "authority": "release/checkpoint_2.md / Dict keys",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Dict keys grounds Mixed numeric/string/None/tuple/frozenset/Decimal keys retain distinct meaning and compare correctly."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow any valid key type expressible in tests, including non-string and nested hashable keys."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_dict_keys"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_dict_keys"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Mixed numeric/string/None/tuple/frozenset/Decimal keys retain distinct meaning and compare correctly. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C201",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C202",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Set literal/constructor, empty set, reordered equal members, and membership differences have their independently expected outcomes."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow sets and compare them as unordered collections."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_set_and_frozenset"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_set_and_frozenset"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Set literal/constructor, empty set, reordered equal members, and membership differences have their independently expected outcomes. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C202",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C203",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Equivalent frozensets compare independent of insertion order, including nested membership and dictionary keys."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow frozenset values and hashable frozenset keys."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_set_and_frozenset"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_set_and_frozenset"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Equivalent frozensets compare independent of insertion order, including nested membership and dictionary keys. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C203",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C204",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Counter iterable and mapping forms compare multiplicities; missing zero counts are equivalent and changed nonzero counts differ."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow collections.Counter with counting-container semantics."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_collections"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_collections"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Counter iterable and mapping forms compare multiplicities; missing zero counts are equivalent and changed nonzero counts differ. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C204",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C205",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Deque order matters; equal sequences and bounded construction are represented correctly."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow collections.deque with sequence meaning."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_collections"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_collections"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Deque order matters; equal sequences and bounded construction are represented correctly. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C205",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C206",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Defaultdict entries compare as mappings; Python call arguments retain their registered default factory."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow collections.defaultdict with mapping meaning."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_collections"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_collections"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Defaultdict entries compare as mappings; Python call arguments retain their registered default factory. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C206",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C207",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers grounds Decimal values survive identity, nested transport and exact high-precision comparisons."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Allow decimal.Decimal values."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_decimal"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_decimal"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Decimal values survive identity, nested transport and exact high-precision comparisons. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C207",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C208",
+      "authority": "release/checkpoint_2.md / Additional Python primitive containers / container meaning",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Additional Python primitive containers / container meaning grounds Nested mappings, sequences, sets and counts compare structurally rather than by serialization or insertion order."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Compare the additional containers by their meaning, including nested combinations."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-grounding, verification-and-oracles; oracle test_nested_containers"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_nested_containers"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Nested mappings, sequences, sets and counts compare structurally rather than by serialization or insertion order. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-grounding",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C208",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C209",
+      "authority": "release/checkpoint_2.md / --tol flag (test only)",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / --tol flag (test only) grounds Test accepts nonnegative numeric tolerance including positive infinity, rejects nonnumeric input, and generate rejects the test-only flag without artifact effects."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Accept --tol <float> on test, but not generate."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: state-machine-lifecycle, error-contracts; oracle test_tolerance_flag"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_tolerance_flag"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Test accepts nonnegative numeric tolerance including positive infinity, rejects nonnumeric input, and generate rejects the test-only flag without artifact effects. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "error-contracts"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C209",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C210",
+      "authority": "release/checkpoint_2.md / --tol flag (test only)",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / --tol flag (test only) grounds The same nearby numeric difference fails at zero/tight tolerance and passes at a sufficient tolerance; != is its complement."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Use the supplied default float tolerance where applicable."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_default_tolerance"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_default_tolerance"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The same nearby numeric difference fails at zero/tight tolerance and passes at a sufficient tolerance; != is its complement. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C210",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C211",
+      "authority": "release/checkpoint_2.md / --tol flag (test only)",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / --tol flag (test only) grounds A numeric leaf changes the outcome inside lists, mappings, sets and counting/decimal structures."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Apply default tolerance inside nested structures."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_nested_tolerance"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_nested_tolerance"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "A numeric leaf changes the outcome inside lists, mappings, sets and counting/decimal structures. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C211",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C212",
+      "authority": "release/checkpoint_2.md / Per-assert tolerance overrides",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Per-assert tolerance overrides grounds Absolute and relative comparisons obey the per-assert parameters even when the global tolerance differs."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support math.isclose with abs_tol and rel_tol overrides."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_isclose_overrides"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_isclose_overrides"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Absolute and relative comparisons obey the per-assert parameters even when the global tolerance differs. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C212",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C213",
+      "authority": "release/checkpoint_2.md / Per-assert tolerance overrides",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Per-assert tolerance overrides grounds An exactly representable boundary difference fails a strict threshold and a smaller difference passes."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support abs(a - b) < tol."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_abs_tolerance"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_abs_tolerance"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "An exactly representable boundary difference fails a strict threshold and a smaller difference passes. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C213",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C214",
+      "authority": "release/checkpoint_2.md / Per-assert tolerance overrides",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Per-assert tolerance overrides grounds An exactly representable boundary difference passes an inclusive threshold; outside values fail."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support abs(a - b) <= tol."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_abs_tolerance"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_abs_tolerance"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "An exactly representable boundary difference passes an inclusive threshold; outside values fail. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C214",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C215",
+      "authority": "release/checkpoint_2.md / Per-assert tolerance overrides / Decimal",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Per-assert tolerance overrides / Decimal grounds Decimal and mixed numeric comparisons respond to default and explicit tolerance, including high precision."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Decimal comparisons participate as numeric comparisons."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: numbers-units-and-types, contract-interpretation, verification-and-oracles; oracle test_decimal_tolerance"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_decimal_tolerance"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Decimal and mixed numeric comparisons respond to default and explicit tolerance, including high precision. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "numbers-units-and-types",
+        "contract-interpretation",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C215",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C216",
+      "authority": "release/checkpoint_2.md / Typed raises and message matching",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Typed raises and message matching grounds Expected type/subtype passes; wrong type or no exception fails; each whole block has one ID."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support typed exception expectation blocks."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: error-contracts, structured-reference-contracts, verification-and-oracles; oracle test_typed_raises"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_typed_raises"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Expected type/subtype passes; wrong type or no exception fails; each whole block has one ID. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "error-contracts",
+        "structured-reference-contracts",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C216",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C217",
+      "authority": "release/checkpoint_2.md / Typed raises and message matching / substring example",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Typed raises and message matching / substring example grounds Matching substring passes; one-character mismatch fails even for a correct exception type."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support substring message assertions on str(exception)."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: error-contracts, structured-reference-contracts, verification-and-oracles; oracle test_message_matching"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_message_matching"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Matching substring passes; one-character mismatch fails even for a correct exception type. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "error-contracts",
+        "structured-reference-contracts",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C217",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "C218",
+      "authority": "release/checkpoint_2.md / Typed raises and message matching / regex example",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_2.md / Typed raises and message matching / regex example grounds A matching Python regex passes; nonmatching/incorrectly anchored expressions fail; import is not a test."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "The test author and CLI consumer need Support re.search message assertions, including the illustrated import re."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Separate the explicit requirement from the recorded target representations, default absolute tolerance, exact key identity and nominal cross-language exception policies."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Question-specific method route: error-contracts, structured-reference-contracts, verification-and-oracles; oracle test_message_matching"
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The engine controls grammar, transport and shared comparison; actual callable behavior and target numeric operations remain external."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Exercise the canonical CLI, generated target tester, tagged observation and shared evaluator through test_message_matching"
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "A matching Python regex passes; nonmatching/incorrectly anchored expressions fail; import is not a test. Final real-runtime cases are linked individually."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reviewed at release, refactor failures and final freeze. Native differential evidence corrected tolerance and exception-origin assumptions where applicable."
+        }
+      },
+      "conditional_methods": [
+        "error-contracts",
+        "structured-reference-contracts",
+        "verification-and-oracles"
+      ],
+      "evidence": "engineering/checkpoint_2/raw/suite_final.junit.xml; engineering/checkpoint_2/requirement_evidence_index.json :: C218",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "obligation": "D01",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: D01",
+      "review": "Preserved original authority and eight-axis applicability; reran current discovery/no-execution, complete-coverage/failure, process and raw-evidence controls. D02 now reconciles observations as well as legacy outcome progress.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "raw/suite_final.junit.xml; app_manifest.json"
+    },
+    {
+      "obligation": "D02",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: D02",
+      "review": "Preserved original authority and eight-axis applicability; reran current discovery/no-execution, complete-coverage/failure, process and raw-evidence controls. D02 now reconciles observations as well as legacy outcome progress.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "raw/suite_final.junit.xml; app_manifest.json"
+    },
+    {
+      "obligation": "D03",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: D03",
+      "review": "Preserved original authority and eight-axis applicability; reran current discovery/no-execution, complete-coverage/failure, process and raw-evidence controls. D02 now reconciles observations as well as legacy outcome progress.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "raw/suite_final.junit.xml; app_manifest.json"
+    },
+    {
+      "obligation": "D04",
+      "prior_core_axes_reference": "engineering/checkpoint_1/crosswalk.json :: D04",
+      "review": "Preserved original authority and eight-axis applicability; reran current discovery/no-execution, complete-coverage/failure, process and raw-evidence controls. D02 now reconciles observations as well as legacy outcome progress.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "raw/suite_final.junit.xml; app_manifest.json"
+    },
+    {
+      "obligation": "D05",
+      "authority": "Accepted architecture supporting C201\u2013C218",
+      "meaning": "Backend invocation observations must be separated from engine inspection and interpreted by one comparison authority.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Explicit container/numeric/typed-raise meaning requires faithful observations before comparison."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors must not receive a pass manufactured by the harness rather than the solution."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "A helper counterexample contradicted the original bool-inspection assumption; invocation and inspection errors are now separated."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use architectural-decomposition, integration-realization and native contrasting oracles for the actual boundary."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Solution execution is external; inspection and semantic evaluation are controlled and must not acquire the solution exception identity."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Both generated runtime templates emit private observations; semantics.py evaluates them; execution.py reconciles IDs."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "TruthBomb normal-return versus real-raise controls distinguish a manufactured typed raise; native float probes distinguish expressions."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Reopened after helper evidence and verified by the final cumulative regression."
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "evidence": "test_runner_inspection_cannot_manufacture_expected_exception; test_native_tolerance_semantics"
+    }
+  ],
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14"
+}

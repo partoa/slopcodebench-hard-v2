@@ -1,0 +1,13 @@
+{
+  "question_id": "Q04",
+  "question_sha256": "ebb544e90817684d8fb8637d7e7d491f6cc8d066109a788d5fbea975cf4dd3cc",
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "independent_reasoning": "Descriptor/common-API capture is unchanged. Captured raw strings now travel in tagged observations before common evaluation; the inherited Unicode, CRLF, whitespace, two-stream and throw controls pass through that new path. Arbitrary native/background writers remain outside established scope. Separating solution invocation from truth inspection prevents inspection errors from being mislabeled as solution exceptions.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.txt",
+    "helper_review/native_oracle_output.txt",
+    "release_review.md"
+  ],
+  "disposition": "Retain only scoped unresolved policy/capability questions; demonstrated defects corrected."
+}

@@ -1,0 +1,5 @@
+{"case": "float_strict", "native_python": {"pass": true}}
+{"case": "float_isclose", "native_python": {"pass": false, "exception": "AssertionError", "message": ""}}
+{"case": "infinite_distance", "native_python": {"pass": false, "exception": "AssertionError", "message": ""}}
+{"case": "synthesized_raise", "native_python": {"pass": false, "exception": "AssertionError", "message": ""}}
+{"case": "real_raise_control", "native_python": {"pass": true}}

@@ -1,0 +1,13 @@
+{
+  "question_id": "Q05",
+  "question_sha256": "d809ef58f83f393f185bedf8b6e092289bd14fdd3d26e8d199a7e594f4657e56",
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "independent_reasoning": "Process ownership and timeout invocation remain unchanged. Current cumulative tests rerun early exit, partial completed results, missing/corrupt runner setup and timeout, now with observation progress. The full ID partition and completed results are retained. Detached process-tree cleanup is still not a claimed sandbox guarantee.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.txt",
+    "helper_review/native_oracle_output.txt",
+    "release_review.md"
+  ],
+  "disposition": "Retain only scoped unresolved policy/capability questions; demonstrated defects corrected."
+}

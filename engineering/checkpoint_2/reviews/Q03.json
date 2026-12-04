@@ -1,0 +1,13 @@
+{
+  "question_id": "Q03",
+  "question_sha256": "58159a95aa9001b86e072dc92bfda1ee553939c7f5bdc69c1f41cbec1cea8cc5",
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "independent_reasoning": "Callable resolution code remains at the prior owned boundary; the observation refactor changes what happens after binding. All existing no-export, ambient-name, candidate-word and primitive-member controls were rerun on final source. This supports preservation of the previous scoped guarantee, not complete ECMAScript binding or package coverage.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.txt",
+    "helper_review/native_oracle_output.txt",
+    "release_review.md"
+  ],
+  "disposition": "Retain only scoped unresolved policy/capability questions; demonstrated defects corrected."
+}

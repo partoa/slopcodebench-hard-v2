@@ -1,0 +1,13 @@
+{
+  "question_id": "Q01",
+  "question_sha256": "04515fc6759a14e13954d9e275e9801773b6df4d626fbe4b38dc8d055c266c79",
+  "source_sha256": "f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "independent_reasoning": "Checkpoint 2 adds explicit container meaning, Decimal and named tolerance forms. Counter, unordered sets and nested values now have independent controls. Native probes disproved decimal-string normalization for math.isclose and explicit subtraction, so those paths now use their Python operation semantics and preserve literal tolerance types. General Decimal comparison retains precision. Remaining cross-container representation choices are documented rather than promoted to explicit rules.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.txt",
+    "helper_review/native_oracle_output.txt",
+    "release_review.md"
+  ],
+  "disposition": "Retain only scoped unresolved policy/capability questions; demonstrated defects corrected."
+}

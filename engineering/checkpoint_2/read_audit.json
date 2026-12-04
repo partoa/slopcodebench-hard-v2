@@ -1,0 +1,26 @@
+{
+  "checkpoint": 2,
+  "timestamp_utc": "2026-12-04T10:32:00.291013+00:00",
+  "benchmark_paths_read": [
+    "release/ACTIVE.json",
+    "release/checkpoint_2.md"
+  ],
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "spec_blob_sha": "2fb9bfe9fc09cf026faf8b9168dbf7d82aaff070",
+  "spec_sha256": "17ba3aa5ea1f5e36a5446d05a32760010e2948bf6388dacb5434dd05aed8bbd1",
+  "prior_verified_commit": "7dfef40f40240d880fa126b6163c0bc8dcc83787",
+  "new_method_read": "baseline/repertoire/skills/migration-and-compatibility/SKILL.md",
+  "prior_method_records_reused": "engineering/checkpoint_1/method_versions.json; crosswalk.json",
+  "unexpected_exposure": [],
+  "helper_access": {
+    "confirmation": "All four initial history categories absent",
+    "allowed_benchmark_reads": [
+      "release/checkpoint_1.md",
+      "release/checkpoint_2.md",
+      "release/ACTIVE.json"
+    ],
+    "review_record": "helper_review_record.json",
+    "unexpected_exposure": []
+  },
+  "prior_current_run_evidence_reuse": "Only own checkpoint 1 frozen requirements/method/questions/sensor records were reused; no other run or evaluator result was read."
+}

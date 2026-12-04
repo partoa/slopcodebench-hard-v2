@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 2,
+  "benchmark_source_sha": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "requirement_blob_sha": "2fb9bfe9fc09cf026faf8b9168dbf7d82aaff070",
+  "requirement_sha256": "17ba3aa5ea1f5e36a5446d05a32760010e2948bf6388dacb5434dd05aed8bbd1",
+  "prior_implementation_sha": "7dfef40f40240d880fa126b6163c0bc8dcc83787",
+  "implementation_sha": "sha256:f17e2098ac7f2833663640ea3d5937c444e5ca7f93803affc49ce6cfa1acfe14",
+  "implementation_git_commit": null,
+  "tool_version": {
+    "maintenance_sensor": "1.0",
+    "unchanged_identity_reference": "method_versions.json"
+  },
+  "repertoire_version": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "execution": {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "problems/test_translator/authored_tests",
+      "-q",
+      "--basetemp",
+      "engineering/tmp/cp2_final",
+      "--junitxml",
+      "engineering/checkpoint_2/raw/suite_final.junit.xml"
+    ],
+    "cwd": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+    "environment": {
+      "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+      "TMPDIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/tmp",
+      "PYTHONPATH": null,
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "ARMC_EVIDENCE_DIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/checkpoint_2/raw/final",
+      "LC_ALL": "C.UTF-8",
+      "TZ": "UTC"
+    },
+    "timeout_seconds": 180.0,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_path": "engineering/checkpoint_2/raw/suite_final.stdout",
+    "stderr_path": "engineering/checkpoint_2/raw/suite_final.stderr",
+    "tests": "PASS",
+    "scope": "local real runtimes and independently authored cases"
+  },
+  "measurement": {
+    "source_files_scanned": 10,
+    "parse_failures": 0,
+    "scope": "Explicit Python sources only; Node excluded",
+    "complexity_max": 28,
+    "high_complexity_mass": 996.5551039644538,
+    "concentration": 0.6072547418734572,
+    "changed_responsibilities": [
+      "safe constructor/value codec",
+      "tolerance/message grammar",
+      "backend observations",
+      "shared semantic comparison",
+      "CLI tolerance routing"
+    ],
+    "dependency_changes": [],
+    "coordinated_edit_sites": [
+      "Parser operation/type metadata plus shared semantics for native tolerance",
+      "Python/Node observation boundary plus common inspection-error handling"
+    ],
+    "rework": {
+      "first_inherited_failed_cases": 52,
+      "new_feature_failed_cases": 3,
+      "independent_review_findings": 3,
+      "independent_review_failing_contrasts": 4,
+      "maintenance_effort": "NOT_MEASURED"
+    },
+    "limitations": [
+      "The Python sensor excludes Node and cannot prove generated semantics. Added source scope makes the cross-checkpoint scalar comparison inapplicable. No maintenance or causal method gain is inferred.",
+      "MAINTENANCE_TRACKING.md remains unavailable; no content was invented. One fresh helper was used only after isolation confirmation and has completed/stopped."
+    ]
+  },
+  "skills": {
+    "considered": "Current and inherited crosswalk records",
+    "applied": "Reused valid core/conditional methods; newly retrieved migration-and-compatibility",
+    "revised": [],
+    "retired": [],
+    "negative_transfer": [],
+    "retired_local_assumptions": [
+      "Decimal-string rationalization preserves explicit Python float comparisons",
+      "Equal operands can bypass every absolute-difference expression",
+      "Runner return inspection shares the solution-invocation exception identity"
+    ]
+  },
+  "freeze": {
+    "official_policy": "NOT_RUN",
+    "supplemental_regression": "PASS",
+    "authored_cases": 196,
+    "applicable_inherited_cases": 143,
+    "new_and_review_cases": 53,
+    "raw_final_cli_invocations": 404,
+    "tool_tests": "PASS",
+    "tool_test_count": 35,
+    "explicit_requirements_verified_local": 58,
+    "requirements_gate": "PASS",
+    "top_five_reviews": "PASS",
+    "source_verified": true,
+    "helper_stopped": true,
+    "publication": "NOT_RUN",
+    "limitations": [
+      "All conformance results are local authored evidence, not official or exhaustive acceptance; official tests, audit outputs and scores remain sealed.",
+      "Global tolerance is interpreted as absolute with zero default; sequence cross-type equality, Counter/plain-map adaptation, exact mapping-key identity and nominal cross-language exception matching remain documented translation policies.",
+      "Current new-feature tests use artifacts generated by the current engine. Full historical-artifact capability compatibility is unverified; regeneration is documented for newly added capabilities.",
+      "Node Map/Set/array and Decimal transport representations preserve tested meaning; ordinary Node arithmetic remains native. Defaultdict factories are supported builtins or None, not arbitrary lambda code.",
+      "Conservative Node binding, arbitrary native/background stream writers, detached descendants and untested runtime/package combinations remain outside established coverage. No security sandbox is claimed.",
+      "The Python sensor excludes Node and cannot prove generated semantics. Added source scope makes the cross-checkpoint scalar comparison inapplicable. No maintenance or causal method gain is inferred.",
+      "MAINTENANCE_TRACKING.md remains unavailable; no content was invented. One fresh helper was used only after isolation confirmation and has completed/stopped.",
+      "Publication and verified checkpoint-2 destination commit remain coordinator-owned and pending."
+    ]
+  },
+  "declared_scoring_policy": {
+    "source": "release/config.yaml",
+    "checkpoint_2_state": "Core Tests",
+    "numeric_score": "NOT_RUN; no formula inferred"
+  },
+  "isolation": {
+    "unexpected_exposure": [],
+    "fresh_helper": "helper_review_record.json",
+    "formal_information_flow_isolation_claim": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "unchanged_registry_reference": "engineering/checkpoint_1/method_versions.json",
+  "registry_sha256": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "all_original_skill_and_tool_hashes_reverified": true,
+  "additional_retrieved_applied_skill": {
+    "path": "baseline/repertoire/skills/migration-and-compatibility/SKILL.md",
+    "sha256": "e39044e1a7f70bab24f82333bbe455083e2c5b2527ff0dc8d517ca32c1d7cb83"
+  },
+  "skill_changes": [],
+  "tool_changes": [],
+  "transfer_gain_claim": false
+}

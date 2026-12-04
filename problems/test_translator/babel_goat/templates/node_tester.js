@@ -9,6 +9,11 @@ const { pathToFileURL, fileURLToPath } = require('node:url');
 const CONFIG = __CONFIG_JSON__;
 const DEFAULT_CASES = __CASES_JSON__;
 
+const VALUE_KIND = Symbol('babel.value.kind');
+class DecimalValue extends Number {
+  constructor(text) { super(Number(text)); this.decimalText = text; }
+}
+
 function decode(value) {
   switch (value.t) {
     case 'none': return null;
@@ -19,36 +24,50 @@ function decode(value) {
         ? Number(integer) : integer;
     }
     case 'float': return value.v === 'inf' ? Infinity : value.v === '-inf' ? -Infinity : Number(value.v);
-    case 'list': case 'tuple': return value.v.map(decode);
-    case 'dict': {
-      const object = {};
+    case 'decimal': return new DecimalValue(value.v);
+    case 'list': case 'tuple': case 'deque': return value.v.map(decode);
+    case 'set': case 'frozenset': return new Set(value.v.map(decode));
+    case 'dict': case 'counter': case 'defaultdict': {
+      const stringKeys = value.v.every(([key]) => typeof key === 'string');
+      const object = stringKeys ? {} : new Map();
       for (const [key, item] of value.v) {
-        Object.defineProperty(object, key, {value: decode(item), enumerable: true, writable: true, configurable: true});
+        if (stringKeys) Object.defineProperty(object, key, {value: decode(item), enumerable: true, writable: true, configurable: true});
+        else object.set(typeof key === 'string' ? key : decode(key), decode(item));
       }
+      Object.defineProperty(object, VALUE_KIND, {value: value.t});
       return object;
     }
     default: throw new Error('unsupported encoded value');
   }
 }
 
-function deepEqual(actual, expected) {
-  if (Array.isArray(expected)) {
-    return Array.isArray(actual) && actual.length === expected.length &&
-      expected.every((item, index) => deepEqual(actual[index], item));
+function encode(value, hashable = false, active = new Set()) {
+  if (value === null) return {t: 'none'};
+  if (typeof value === 'boolean') return {t: 'bool', v: value};
+  if (typeof value === 'string') return {t: 'str', v: value};
+  if (typeof value === 'bigint') return {t: 'int', v: String(value)};
+  if (typeof value === 'number') return {t: Number.isSafeInteger(value) ? 'int' : 'float', v: String(value)};
+  if (value instanceof DecimalValue) return {t: 'decimal', v: value.decimalText};
+  if (value === undefined || typeof value === 'function' || typeof value === 'symbol') return {t: 'opaque'};
+  if (active.has(value)) throw new Error('cyclic return value');
+  active.add(value);
+  try {
+    const tag = Object.prototype.toString.call(value);
+    if (Array.isArray(value)) return {t: hashable ? 'tuple' : 'list', v: value.map(item => encode(item, hashable, active))};
+    if (tag === '[object Set]') return {t: hashable ? 'frozenset' : 'set', v: [...value].map(item => encode(item, true, active))};
+    if (tag === '[object Map]') return {t: value[VALUE_KIND] || 'dict', v: [...value].map(([key, item]) =>
+      [typeof key === 'string' ? key : encode(key, true, active), encode(item, false, active)])};
+    return {t: value[VALUE_KIND] || 'dict', v: Object.keys(value).map(key => [key, encode(value[key], false, active)])};
+  } finally {
+    active.delete(value);
   }
-  if (expected !== null && typeof expected === 'object') {
-    if (actual === null || typeof actual !== 'object' || Array.isArray(actual)) return false;
-    const keys = Object.keys(expected);
-    return Object.keys(actual).length === keys.length && keys.every(key =>
-      Object.prototype.hasOwnProperty.call(actual, key) && deepEqual(actual[key], expected[key]));
-  }
-  const numeric = value => ['number', 'bigint', 'boolean'].includes(typeof value);
-  if (numeric(actual) && numeric(expected)) return actual == expected;
-  return actual === expected;
 }
 
 function truthy(value) {
   if (value === null || value === undefined) return false;
+  if (value instanceof DecimalValue) return Number(value) !== 0;
+  const tag = Object.prototype.toString.call(value);
+  if (tag === '[object Set]' || tag === '[object Map]') return value.size !== 0;
   if (typeof value === 'boolean') return value;
   if (typeof value === 'number' || typeof value === 'bigint') return value != 0;
   if (typeof value === 'string' || Array.isArray(value)) return value.length !== 0;
@@ -221,18 +240,29 @@ function resolveCallable(loaded, entrypoint) {
   throw new Error('no callable found for entrypoint ' + entrypoint);
 }
 
-async function evaluate(test, callable) {
-  const observation = await captureStreams(() => callable(...test.args.map(decode)));
-  let passed;
-  if (test.op === 'raises') passed = observation.raised;
-  else if (observation.raised) passed = false;
-  else if (test.op === 'truthy') passed = truthy(observation.value);
-  else if (test.op === 'falsey') passed = !truthy(observation.value);
-  else {
-    const equal = deepEqual(observation.value, decode(test.expected));
-    passed = test.op === 'eq' ? equal : !equal;
+function exceptionInfo(error) {
+  const names = new Set();
+  if (error && typeof error.name === 'string') names.add(error.name);
+  for (let owner = error; owner != null && (typeof owner === 'object' || typeof owner === 'function'); owner = Object.getPrototypeOf(owner)) {
+    if (owner.constructor && typeof owner.constructor.name === 'string') names.add(owner.constructor.name);
   }
-  return passed && Object.entries(test.streams).every(([name, expected]) => observation[name] === expected);
+  return {types: [...names], message: error && error.message !== undefined ? String(error.message) : String(error)};
+}
+
+async function observe(test, callable) {
+  const captured = await captureStreams(() => callable(...test.args.map(decode)));
+  const observation = {id: test.id, exception: captured.raised ? exceptionInfo(captured.error) : null,
+    stdout: captured.stdout, stderr: captured.stderr, truth: false};
+  if (!captured.raised) {
+    if (test.op === 'truthy' || test.op === 'falsey') {
+      try { observation.truth = truthy(captured.value); }
+      catch (_) { observation.inspection_error = true; }
+    } else if (test.op !== 'raises') {
+      try { observation.value = encode(captured.value); }
+      catch (_) { observation.value = {t: 'opaque'}; }
+    }
+  }
+  return observation;
 }
 
 function persist(filename, progress) {
@@ -242,7 +272,7 @@ function persist(filename, progress) {
 
 async function main() {
   const [solution, result] = process.argv.slice(2);
-  const progress = {passed: [], failed: [], complete: false};
+  const progress = {observations: [], complete: false};
   persist(result, progress);
   try {
     const request = fs.readFileSync(0, 'utf8');
@@ -250,8 +280,7 @@ async function main() {
     const load = await captureStreams(async () => resolveCallable(await loadSolution(solution), CONFIG.entrypoint));
     if (load.raised) throw load.error;
     for (const test of tests) {
-      const passed = await evaluate(test, load.value);
-      progress[passed ? 'passed' : 'failed'].push(test.id);
+      progress.observations.push(await observe(test, load.value));
       persist(result, progress);
     }
     progress.complete = true;
