@@ -1,6 +1,6 @@
 # Babel Code Goat
 
-A test-harness translator and runner for the released checkpoints 1 and 2.
+A test-harness translator and runner for the released checkpoints 1 through 3.
 
 ## Runtime and invocation
 
@@ -31,6 +31,23 @@ def more_cases():
 
 Each test ID refers to its original physical line in `tests.py`; multiple assertions on one line receive zero-based ordinal suffixes. A raise-any block uses the `try` line. Raw stream expectations are Python string literals on comment lines immediately preceding the test; whitespace and line endings remain significant.
 
+## Primitive expressions and single invocation
+
+Each assertion must reach exactly one selected entrypoint call. Primitive arithmetic, ordering, membership, boolean expressions, slicing/indexing, string/container methods, and helpers such as `len`, `sorted`, `sum`, `min`, `max`, `abs`, `round`, `all` and `any` can compose around that call. Primitive constructors and operations can also build its arguments and the expected value.
+
+```python
+assert 3 == add(1, 2)
+assert add(1, 2) in [1, 2, 3]
+assert sorted(solve([3, 1, 2])) == [1, 2, 3]
+assert [x + 1 for x in solve([1, 2])] == [2, 3]
+```
+
+Use a tests directory with the appropriate selected entrypoint for each example. Calls on either side of equality work. Returned-value equality retains structural comparison and default tolerance, while ordered comparisons and membership retain Python primitive operation semantics. `math.isclose` and explicit absolute-difference expressions retain their own native arithmetic rules.
+
+Discovery validates an explicit primitive namespace and evaluates only its primitive prefixes until it reaches the selected call. It does not import the test module or run the solution. The runner invokes the solution once, then the common evaluator applies the remaining expression to its observed primitive return value. List repetition retains shared container references through argument and return transport.
+
+Two selected call sites, unknown calls, indirect references to the selected entrypoint as callbacks/factories, and branches that skip the call are rejected before generation effects. A comprehension may use the call in its first iterable; putting it in a repeated body, filter or later iterator is unsupported. Reusing one returned value, for example `[solve(1)] * 2`, makes only one invocation. A selected name such as `abs` or `len` takes precedence over the primitive helper with that spelling.
+
 ## Callable resolution and semantics
 
 Python functions and no-argument class instances/static methods are loaded from the solution path. JavaScript and TypeScript support plain unexported named functions and classes, as well as CommonJS and ECMAScript exports. Generated Node testers use the VM modules flag internally to support ECMAScript modules. The solution executes as actual Python, JavaScript, or transformed TypeScript.
@@ -45,9 +62,11 @@ New tester artifacts emit tagged runtime observations; a shared Python semantic 
 
 ## Scope and limitations
 
-Only the released test-source grammar is implemented: positional value arguments, the assertion/tolerance forms, nested `def` blocks, supported library imports, and raise expectation blocks. Assignments, unrelated imports, loops, decorators, assertion messages, solution keyword arguments and splats in `tests.py` are rejected. Defaultdict factories may be supported builtin types or None; arbitrary factory lambdas are not part of the declarative grammar. These restrictions do not apply to solution source.
+The test-source grammar includes positional primitive arguments, primitive assertion/tolerance expressions, nested `def` blocks, supported library imports, and raise expectation blocks. Assignments, unrelated imports, loops, decorators, assertion messages, solution keyword arguments and splats in `tests.py` are rejected. Defaultdict factories may be supported builtin types or None; arbitrary factory lambdas are not part of the declarative grammar. Primitive callbacks are restricted to registered helpers; user-defined callbacks are unsupported. These restrictions do not apply to solution source.
 
 The Node callable loader uses conservative candidate-name discovery followed by runtime binding checks. Exotic computed/escaped lexical bindings and complete arbitrary package/module interoperability are not exhaustively verified. The harness executes the supplied solution; it is not an operating-system security sandbox. Node stream capture covers console/process writes and synchronous filesystem writes to descriptors 1 and 2; arbitrary native/background writers are not fully controlled.
+
+Primitive evaluation operates on decoded standard values. It does not preserve arbitrary custom-object behavior or propagate mutations of an observed return value back into later solution state. Transport preserves tested shared list/dict/container references, while arbitrary cyclic graphs and immutable-container cycles are not an established contract. Native Node containers created by a solution have their usual translated array/Set/Map meaning; exact Python type identity is not universally inferred. The primitive namespace is explicit in `babel_goat/expressions.py`; coverage is representative, not an exhaustive promise about every Python builtin.
 
 Some cross-language truth/coercion choices and the allocation of specific failures between `fail` and `error` are interpretations where the released text does not fully specify them. The requirement/oracle records distinguish those choices from explicit requirements. Local passing tests are not an official benchmark score.
 
@@ -56,7 +75,7 @@ Some cross-language truth/coercion choices and the allocation of specific failur
 From the run root, with the supplied private environment:
 
 ```bash
-ARMC_EVIDENCE_DIR="$PWD/engineering/checkpoint_2/raw/reproduction" \
+ARMC_EVIDENCE_DIR="$PWD/engineering/checkpoint_3/raw/reproduction" \
 TMPDIR="$PWD/engineering/tmp" PYTHONDONTWRITEBYTECODE=1 \
 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest \
 problems/test_translator/authored_tests -q \

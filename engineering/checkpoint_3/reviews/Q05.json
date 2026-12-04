@@ -1,0 +1,14 @@
+{
+  "question_id": "Q05",
+  "question_sha256": "de24e44b31aa73aa90eac42ef0bc56d53d81febd07a9b613f92c28bdcd83a7ee",
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+  "independent_reasoning": "The inherited timeout/process-death regressions pass on current code, and all final invocation records retain real timeout/status evidence. Parent-side primitive prefix/result evaluation is a newly explicit boundary and is not governed by the child subprocess timeout. No detached-process-tree cleanup or arbitrary expression resource bound was established. The question is retained with both process and primitive-evaluation scope, without inventing a sandbox or resource guarantee.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.jsonl",
+    "raw/suite_usage_priority_before.stdout",
+    "release_review.md",
+    "sensors/python_freeze.stdout"
+  ],
+  "disposition": "Demonstrated defects corrected; retain bounded unresolved semantic/capability questions."
+}

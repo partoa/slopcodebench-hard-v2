@@ -1,0 +1,33 @@
+{
+  "helper": "cp2_independent_review",
+  "initial_fork": "none at checkpoint 2",
+  "bootstrap_confirmation_reference": "engineering/checkpoint_2/helper_review_record.json",
+  "scope": "Continued only its own authorized current-run history plus released cp3 specification and explicitly allowed current code; authored tests and worker/coordinator/evaluator records excluded.",
+  "additional_agents_this_checkpoint": 0,
+  "continued_agents": 1,
+  "implementation_edits": false,
+  "own_probe_directory": "engineering/checkpoint_3/helper_review",
+  "spec_derived_oracles_before_code": true,
+  "findings": 2,
+  "findings_details": [
+    {
+      "finding": "A builtin-named selected entrypoint could be used as a callback without static count recognition.",
+      "authority": "C301/C302 explicit exactly-one constraint",
+      "correction": "Protect every noncall reference to the selected name, including callback/factory positions.",
+      "regression": "test_entrypoint_callback_cannot_hide_second_invocation"
+    },
+    {
+      "finding": "Argument list repetition lost shared inner-container references in tagged transport.",
+      "authority": "C306/C307 primitive container semantics; explicit alias-transport clause is not separately stated.",
+      "correction": "Reference-aware container codec in Python and Node; preserve shared graph meaning in both argument and return directions.",
+      "regression": "test_argument_repetition_retains_shared_containers; test_observed_references_preserve_primitive_mutation"
+    }
+  ],
+  "positive_invocation_controls": 7,
+  "status": "COMPLETED_AND_STOPPED",
+  "raw_evidence": "helper_review/probe_output.jsonl",
+  "source_hashes_stable_during_probes": true,
+  "unexpected_exposure": [],
+  "resource_time_and_tokens": "NOT_MEASURED",
+  "limitations": "Bounded Python independent review of shared expression logic. Worker-authored regressions cover the demonstrated issues across three runtimes. No official/exhaustive acceptance or transferable skill gain claimed."
+}

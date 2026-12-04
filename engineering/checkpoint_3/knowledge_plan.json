@@ -1,0 +1,60 @@
+{
+  "stage": 3,
+  "existing_open_questions": 5,
+  "top_five": [
+    "Q03",
+    "Q01",
+    "Q02",
+    "Q04",
+    "Q05"
+  ],
+  "selected": [
+    {
+      "id": "Q01",
+      "question_sha256": "dfb65f00decb960c0ccf7137cc2d8d43420e957d748c31a57ea7e1ac40fc6dd1",
+      "selection_reason": "RELEVANT_UNBOUND",
+      "score": 32,
+      "estimated_minutes": 2,
+      "top_five": true
+    },
+    {
+      "id": "Q02",
+      "question_sha256": "c02e9cfcc1e52da6bff7cf3ec40e71e7914122e0e615c85d6c24ff4150b4bf0b",
+      "selection_reason": "RELEVANT_UNBOUND",
+      "score": 29,
+      "estimated_minutes": 2,
+      "top_five": true
+    },
+    {
+      "id": "Q03",
+      "question_sha256": "6921ec78cf298c9907e6ab38730b82baf667031e6f50033fe0661927ab824a76",
+      "selection_reason": "RELEVANT_BOUND",
+      "score": 35,
+      "estimated_minutes": 2,
+      "top_five": true
+    },
+    {
+      "id": "Q04",
+      "question_sha256": "9c94c081d549881a6b196027d0741362241146b994434a1f6372ed7dfed35058",
+      "selection_reason": "RELEVANT_BOUND",
+      "score": 29,
+      "estimated_minutes": 2,
+      "top_five": true
+    },
+    {
+      "id": "Q05",
+      "question_sha256": "de24e44b31aa73aa90eac42ef0bc56d53d81febd07a9b613f92c28bdcd83a7ee",
+      "selection_reason": "RELEVANT_BOUND",
+      "score": 25,
+      "estimated_minutes": 2,
+      "top_five": true
+    }
+  ],
+  "skipped_irrelevant": 0,
+  "estimated_minutes": 10,
+  "budget_minutes": 20.0,
+  "budget_exceeded": false,
+  "unscoped_questions": [],
+  "scope_unknown": false,
+  "warning": "Scope filtering is incomplete; investigate unknown scope; top five are not waived by budget."
+}

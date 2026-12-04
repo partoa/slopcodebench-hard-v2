@@ -6,6 +6,7 @@ import math
 import re
 
 from .values import decode_value
+from .expressions import evaluate_expression
 
 NUMERIC = (bool, int, float, Decimal)
 SEQUENCE = (list, tuple, deque)
@@ -106,7 +107,14 @@ def evaluate_case(case, observation, tolerance):
             return False
         error = observation.get("exception")
         operation = case["op"]
+        policy = case.get("tolerance", {"abs": tolerance, "rel": 0.0, "strict": False})
+        equal_values = lambda left, right: deep_equal(left, right, policy)
         if operation == "raises":
+            if error is None and case.get("raise_expression"):
+                try:
+                    evaluate_expression(case, decode_value(observation["value"]), equal_values)
+                except Exception as exc:
+                    error = {"types": [kind.__name__ for kind in type(exc).__mro__], "message": str(exc)}
             return exception_matches(error, case.get("exception", {}))
         if error is not None:
             return False
@@ -114,11 +122,13 @@ def evaluate_case(case, observation, tolerance):
             truth = observation.get("truth")
             return truth is (operation == "truthy")
         actual = decode_value(observation["value"])
+        if operation == "expression":
+            return bool(evaluate_expression(case, actual, equal_values))
         expected = decode_value(case["expected"])
         policy = case.get("tolerance", {"abs": tolerance, "rel": 0.0, "strict": False})
         equal = numeric_close(actual, expected, policy) if operation in ("close", "not_close") else deep_equal(actual, expected, policy)
         return not equal if operation in ("ne", "not_close") else equal
-    except (ValueError, TypeError, KeyError, ArithmeticError, re.error, RecursionError):
+    except (ValueError, TypeError, KeyError, ArithmeticError, re.error, RecursionError, IndexError, AttributeError):
         return False
 
 

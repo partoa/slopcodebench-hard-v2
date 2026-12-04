@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 from .discovery import DiscoveryError, discover, validate_binding
-from .generation import EXTENSIONS, read_config
+from .generation import EXTENSIONS, existing_config, read_config
 from .semantics import interpret_progress
 
 
@@ -34,13 +34,14 @@ def reconcile(ids, progress, process_failed):
 
 
 def run_tests(solution_path, tests_dir, language, timeout=30.0, tolerance=0.0):
+    tester = (Path(tests_dir) / ("tester." + EXTENSIONS[language])).resolve()
+    config = existing_config(tests_dir, language)
     try:
-        cases = discover(tests_dir)
+        cases = discover(tests_dir, config["entrypoint"] if config else None)
     except DiscoveryError:
         return error_result()
     ids = [case["id"] for case in cases]
     try:
-        tester = (Path(tests_dir) / ("tester." + EXTENSIONS[language])).resolve()
         if not tester.is_file():
             return error_result(ids)
         config = read_config(tester, language)

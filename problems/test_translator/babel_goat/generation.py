@@ -53,3 +53,14 @@ def read_config(tester, language):
         raise ValueError("tester metadata does not match target language")
     validate_entrypoint(config.get("entrypoint"))
     return config
+
+
+def existing_config(tests_dir, language):
+    """Read available binding metadata without changing error-path discovery effects."""
+    if language not in EXTENSIONS:
+        return None
+    tester = Path(tests_dir) / ("tester." + EXTENSIONS[language])
+    try:
+        return read_config(tester, language) if tester.is_file() else None
+    except (OSError, ValueError, TypeError, KeyError):
+        return None

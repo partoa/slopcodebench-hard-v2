@@ -69,7 +69,7 @@ def encode_literal(node, aliases=None):
         raise ValueErrorInSpec(str(exc)) from exc
 
 
-def encode_value(value):
+def encode_value(value, memo=None):
     if value is None:
         return {"t": "none"}
     if isinstance(value, bool):
@@ -82,26 +82,33 @@ def encode_value(value):
         return {"t": "decimal", "v": str(value)}
     if isinstance(value, str):
         return {"t": "str", "v": value}
+    if not isinstance(value, (list, tuple, deque, set, frozenset, dict)):
+        raise ValueErrorInSpec("unsupported value type: " + type(value).__name__)
+    memo = {} if memo is None else memo
+    if id(value) in memo:
+        return {"t": "ref", "v": memo[id(value)]}
+    identity = len(memo)
+    memo[id(value)] = identity
     if isinstance(value, (list, tuple, deque)):
         kind = "deque" if isinstance(value, deque) else "tuple" if isinstance(value, tuple) else "list"
-        result = {"t": kind, "v": [encode_value(item) for item in value]}
-        if isinstance(value, deque):
+        result = {"t": kind, "id": identity, "v": [encode_value(item, memo) for item in value]}
+        if kind == "deque":
             result["maxlen"] = value.maxlen
         return result
     if isinstance(value, (set, frozenset)):
-        return {"t": "frozenset" if isinstance(value, frozenset) else "set",
-                "v": [encode_value(item) for item in value]}
-    if isinstance(value, dict):
-        kind = "counter" if isinstance(value, Counter) else "defaultdict" if isinstance(value, defaultdict) else "dict"
-        result = {"t": kind, "v": [[key if isinstance(key, str) else encode_value(key), encode_value(item)]
-                                    for key, item in value.items()]}
-        if isinstance(value, defaultdict):
-            result["factory"] = next((name for name, factory in FACTORIES.items() if factory is value.default_factory), None)
-        return result
-    raise ValueErrorInSpec("unsupported value type: " + type(value).__name__)
+        return {"t": "frozenset" if isinstance(value, frozenset) else "set", "id": identity,
+                "v": [encode_value(item, memo) for item in value]}
+    kind = "counter" if isinstance(value, Counter) else "defaultdict" if isinstance(value, defaultdict) else "dict"
+    result = {"t": kind, "id": identity,
+              "v": [[key if isinstance(key, str) else encode_value(key, memo), encode_value(item, memo)]
+                    for key, item in value.items()]}
+    if kind == "defaultdict":
+        result["factory"] = next((name for name, factory in FACTORIES.items() if factory is value.default_factory), None)
+    return result
 
 
-def decode_value(value):
+def decode_value(value, memo=None):
+    memo = {} if memo is None else memo
     kind = value["t"]
     if kind == "none":
         return None
@@ -109,17 +116,27 @@ def decode_value(value):
         return value["v"]
     if kind in ("int", "float", "decimal"):
         return {"int": int, "float": float, "decimal": Decimal}[kind](value["v"])
+    if kind == "ref":
+        return memo[value["v"]]
     if kind in ("list", "tuple", "set", "frozenset", "deque"):
-        items = [decode_value(item) for item in value["v"]]
-        if kind == "deque":
-            return deque(items, maxlen=value.get("maxlen"))
-        return {"list": list, "tuple": tuple, "set": set, "frozenset": frozenset}[kind](items)
+        result = deque(maxlen=value.get("maxlen")) if kind == "deque" else set() if kind == "set" else []
+        if "id" in value:
+            memo[value["id"]] = result
+        for item in value["v"]:
+            decoded = decode_value(item, memo)
+            result.add(decoded) if kind == "set" else result.append(decoded)
+        if kind in ("tuple", "frozenset"):
+            result = {"tuple": tuple, "frozenset": frozenset}[kind](result)
+            if "id" in value:
+                memo[value["id"]] = result
+        return result
     if kind in ("dict", "counter", "defaultdict"):
-        entries = {(key if isinstance(key, str) else decode_value(key)): decode_value(item)
-                   for key, item in value["v"]}
-        if kind == "counter":
-            return Counter(entries)
-        if kind == "defaultdict":
-            return defaultdict(FACTORIES.get(value.get("factory")), entries)
-        return entries
+        result = Counter() if kind == "counter" else defaultdict(FACTORIES.get(value.get("factory"))) if kind == "defaultdict" else {}
+        if "id" in value:
+            memo[value["id"]] = result
+        for key, item in value["v"]:
+            decoded_key = key if isinstance(key, str) else decode_value(key, memo)
+            decoded_item = decode_value(item, memo)
+            result[decoded_key] = decoded_item
+        return result
     raise ValueErrorInSpec("unsupported encoded value")

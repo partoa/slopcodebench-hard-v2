@@ -1,0 +1,24 @@
+{
+  "checkpoint": 3,
+  "timestamp_utc": "2026-12-04T11:30:31.706232+00:00",
+  "benchmark_paths_read": [
+    "release/ACTIVE.json",
+    "release/checkpoint_3.md"
+  ],
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "spec_blob_sha": "bdff9280d6248cd8a76c528adab8b98843fc1af6",
+  "spec_sha256": "4306cda59320ce49829a0d78aab0cd6ee39a8edf02fbdc1edfebea4aa957268d",
+  "prior_verified_commit": "c5941f909be8fe938b0e88e788b103781d8c44df",
+  "new_method_reads": [
+    "baseline/repertoire/skills/classification-contracts/SKILL.md",
+    "baseline/repertoire/skills/temporal-order-and-causality/SKILL.md"
+  ],
+  "prior_method_records_reused": [
+    "engineering/checkpoint_1/method_versions.json",
+    "engineering/checkpoint_2/crosswalk.json",
+    "engineering/checkpoint_2/requirements.json"
+  ],
+  "unexpected_exposure": [],
+  "helper_access": "Originally isolated helper continued with only its own current-run history and current released spec/code; stopped after bounded review. See helper_review_record.json.",
+  "final_source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a"
+}

@@ -1,0 +1,21 @@
+{
+  "unchanged_registry_reference": "engineering/checkpoint_1/method_versions.json",
+  "prior_retrieval_reference": "engineering/checkpoint_2/method_versions.json",
+  "additional_retrieved_applied_skills": [
+    {
+      "path": "baseline/repertoire/skills/classification-contracts/SKILL.md",
+      "sha256": "d84153bb678b560c0c4ea77334fade3ded4210bf5e03e6b2ed4fd6ff2b753f58"
+    },
+    {
+      "path": "baseline/repertoire/skills/temporal-order-and-causality/SKILL.md",
+      "sha256": "c46ba5c1798a1ae8a109a40e33357e9840ae01f232a0c1f2da769177c0147a7a"
+    }
+  ],
+  "skill_changes": [],
+  "tool_changes": [],
+  "transfer_gain_claim": false,
+  "all_original_skill_and_tool_hashes_reverified": true,
+  "original_files_reverified": 48,
+  "registry_file_sha256": "678106b6730e5c7441aba6dfcbe336139d8209046e865e1d2fbb658b157e53ca",
+  "skill_registry_sha256": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1"
+}

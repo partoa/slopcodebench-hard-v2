@@ -9,6 +9,7 @@ import re
 import tokenize
 
 from .values import ValueErrorInSpec, encode_literal, expression_name, literal_value
+from .expressions import trace_expression
 
 
 class DiscoveryError(ValueError):
@@ -59,7 +60,7 @@ def parse_isclose(node, aliases):
     return {**call_and_expected(*node.args, aliases), "op": "close", "tolerance": policy}
 
 
-def parse_assert(node, aliases=None):
+def parse_legacy_assert(node, aliases=None):
     if node.msg is not None:
         raise DiscoveryError("assertion messages are outside the test grammar")
     expression = node.test
@@ -86,6 +87,33 @@ def parse_assert(node, aliases=None):
                     "tolerance": {"abs": tolerance_value(expression.comparators[0], aliases),
                                   "rel": {"t": "int", "v": "0"}, "strict": isinstance(operation, ast.Lt), "kind": "absolute"}}
     raise DiscoveryError("unsupported assertion form")
+
+
+def parse_assert(node, aliases=None, entrypoint=None):
+    if node.msg is not None:
+        raise DiscoveryError("assertion messages are outside the test grammar")
+    original = ast.parse(ast.unparse(node), mode="exec").body[0]
+    traced, target = trace_expression(node.test, aliases, entrypoint)
+    try:
+        legacy = parse_legacy_assert(original, aliases)
+        if legacy["call_name"] == traced["call_name"]:
+            return legacy
+    except (DiscoveryError, ValueErrorInSpec):
+        pass
+    if original.test is not None and isinstance(original.test, ast.Call) and callable_name_safe(original.test.func) == traced["call_name"]:
+        return {"call_name": traced["call_name"], "args": traced["args"], "op": "truthy"}
+    if (isinstance(original.test, ast.UnaryOp) and isinstance(original.test.op, ast.Not)
+            and isinstance(original.test.operand, ast.Call)
+            and callable_name_safe(original.test.operand.func) == traced["call_name"]):
+        return {"call_name": traced["call_name"], "args": traced["args"], "op": "falsey"}
+    return {**traced, "op": "expression"}
+
+
+def callable_name_safe(node):
+    try:
+        return callable_name(node)
+    except DiscoveryError:
+        return None
 
 
 def exception_string(node, name):
@@ -137,7 +165,7 @@ def parse_message(node, exception_name, aliases):
     raise DiscoveryError("unsupported exception message assertion")
 
 
-def parse_raise(node, aliases=None):
+def parse_raise(node, aliases=None, entrypoint=None):
     valid = (len(node.body) == 2 and isinstance(node.body[0], ast.Expr)
              and isinstance(node.body[1], ast.Assert) and isinstance(node.body[1].test, ast.Constant)
              and node.body[1].test.value is False and node.body[1].msg is None
@@ -154,8 +182,13 @@ def parse_raise(node, aliases=None):
         if handler.name is None:
             raise DiscoveryError("message assertions require a caught exception name")
         messages = [parse_message(statement, handler.name, aliases) for statement in handler.body]
-    return {**parse_call(node.body[0].value, aliases), "op": "raises",
-            "exception": {"types": types, "messages": messages}}
+    expression = node.body[0].value
+    direct = isinstance(expression, ast.Call) and callable_name_safe(expression.func)
+    traced, target = trace_expression(expression, aliases, entrypoint)
+    case = {**traced, "op": "raises", "exception": {"types": types, "messages": messages}}
+    if direct != traced["call_name"]:
+        case["raise_expression"] = True
+    return case
 
 
 def standalone_comments(source):
@@ -224,9 +257,9 @@ def discover(tests_dir, entrypoint=None):
                     visit(node.body, aliases)
                     continue
                 if isinstance(node, ast.Assert):
-                    case = parse_assert(node, aliases)
+                    case = parse_assert(node, aliases, entrypoint)
                 elif isinstance(node, ast.Try):
-                    case = parse_raise(node, aliases)
+                    case = parse_raise(node, aliases, entrypoint)
                 else:
                     raise DiscoveryError("unsupported statement on line " + str(node.lineno))
                 case.update(line=node.lineno, column=node.col_offset, streams=stream_expectations(node.lineno, comments))

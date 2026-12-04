@@ -14,7 +14,9 @@ class DecimalValue extends Number {
   constructor(text) { super(Number(text)); this.decimalText = text; }
 }
 
-function decode(value) {
+const VALUE_META = Symbol('babel.value.meta');
+
+function decode(value, memo = new Map()) {
   switch (value.t) {
     case 'none': return null;
     case 'bool': case 'str': return value.v;
@@ -25,23 +27,42 @@ function decode(value) {
     }
     case 'float': return value.v === 'inf' ? Infinity : value.v === '-inf' ? -Infinity : Number(value.v);
     case 'decimal': return new DecimalValue(value.v);
-    case 'list': case 'tuple': case 'deque': return value.v.map(decode);
-    case 'set': case 'frozenset': return new Set(value.v.map(decode));
+    case 'ref': {
+      if (!memo.has(value.v)) throw new Error('unknown value reference');
+      return memo.get(value.v);
+    }
+    case 'list': case 'tuple': case 'deque': {
+      const result = [];
+      if (value.id !== undefined) memo.set(value.id, result);
+      for (const item of value.v) result.push(decode(item, memo));
+      Object.defineProperty(result, VALUE_KIND, {value: value.t});
+      Object.defineProperty(result, VALUE_META, {value: {maxlen: value.maxlen}});
+      return result;
+    }
+    case 'set': case 'frozenset': {
+      const result = new Set();
+      if (value.id !== undefined) memo.set(value.id, result);
+      for (const item of value.v) result.add(decode(item, memo));
+      Object.defineProperty(result, VALUE_KIND, {value: value.t});
+      return result;
+    }
     case 'dict': case 'counter': case 'defaultdict': {
       const stringKeys = value.v.every(([key]) => typeof key === 'string');
       const object = stringKeys ? {} : new Map();
+      if (value.id !== undefined) memo.set(value.id, object);
       for (const [key, item] of value.v) {
-        if (stringKeys) Object.defineProperty(object, key, {value: decode(item), enumerable: true, writable: true, configurable: true});
-        else object.set(typeof key === 'string' ? key : decode(key), decode(item));
+        if (stringKeys) Object.defineProperty(object, key, {value: decode(item, memo), enumerable: true, writable: true, configurable: true});
+        else object.set(typeof key === 'string' ? key : decode(key, memo), decode(item, memo));
       }
       Object.defineProperty(object, VALUE_KIND, {value: value.t});
+      Object.defineProperty(object, VALUE_META, {value: {factory: value.factory}});
       return object;
     }
     default: throw new Error('unsupported encoded value');
   }
 }
 
-function encode(value, hashable = false, active = new Set()) {
+function encode(value, hashable = false, memo = new Map()) {
   if (value === null) return {t: 'none'};
   if (typeof value === 'boolean') return {t: 'bool', v: value};
   if (typeof value === 'string') return {t: 'str', v: value};
@@ -49,18 +70,25 @@ function encode(value, hashable = false, active = new Set()) {
   if (typeof value === 'number') return {t: Number.isSafeInteger(value) ? 'int' : 'float', v: String(value)};
   if (value instanceof DecimalValue) return {t: 'decimal', v: value.decimalText};
   if (value === undefined || typeof value === 'function' || typeof value === 'symbol') return {t: 'opaque'};
-  if (active.has(value)) throw new Error('cyclic return value');
-  active.add(value);
-  try {
-    const tag = Object.prototype.toString.call(value);
-    if (Array.isArray(value)) return {t: hashable ? 'tuple' : 'list', v: value.map(item => encode(item, hashable, active))};
-    if (tag === '[object Set]') return {t: hashable ? 'frozenset' : 'set', v: [...value].map(item => encode(item, true, active))};
-    if (tag === '[object Map]') return {t: value[VALUE_KIND] || 'dict', v: [...value].map(([key, item]) =>
-      [typeof key === 'string' ? key : encode(key, true, active), encode(item, false, active)])};
-    return {t: value[VALUE_KIND] || 'dict', v: Object.keys(value).map(key => [key, encode(value[key], false, active)])};
-  } finally {
-    active.delete(value);
+  if (memo.has(value)) return {t: 'ref', v: memo.get(value)};
+  const identity = memo.size;
+  memo.set(value, identity);
+  const tag = Object.prototype.toString.call(value);
+  if (Array.isArray(value)) {
+    const kind = hashable ? 'tuple' : value[VALUE_KIND] || 'list';
+    const result = {t: kind, id: identity, v: value.map(item => encode(item, hashable, memo))};
+    if (kind === 'deque') result.maxlen = value[VALUE_META]?.maxlen ?? null;
+    return result;
   }
+  if (tag === '[object Set]') return {t: hashable ? 'frozenset' : value[VALUE_KIND] || 'set',
+    id: identity, v: [...value].map(item => encode(item, true, memo))};
+  const kind = value[VALUE_KIND] || 'dict';
+  const entries = tag === '[object Map]' ? [...value].map(([key, item]) =>
+    [typeof key === 'string' ? key : encode(key, true, memo), encode(item, false, memo)])
+    : Object.keys(value).map(key => [key, encode(value[key], false, memo)]);
+  const result = {t: kind, id: identity, v: entries};
+  if (kind === 'defaultdict') result.factory = value[VALUE_META]?.factory ?? null;
+  return result;
 }
 
 function truthy(value) {
@@ -250,14 +278,14 @@ function exceptionInfo(error) {
 }
 
 async function observe(test, callable) {
-  const captured = await captureStreams(() => callable(...test.args.map(decode)));
+  const captured = await captureStreams(() => callable(...test.args.map(value => decode(value))));
   const observation = {id: test.id, exception: captured.raised ? exceptionInfo(captured.error) : null,
     stdout: captured.stdout, stderr: captured.stderr, truth: false};
   if (!captured.raised) {
     if (test.op === 'truthy' || test.op === 'falsey') {
       try { observation.truth = truthy(captured.value); }
       catch (_) { observation.inspection_error = true; }
-    } else if (test.op !== 'raises') {
+    } else if ((test.op !== 'raises' || test.raise_expression)) {
       try { observation.value = encode(captured.value); }
       catch (_) { observation.value = {t: 'opaque'}; }
     }

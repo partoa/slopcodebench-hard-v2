@@ -1,0 +1,985 @@
+{
+  "checkpoint": 3,
+  "reused_method_versions": "engineering/checkpoint_1/method_versions.json; engineering/checkpoint_2/method_versions.json",
+  "new_methods": [
+    "classification-contracts",
+    "temporal-order-and-causality"
+  ],
+  "release_review": "release_review.md",
+  "records": [
+    {
+      "obligation": "R01",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R01",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R01"
+    },
+    {
+      "obligation": "R02",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R02",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R02"
+    },
+    {
+      "obligation": "R03",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R03",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R03"
+    },
+    {
+      "obligation": "R04",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R04",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R04"
+    },
+    {
+      "obligation": "R05",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R05",
+      "review": "Trace validation now rejects multiple/unknown/skipped calls before publication. Primitive numeric comparisons are newly valid; remaining invalid grammar and artifact non-effects are preserved.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R05"
+    },
+    {
+      "obligation": "R06",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R06",
+      "review": "Trace validation now rejects multiple/unknown/skipped calls before publication. Primitive numeric comparisons are newly valid; remaining invalid grammar and artifact non-effects are preserved.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R06"
+    },
+    {
+      "obligation": "R07",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R07",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R07",
+      "post_implementation_review": "Own error-path review demonstrated six failing builtin-name/invalid-option ID cases. Normal and usage-error paths now share optional artifact metadata reading; without metadata, safe hypothetical primitive binding can retain IDs for an error result, never authorize execution."
+    },
+    {
+      "obligation": "R08",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R08",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R08"
+    },
+    {
+      "obligation": "R09",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R09",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R09",
+      "post_implementation_review": "Own error-path review demonstrated six failing builtin-name/invalid-option ID cases. Normal and usage-error paths now share optional artifact metadata reading; without metadata, safe hypothetical primitive binding can retain IDs for an error result, never authorize execution."
+    },
+    {
+      "obligation": "R10",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R10",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R10",
+      "post_implementation_review": "Own error-path review demonstrated six failing builtin-name/invalid-option ID cases. Normal and usage-error paths now share optional artifact metadata reading; without metadata, safe hypothetical primitive binding can retain IDs for an error result, never authorize execution."
+    },
+    {
+      "obligation": "R11",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R11",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R11",
+      "post_implementation_review": "Own error-path review demonstrated six failing builtin-name/invalid-option ID cases. Normal and usage-error paths now share optional artifact metadata reading; without metadata, safe hypothetical primitive binding can retain IDs for an error result, never authorize execution."
+    },
+    {
+      "obligation": "R12",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R12",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R12",
+      "post_implementation_review": "Own error-path review demonstrated six failing builtin-name/invalid-option ID cases. Normal and usage-error paths now share optional artifact metadata reading; without metadata, safe hypothetical primitive binding can retain IDs for an error result, never authorize execution."
+    },
+    {
+      "obligation": "R13",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R13",
+      "review": "Trace validation now rejects multiple/unknown/skipped calls before publication. Primitive numeric comparisons are newly valid; remaining invalid grammar and artifact non-effects are preserved.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R13"
+    },
+    {
+      "obligation": "R14",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R14",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R14"
+    },
+    {
+      "obligation": "R15",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R15",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R15"
+    },
+    {
+      "obligation": "R16",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R16",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R16"
+    },
+    {
+      "obligation": "R17",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R17",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R17"
+    },
+    {
+      "obligation": "R18",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R18",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R18"
+    },
+    {
+      "obligation": "R19",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R19",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R19"
+    },
+    {
+      "obligation": "R20",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R20",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R20"
+    },
+    {
+      "obligation": "R21",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R21",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R21"
+    },
+    {
+      "obligation": "R22",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R22",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R22"
+    },
+    {
+      "obligation": "R23",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R23",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R23"
+    },
+    {
+      "obligation": "R24",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R24",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R24"
+    },
+    {
+      "obligation": "R25",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R25",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R25"
+    },
+    {
+      "obligation": "R26",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R26",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R26"
+    },
+    {
+      "obligation": "R27",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R27",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R27"
+    },
+    {
+      "obligation": "R28",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R28",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R28"
+    },
+    {
+      "obligation": "R29",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R29",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R29"
+    },
+    {
+      "obligation": "R30",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R30",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R30"
+    },
+    {
+      "obligation": "R31",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R31",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R31"
+    },
+    {
+      "obligation": "R32",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R32",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R32"
+    },
+    {
+      "obligation": "R33",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R33",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R33"
+    },
+    {
+      "obligation": "R34",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R34",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R34"
+    },
+    {
+      "obligation": "R35",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R35",
+      "review": "The expression module does not change this released obligation. Current cumulative CLI checks revalidate its owning boundary after discovery/runtime integration.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R35"
+    },
+    {
+      "obligation": "R36",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R36",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R36"
+    },
+    {
+      "obligation": "R37",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R37",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R37"
+    },
+    {
+      "obligation": "R38",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R38",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R38"
+    },
+    {
+      "obligation": "R39",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R39",
+      "review": "Valid artifact metadata is now read before discovery to disambiguate entrypoint names that overlap primitive helpers. Missing/corrupt artifact coverage, no writes, and callable resolution must retain their inherited behavior.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R39"
+    },
+    {
+      "obligation": "R40",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: R40",
+      "review": "Trace validation now rejects multiple/unknown/skipped calls before publication. Primitive numeric comparisons are newly valid; remaining invalid grammar and artifact non-effects are preserved.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: R40"
+    },
+    {
+      "obligation": "C201",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C201",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C201"
+    },
+    {
+      "obligation": "C202",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C202",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C202"
+    },
+    {
+      "obligation": "C203",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C203",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C203"
+    },
+    {
+      "obligation": "C204",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C204",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C204"
+    },
+    {
+      "obligation": "C205",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C205",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C205"
+    },
+    {
+      "obligation": "C206",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C206",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C206"
+    },
+    {
+      "obligation": "C207",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C207",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C207"
+    },
+    {
+      "obligation": "C208",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C208",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C208"
+    },
+    {
+      "obligation": "C209",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C209",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C209"
+    },
+    {
+      "obligation": "C210",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C210",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C210"
+    },
+    {
+      "obligation": "C211",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C211",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C211"
+    },
+    {
+      "obligation": "C212",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C212",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C212"
+    },
+    {
+      "obligation": "C213",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C213",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C213"
+    },
+    {
+      "obligation": "C214",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C214",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C214"
+    },
+    {
+      "obligation": "C215",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C215",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C215"
+    },
+    {
+      "obligation": "C216",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C216",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C216"
+    },
+    {
+      "obligation": "C217",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C217",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C217"
+    },
+    {
+      "obligation": "C218",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: C218",
+      "review": "General expressions compose with inherited comparison, truth, value and exception semantics. Direct truth still observes the actual runtime value; engine inspection cannot manufacture an invocation exception, while explicitly requested primitive operations may raise.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C218"
+    },
+    {
+      "obligation": "C301",
+      "authority": "release/checkpoint_3.md / Single-call constraint",
+      "meaning": "Each test is traceable to exactly one entrypoint invocation.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Single-call constraint supplies the obligation: Each test is traceable to exactly one entrypoint invocation."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exactly one invocation is explicit. Rejecting unreachable call sites and all repeated comprehension contexts is a documented conservative interpretation; no native execution is claimed for a skipped call."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts establishes selected/primitive/unknown call classes and priority. Temporal-order-and-causality examines conditional reachability and repeated contexts; exact output is an invocation-count witness."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "A stream-counting solution emits exactly once for chained comparison, reachable short circuit, a repeated returned value and a first comprehension iterable; a skipped call is rejected. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C301",
+      "post_implementation_review": "Independent review found a helper-name callback escape. All noncall references to the selected entrypoint are now rejected; explicit calls and primitive callbacks have distinct bindings."
+    },
+    {
+      "obligation": "C302",
+      "authority": "release/checkpoint_3.md / Single-call constraint",
+      "meaning": "Multiple entrypoint calls in one test are unsupported.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Single-call constraint supplies the obligation: Multiple entrypoint calls in one test are unsupported."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exactly one invocation is explicit. Rejecting unreachable call sites and all repeated comprehension contexts is a documented conservative interpretation; no native execution is claimed for a skipped call."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts establishes selected/primitive/unknown call classes and priority. Temporal-order-and-causality examines conditional reachability and repeated contexts; exact output is an invocation-count witness."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Reject two, nested, conditional-alternative and short-circuited multiple call sites before tester publication. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C302",
+      "post_implementation_review": "Independent review found a helper-name callback escape. All noncall references to the selected entrypoint are now rejected; explicit calls and primitive callbacks have distinct bindings."
+    },
+    {
+      "obligation": "C303",
+      "authority": "release/checkpoint_3.md / No multi-function calls",
+      "meaning": "Tests depend on no other calls except primitive operations and tolerance helpers.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / No multi-function calls supplies the obligation: Tests depend on no other calls except primitive operations and tolerance helpers."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exactly one invocation is explicit. Rejecting unreachable call sites and all repeated comprehension contexts is a documented conservative interpretation; no native execution is claimed for a skipped call."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts establishes selected/primitive/unknown call classes and priority. Temporal-order-and-causality examines conditional reachability and repeated contexts; exact output is an invocation-count witness."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Unknown wrapper, argument and unrelated calls are rejected without changing artifacts; allowed primitive helpers are accepted. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C303",
+      "post_implementation_review": "Independent review found a helper-name callback escape. All noncall references to the selected entrypoint are now rejected; explicit calls and primitive callbacks have distinct bindings."
+    },
+    {
+      "obligation": "C304",
+      "authority": "release/checkpoint_3.md / Primitive operation coverage",
+      "meaning": "Support primitive operations over numbers.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Primitive operation coverage supplies the obligation: Support primitive operations over numbers."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Arithmetic, unary, integer bit operations, conversion, rounding and comparisons have positive and contrasting negative oracles. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C304"
+    },
+    {
+      "obligation": "C305",
+      "authority": "release/checkpoint_3.md / Primitive operation coverage",
+      "meaning": "Support primitive operations over strings.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Primitive operation coverage supplies the obligation: Support primitive operations over strings."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Slicing, concatenation, repetition, membership and primitive string methods preserve Python test meaning. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C305"
+    },
+    {
+      "obligation": "C306",
+      "authority": "release/checkpoint_3.md / Primitive operation coverage",
+      "meaning": "Support primitive operations over containers.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Primitive operation coverage supplies the obligation: Support primitive operations over containers."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Indexing/slicing, length, membership, concatenation, repetition, sorting, aggregate operations and collection operations compose. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C306",
+      "post_implementation_review": "Independent native list-repetition probe disproved tree-only argument encoding. Tagged container definitions/references now preserve shared mutable graph structure through both runtimes and back into expressions; arbitrary cyclic/immutable graph coverage remains limited."
+    },
+    {
+      "obligation": "C307",
+      "authority": "release/checkpoint_3.md / Primitive operation coverage",
+      "meaning": "Primitive operations work inside traceability.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Primitive operation coverage supplies the obligation: Primitive operations work inside traceability."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Primitives may wrap the one returned value, construct arguments and expected values, and nest; unknown or repeated callbacks cannot bypass the call rule. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C307",
+      "post_implementation_review": "Independent native list-repetition probe disproved tree-only argument encoding. Tagged container definitions/references now preserve shared mutable graph structure through both runtimes and back into expressions; arbitrary cyclic/immutable graph coverage remains limited."
+    },
+    {
+      "obligation": "C308",
+      "authority": "release/checkpoint_3.md / Example: RHS call",
+      "meaning": "Support assert 3 == add(1,2).",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Example: RHS call supplies the obligation: Support assert 3 == add(1,2)."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "RHS-call equality passes for 3 and fails for a distinct returned value; default tolerance remains applicable. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C308"
+    },
+    {
+      "obligation": "C309",
+      "authority": "release/checkpoint_3.md / Example: membership",
+      "meaning": "Support assert add(1,2) in [1,2,3].",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Example: membership supplies the obligation: Support assert add(1,2) in [1,2,3]."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Returned 3 is a member and 4 is not; membership also accepts a returned container. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C309"
+    },
+    {
+      "obligation": "C310",
+      "authority": "release/checkpoint_3.md / Example: sorted",
+      "meaning": "Support assert sorted(f([3,1,2])) == [1,2,3].",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_3.md / Example: sorted supplies the obligation: Support assert sorted(f([3,1,2])) == [1,2,3]."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Test authors receive one result for the original assertion; primitive composition must not silently replace the selected call, add calls, or accept an unrelated helper."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Q01 retains incomplete primitive-helper breadth and cross-language representation details; Q02 retains trace rejection taxonomy. The published examples fix the required members but not an exhaustive whitelist."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Classification-contracts distinguishes selected calls from primitive helpers; temporal-order-and-causality follows prefix evaluation, one invocation, then result expression. Independent Python arithmetic/container results supply oracles."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "The worker owns AST validation and primitive evaluation. The supplied solution executes externally in its actual runtime; unknown calls in tests.py never receive that authority. No OS sandbox claim is made."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "expressions.py validates/traces and compiles the returned-value expression; discovery.py preserves IDs; templates invoke once; semantics.py applies the expression; execution.py reconciles the public partition."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Unsorted returned values sort before comparison; wrong contents fail. The actual CLI and real runtime are the acceptance boundary; raw stdout/stderr/exit/source identities are retained."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The new release triggered this review before code edits. The clean helper supplied independent spec-only contrasts; any demonstrated current-code defect must be corrected and cumulatively rerun before freeze."
+        }
+      },
+      "conditional_methods": [
+        "classification-contracts",
+        "temporal-order-and-causality",
+        "verification-and-oracles",
+        "integration-realization",
+        "error-contracts"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json :: C310"
+    },
+    {
+      "obligation": "D01",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: D01",
+      "review": "Reused prior full applicability. D05 continues to separate invocation errors from inspection; explicitly requested source primitive operations now have their own justified exception evaluation. The other safe discovery, coverage, process and evidence boundaries remain owned and are rechecked.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D02",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: D02",
+      "review": "Reused prior full applicability. D05 continues to separate invocation errors from inspection; explicitly requested source primitive operations now have their own justified exception evaluation. The other safe discovery, coverage, process and evidence boundaries remain owned and are rechecked.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D03",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: D03",
+      "review": "Reused prior full applicability. D05 continues to separate invocation errors from inspection; explicitly requested source primitive operations now have their own justified exception evaluation. The other safe discovery, coverage, process and evidence boundaries remain owned and are rechecked.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D04",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: D04",
+      "review": "Reused prior full applicability. D05 continues to separate invocation errors from inspection; explicitly requested source primitive operations now have their own justified exception evaluation. The other safe discovery, coverage, process and evidence boundaries remain owned and are rechecked.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D05",
+      "prior_core_axes_reference": "engineering/checkpoint_2/crosswalk.json :: D05",
+      "review": "Reused prior full applicability. D05 continues to separate invocation errors from inspection; explicitly requested source primitive operations now have their own justified exception evaluation. The other safe discovery, coverage, process and evidence boundaries remain owned and are rechecked.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D06",
+      "authority": "Accepted internal architecture supporting C301\u2013C310",
+      "meaning": "Trace compilation and comparison evaluation share one explicit primitive namespace and keep actual call count distinct from result reuse.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "Single invocation plus primitive composition requires a representation with one external call and explicit post-call operations."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A pass must represent the requested expression and one actual solution invocation."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "A proxy based only on syntactic call count misses short-circuit and repeated-context behavior; cross-language primitive identity remains bounded."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use ordered prefix tracing, grammar classification, independent native oracles, and error-origin separation."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Only registered primitive operations execute during discovery/parent evaluation; solution code is not executed while discovering."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "Metadata establishes call identity; immutable observed primitive values cross the runner/semantic boundary."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Use exact single stdout output and unknown/multiple/skipped-call rejection contrasts, preserving generation non-effects."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review implementation findings, cumulative regressions and source-aware sensors before freezing."
+        }
+      },
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_3/raw/suite_final.junit.xml; engineering/checkpoint_3/requirement_evidence_index.json; helper_review_record.json; app_manifest.json",
+      "post_implementation_review": "One-call identity must include function references, not only Call syntax. Shared container references are semantic information, not serialization duplication. Helper findings led to both corrections."
+    }
+  ],
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a"
+}

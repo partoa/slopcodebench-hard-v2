@@ -1,0 +1,10 @@
+{
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+  "source_files": 18,
+  "suite_start_matches_current": true,
+  "all_final_invocation_file_maps_match_current": true,
+  "final_cli_records": 605,
+  "final_junit_cases": 268,
+  "all_passed": true,
+  "per_invocation_aggregate_uses_app_relative_paths": true
+}

@@ -1,0 +1,2508 @@
+{
+  "checkpoint": 3,
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+  "requirements": {
+    "R01": {
+      "authored_checks": [
+        "test_cli_invocation"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_cli_invocation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_cli_invocation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_cli_invocation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0062_generate.json",
+        "engineering/checkpoint_3/raw/final/0063_test.json",
+        "engineering/checkpoint_3/raw/final/0064_test.json",
+        "engineering/checkpoint_3/raw/final/0065_generate.json",
+        "engineering/checkpoint_3/raw/final/0066_test.json",
+        "engineering/checkpoint_3/raw/final/0067_test.json",
+        "engineering/checkpoint_3/raw/final/0068_generate.json",
+        "engineering/checkpoint_3/raw/final/0069_test.json",
+        "engineering/checkpoint_3/raw/final/0070_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R02": {
+      "authored_checks": [
+        "test_languages_and_invalid_language"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_languages_and_invalid_language[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_languages_and_invalid_language[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_languages_and_invalid_language[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0074_generate.json",
+        "engineering/checkpoint_3/raw/final/0075_generate.json",
+        "engineering/checkpoint_3/raw/final/0076_test.json",
+        "engineering/checkpoint_3/raw/final/0077_generate.json",
+        "engineering/checkpoint_3/raw/final/0078_generate.json",
+        "engineering/checkpoint_3/raw/final/0079_test.json",
+        "engineering/checkpoint_3/raw/final/0080_generate.json",
+        "engineering/checkpoint_3/raw/final/0081_generate.json",
+        "engineering/checkpoint_3/raw/final/0082_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R03": {
+      "authored_checks": [
+        "test_generate_target_file"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0071_generate.json",
+        "engineering/checkpoint_3/raw/final/0072_generate.json",
+        "engineering/checkpoint_3/raw/final/0073_generate.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R04": {
+      "authored_checks": [
+        "test_generate_target_file"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_target_file[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0071_generate.json",
+        "engineering/checkpoint_3/raw/final/0072_generate.json",
+        "engineering/checkpoint_3/raw/final/0073_generate.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R05": {
+      "authored_checks": [
+        "test_generate_failure_preserves_artifacts"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0083_generate.json",
+        "engineering/checkpoint_3/raw/final/0084_generate.json",
+        "engineering/checkpoint_3/raw/final/0085_generate.json",
+        "engineering/checkpoint_3/raw/final/0086_generate.json",
+        "engineering/checkpoint_3/raw/final/0087_generate.json",
+        "engineering/checkpoint_3/raw/final/0088_generate.json",
+        "engineering/checkpoint_3/raw/final/0089_generate.json",
+        "engineering/checkpoint_3/raw/final/0090_generate.json",
+        "engineering/checkpoint_3/raw/final/0091_generate.json",
+        "engineering/checkpoint_3/raw/final/0092_generate.json",
+        "engineering/checkpoint_3/raw/final/0093_generate.json",
+        "engineering/checkpoint_3/raw/final/0094_generate.json",
+        "engineering/checkpoint_3/raw/final/0095_generate.json",
+        "engineering/checkpoint_3/raw/final/0096_generate.json",
+        "engineering/checkpoint_3/raw/final/0097_generate.json",
+        "engineering/checkpoint_3/raw/final/0098_generate.json",
+        "engineering/checkpoint_3/raw/final/0099_generate.json",
+        "engineering/checkpoint_3/raw/final/0100_generate.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R06": {
+      "authored_checks": [
+        "test_generate_failure_preserves_artifacts"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[None-True-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[assert (\\n-True-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-False-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_failure_preserves_artifacts[value = 1\\nassert solve(value) == 1\\n-True-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0083_generate.json",
+        "engineering/checkpoint_3/raw/final/0084_generate.json",
+        "engineering/checkpoint_3/raw/final/0085_generate.json",
+        "engineering/checkpoint_3/raw/final/0086_generate.json",
+        "engineering/checkpoint_3/raw/final/0087_generate.json",
+        "engineering/checkpoint_3/raw/final/0088_generate.json",
+        "engineering/checkpoint_3/raw/final/0089_generate.json",
+        "engineering/checkpoint_3/raw/final/0090_generate.json",
+        "engineering/checkpoint_3/raw/final/0091_generate.json",
+        "engineering/checkpoint_3/raw/final/0092_generate.json",
+        "engineering/checkpoint_3/raw/final/0093_generate.json",
+        "engineering/checkpoint_3/raw/final/0094_generate.json",
+        "engineering/checkpoint_3/raw/final/0095_generate.json",
+        "engineering/checkpoint_3/raw/final/0096_generate.json",
+        "engineering/checkpoint_3/raw/final/0097_generate.json",
+        "engineering/checkpoint_3/raw/final/0098_generate.json",
+        "engineering/checkpoint_3/raw/final/0099_generate.json",
+        "engineering/checkpoint_3/raw/final/0100_generate.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R07": {
+      "authored_checks": [
+        "test_generate_required_for_each_language",
+        "test_entrypoint_primitive_name_priority"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_required_for_each_language[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_required_for_each_language[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_generate_required_for_each_language[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0101_test.json",
+        "engineering/checkpoint_3/raw/final/0102_test.json",
+        "engineering/checkpoint_3/raw/final/0103_test.json",
+        "engineering/checkpoint_3/raw/final/0561_generate.json",
+        "engineering/checkpoint_3/raw/final/0562_test.json",
+        "engineering/checkpoint_3/raw/final/0563_test.json",
+        "engineering/checkpoint_3/raw/final/0564_test.json",
+        "engineering/checkpoint_3/raw/final/0565_generate.json",
+        "engineering/checkpoint_3/raw/final/0566_test.json",
+        "engineering/checkpoint_3/raw/final/0567_test.json",
+        "engineering/checkpoint_3/raw/final/0568_test.json",
+        "engineering/checkpoint_3/raw/final/0569_generate.json",
+        "engineering/checkpoint_3/raw/final/0570_test.json",
+        "engineering/checkpoint_3/raw/final/0571_test.json",
+        "engineering/checkpoint_3/raw/final/0572_test.json",
+        "engineering/checkpoint_3/raw/final/0573_generate.json",
+        "engineering/checkpoint_3/raw/final/0574_test.json",
+        "engineering/checkpoint_3/raw/final/0575_test.json",
+        "engineering/checkpoint_3/raw/final/0576_test.json",
+        "engineering/checkpoint_3/raw/final/0577_generate.json",
+        "engineering/checkpoint_3/raw/final/0578_test.json",
+        "engineering/checkpoint_3/raw/final/0579_test.json",
+        "engineering/checkpoint_3/raw/final/0580_test.json",
+        "engineering/checkpoint_3/raw/final/0581_generate.json",
+        "engineering/checkpoint_3/raw/final/0582_test.json",
+        "engineering/checkpoint_3/raw/final/0583_test.json",
+        "engineering/checkpoint_3/raw/final/0584_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R08": {
+      "authored_checks": [
+        "test_test_never_modifies_testers"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_test_never_modifies_testers[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_test_never_modifies_testers[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_test_never_modifies_testers[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0104_generate.json",
+        "engineering/checkpoint_3/raw/final/0105_test.json",
+        "engineering/checkpoint_3/raw/final/0106_test.json",
+        "engineering/checkpoint_3/raw/final/0107_test.json",
+        "engineering/checkpoint_3/raw/final/0108_generate.json",
+        "engineering/checkpoint_3/raw/final/0109_test.json",
+        "engineering/checkpoint_3/raw/final/0110_test.json",
+        "engineering/checkpoint_3/raw/final/0111_test.json",
+        "engineering/checkpoint_3/raw/final/0112_generate.json",
+        "engineering/checkpoint_3/raw/final/0113_test.json",
+        "engineering/checkpoint_3/raw/final/0114_test.json",
+        "engineering/checkpoint_3/raw/final/0115_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R09": {
+      "authored_checks": [
+        "test_result_contract"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0116_generate.json",
+        "engineering/checkpoint_3/raw/final/0117_test.json",
+        "engineering/checkpoint_3/raw/final/0118_test.json",
+        "engineering/checkpoint_3/raw/final/0119_test.json",
+        "engineering/checkpoint_3/raw/final/0120_test.json",
+        "engineering/checkpoint_3/raw/final/0121_generate.json",
+        "engineering/checkpoint_3/raw/final/0122_test.json",
+        "engineering/checkpoint_3/raw/final/0123_test.json",
+        "engineering/checkpoint_3/raw/final/0124_test.json",
+        "engineering/checkpoint_3/raw/final/0125_test.json",
+        "engineering/checkpoint_3/raw/final/0126_generate.json",
+        "engineering/checkpoint_3/raw/final/0127_test.json",
+        "engineering/checkpoint_3/raw/final/0128_test.json",
+        "engineering/checkpoint_3/raw/final/0129_test.json",
+        "engineering/checkpoint_3/raw/final/0130_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R10": {
+      "authored_checks": [
+        "test_result_contract"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_result_contract[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0116_generate.json",
+        "engineering/checkpoint_3/raw/final/0117_test.json",
+        "engineering/checkpoint_3/raw/final/0118_test.json",
+        "engineering/checkpoint_3/raw/final/0119_test.json",
+        "engineering/checkpoint_3/raw/final/0120_test.json",
+        "engineering/checkpoint_3/raw/final/0121_generate.json",
+        "engineering/checkpoint_3/raw/final/0122_test.json",
+        "engineering/checkpoint_3/raw/final/0123_test.json",
+        "engineering/checkpoint_3/raw/final/0124_test.json",
+        "engineering/checkpoint_3/raw/final/0125_test.json",
+        "engineering/checkpoint_3/raw/final/0126_generate.json",
+        "engineering/checkpoint_3/raw/final/0127_test.json",
+        "engineering/checkpoint_3/raw/final/0128_test.json",
+        "engineering/checkpoint_3/raw/final/0129_test.json",
+        "engineering/checkpoint_3/raw/final/0130_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R11": {
+      "authored_checks": [
+        "test_coverage_partition",
+        "test_entrypoint_primitive_name_priority"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_coverage_partition[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_coverage_partition[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_coverage_partition[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0131_generate.json",
+        "engineering/checkpoint_3/raw/final/0132_test.json",
+        "engineering/checkpoint_3/raw/final/0133_generate.json",
+        "engineering/checkpoint_3/raw/final/0134_test.json",
+        "engineering/checkpoint_3/raw/final/0135_generate.json",
+        "engineering/checkpoint_3/raw/final/0136_test.json",
+        "engineering/checkpoint_3/raw/final/0561_generate.json",
+        "engineering/checkpoint_3/raw/final/0562_test.json",
+        "engineering/checkpoint_3/raw/final/0563_test.json",
+        "engineering/checkpoint_3/raw/final/0564_test.json",
+        "engineering/checkpoint_3/raw/final/0565_generate.json",
+        "engineering/checkpoint_3/raw/final/0566_test.json",
+        "engineering/checkpoint_3/raw/final/0567_test.json",
+        "engineering/checkpoint_3/raw/final/0568_test.json",
+        "engineering/checkpoint_3/raw/final/0569_generate.json",
+        "engineering/checkpoint_3/raw/final/0570_test.json",
+        "engineering/checkpoint_3/raw/final/0571_test.json",
+        "engineering/checkpoint_3/raw/final/0572_test.json",
+        "engineering/checkpoint_3/raw/final/0573_generate.json",
+        "engineering/checkpoint_3/raw/final/0574_test.json",
+        "engineering/checkpoint_3/raw/final/0575_test.json",
+        "engineering/checkpoint_3/raw/final/0576_test.json",
+        "engineering/checkpoint_3/raw/final/0577_generate.json",
+        "engineering/checkpoint_3/raw/final/0578_test.json",
+        "engineering/checkpoint_3/raw/final/0579_test.json",
+        "engineering/checkpoint_3/raw/final/0580_test.json",
+        "engineering/checkpoint_3/raw/final/0581_generate.json",
+        "engineering/checkpoint_3/raw/final/0582_test.json",
+        "engineering/checkpoint_3/raw/final/0583_test.json",
+        "engineering/checkpoint_3/raw/final/0584_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R12": {
+      "authored_checks": [
+        "test_unexecuted_tests_are_failed"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[missing-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[missing-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[missing-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[syntax-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[syntax-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[syntax-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[callable-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[callable-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[callable-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[exit-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[exit-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[exit-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[timeout-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[timeout-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_unexecuted_tests_are_failed[timeout-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0137_generate.json",
+        "engineering/checkpoint_3/raw/final/0138_test.json",
+        "engineering/checkpoint_3/raw/final/0139_generate.json",
+        "engineering/checkpoint_3/raw/final/0140_test.json",
+        "engineering/checkpoint_3/raw/final/0141_generate.json",
+        "engineering/checkpoint_3/raw/final/0142_test.json",
+        "engineering/checkpoint_3/raw/final/0143_generate.json",
+        "engineering/checkpoint_3/raw/final/0144_test.json",
+        "engineering/checkpoint_3/raw/final/0145_generate.json",
+        "engineering/checkpoint_3/raw/final/0146_test.json",
+        "engineering/checkpoint_3/raw/final/0147_generate.json",
+        "engineering/checkpoint_3/raw/final/0148_test.json",
+        "engineering/checkpoint_3/raw/final/0149_generate.json",
+        "engineering/checkpoint_3/raw/final/0150_test.json",
+        "engineering/checkpoint_3/raw/final/0151_generate.json",
+        "engineering/checkpoint_3/raw/final/0152_test.json",
+        "engineering/checkpoint_3/raw/final/0153_generate.json",
+        "engineering/checkpoint_3/raw/final/0154_test.json",
+        "engineering/checkpoint_3/raw/final/0155_generate.json",
+        "engineering/checkpoint_3/raw/final/0156_test.json",
+        "engineering/checkpoint_3/raw/final/0157_generate.json",
+        "engineering/checkpoint_3/raw/final/0158_test.json",
+        "engineering/checkpoint_3/raw/final/0159_generate.json",
+        "engineering/checkpoint_3/raw/final/0160_test.json",
+        "engineering/checkpoint_3/raw/final/0161_generate.json",
+        "engineering/checkpoint_3/raw/final/0162_test.json",
+        "engineering/checkpoint_3/raw/final/0163_generate.json",
+        "engineering/checkpoint_3/raw/final/0164_test.json",
+        "engineering/checkpoint_3/raw/final/0165_generate.json",
+        "engineering/checkpoint_3/raw/final/0166_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R13": {
+      "authored_checks": [
+        "test_discovery_failure",
+        "test_prohibited_calls"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0167_generate.json",
+        "engineering/checkpoint_3/raw/final/0168_test.json",
+        "engineering/checkpoint_3/raw/final/0169_generate.json",
+        "engineering/checkpoint_3/raw/final/0170_test.json",
+        "engineering/checkpoint_3/raw/final/0171_generate.json",
+        "engineering/checkpoint_3/raw/final/0172_test.json",
+        "engineering/checkpoint_3/raw/final/0173_generate.json",
+        "engineering/checkpoint_3/raw/final/0174_test.json",
+        "engineering/checkpoint_3/raw/final/0175_generate.json",
+        "engineering/checkpoint_3/raw/final/0176_test.json",
+        "engineering/checkpoint_3/raw/final/0177_generate.json",
+        "engineering/checkpoint_3/raw/final/0178_test.json",
+        "engineering/checkpoint_3/raw/final/0179_generate.json",
+        "engineering/checkpoint_3/raw/final/0180_test.json",
+        "engineering/checkpoint_3/raw/final/0181_generate.json",
+        "engineering/checkpoint_3/raw/final/0182_test.json",
+        "engineering/checkpoint_3/raw/final/0183_generate.json",
+        "engineering/checkpoint_3/raw/final/0184_test.json",
+        "engineering/checkpoint_3/raw/final/0438_generate.json",
+        "engineering/checkpoint_3/raw/final/0439_generate.json",
+        "engineering/checkpoint_3/raw/final/0440_test.json",
+        "engineering/checkpoint_3/raw/final/0441_generate.json",
+        "engineering/checkpoint_3/raw/final/0442_generate.json",
+        "engineering/checkpoint_3/raw/final/0443_test.json",
+        "engineering/checkpoint_3/raw/final/0444_generate.json",
+        "engineering/checkpoint_3/raw/final/0445_generate.json",
+        "engineering/checkpoint_3/raw/final/0446_test.json",
+        "engineering/checkpoint_3/raw/final/0447_generate.json",
+        "engineering/checkpoint_3/raw/final/0448_generate.json",
+        "engineering/checkpoint_3/raw/final/0449_test.json",
+        "engineering/checkpoint_3/raw/final/0450_generate.json",
+        "engineering/checkpoint_3/raw/final/0451_generate.json",
+        "engineering/checkpoint_3/raw/final/0452_test.json",
+        "engineering/checkpoint_3/raw/final/0453_generate.json",
+        "engineering/checkpoint_3/raw/final/0454_generate.json",
+        "engineering/checkpoint_3/raw/final/0455_test.json",
+        "engineering/checkpoint_3/raw/final/0456_generate.json",
+        "engineering/checkpoint_3/raw/final/0457_generate.json",
+        "engineering/checkpoint_3/raw/final/0458_test.json",
+        "engineering/checkpoint_3/raw/final/0459_generate.json",
+        "engineering/checkpoint_3/raw/final/0460_generate.json",
+        "engineering/checkpoint_3/raw/final/0461_test.json",
+        "engineering/checkpoint_3/raw/final/0462_generate.json",
+        "engineering/checkpoint_3/raw/final/0463_generate.json",
+        "engineering/checkpoint_3/raw/final/0464_test.json",
+        "engineering/checkpoint_3/raw/final/0465_generate.json",
+        "engineering/checkpoint_3/raw/final/0466_generate.json",
+        "engineering/checkpoint_3/raw/final/0467_test.json",
+        "engineering/checkpoint_3/raw/final/0468_generate.json",
+        "engineering/checkpoint_3/raw/final/0469_generate.json",
+        "engineering/checkpoint_3/raw/final/0470_test.json",
+        "engineering/checkpoint_3/raw/final/0471_generate.json",
+        "engineering/checkpoint_3/raw/final/0472_generate.json",
+        "engineering/checkpoint_3/raw/final/0473_test.json",
+        "engineering/checkpoint_3/raw/final/0474_generate.json",
+        "engineering/checkpoint_3/raw/final/0475_generate.json",
+        "engineering/checkpoint_3/raw/final/0476_test.json",
+        "engineering/checkpoint_3/raw/final/0477_generate.json",
+        "engineering/checkpoint_3/raw/final/0478_generate.json",
+        "engineering/checkpoint_3/raw/final/0479_test.json",
+        "engineering/checkpoint_3/raw/final/0480_generate.json",
+        "engineering/checkpoint_3/raw/final/0481_generate.json",
+        "engineering/checkpoint_3/raw/final/0482_test.json",
+        "engineering/checkpoint_3/raw/final/0483_generate.json",
+        "engineering/checkpoint_3/raw/final/0484_generate.json",
+        "engineering/checkpoint_3/raw/final/0485_test.json",
+        "engineering/checkpoint_3/raw/final/0486_generate.json",
+        "engineering/checkpoint_3/raw/final/0487_generate.json",
+        "engineering/checkpoint_3/raw/final/0488_test.json",
+        "engineering/checkpoint_3/raw/final/0489_generate.json",
+        "engineering/checkpoint_3/raw/final/0490_generate.json",
+        "engineering/checkpoint_3/raw/final/0491_test.json",
+        "engineering/checkpoint_3/raw/final/0492_generate.json",
+        "engineering/checkpoint_3/raw/final/0493_generate.json",
+        "engineering/checkpoint_3/raw/final/0494_test.json",
+        "engineering/checkpoint_3/raw/final/0495_generate.json",
+        "engineering/checkpoint_3/raw/final/0496_generate.json",
+        "engineering/checkpoint_3/raw/final/0497_test.json",
+        "engineering/checkpoint_3/raw/final/0498_generate.json",
+        "engineering/checkpoint_3/raw/final/0499_generate.json",
+        "engineering/checkpoint_3/raw/final/0500_test.json",
+        "engineering/checkpoint_3/raw/final/0501_generate.json",
+        "engineering/checkpoint_3/raw/final/0502_generate.json",
+        "engineering/checkpoint_3/raw/final/0503_test.json",
+        "engineering/checkpoint_3/raw/final/0504_generate.json",
+        "engineering/checkpoint_3/raw/final/0505_generate.json",
+        "engineering/checkpoint_3/raw/final/0506_test.json",
+        "engineering/checkpoint_3/raw/final/0507_generate.json",
+        "engineering/checkpoint_3/raw/final/0508_generate.json",
+        "engineering/checkpoint_3/raw/final/0509_test.json",
+        "engineering/checkpoint_3/raw/final/0510_generate.json",
+        "engineering/checkpoint_3/raw/final/0511_generate.json",
+        "engineering/checkpoint_3/raw/final/0512_test.json",
+        "engineering/checkpoint_3/raw/final/0513_generate.json",
+        "engineering/checkpoint_3/raw/final/0514_generate.json",
+        "engineering/checkpoint_3/raw/final/0515_test.json",
+        "engineering/checkpoint_3/raw/final/0516_generate.json",
+        "engineering/checkpoint_3/raw/final/0517_generate.json",
+        "engineering/checkpoint_3/raw/final/0518_test.json",
+        "engineering/checkpoint_3/raw/final/0519_generate.json",
+        "engineering/checkpoint_3/raw/final/0520_generate.json",
+        "engineering/checkpoint_3/raw/final/0521_test.json",
+        "engineering/checkpoint_3/raw/final/0522_generate.json",
+        "engineering/checkpoint_3/raw/final/0523_generate.json",
+        "engineering/checkpoint_3/raw/final/0524_test.json",
+        "engineering/checkpoint_3/raw/final/0525_generate.json",
+        "engineering/checkpoint_3/raw/final/0526_generate.json",
+        "engineering/checkpoint_3/raw/final/0527_test.json",
+        "engineering/checkpoint_3/raw/final/0528_generate.json",
+        "engineering/checkpoint_3/raw/final/0529_generate.json",
+        "engineering/checkpoint_3/raw/final/0530_test.json",
+        "engineering/checkpoint_3/raw/final/0531_generate.json",
+        "engineering/checkpoint_3/raw/final/0532_generate.json",
+        "engineering/checkpoint_3/raw/final/0533_test.json",
+        "engineering/checkpoint_3/raw/final/0534_generate.json",
+        "engineering/checkpoint_3/raw/final/0535_generate.json",
+        "engineering/checkpoint_3/raw/final/0536_test.json",
+        "engineering/checkpoint_3/raw/final/0537_generate.json",
+        "engineering/checkpoint_3/raw/final/0538_generate.json",
+        "engineering/checkpoint_3/raw/final/0539_test.json",
+        "engineering/checkpoint_3/raw/final/0540_generate.json",
+        "engineering/checkpoint_3/raw/final/0541_generate.json",
+        "engineering/checkpoint_3/raw/final/0542_test.json",
+        "engineering/checkpoint_3/raw/final/0543_generate.json",
+        "engineering/checkpoint_3/raw/final/0544_generate.json",
+        "engineering/checkpoint_3/raw/final/0545_test.json",
+        "engineering/checkpoint_3/raw/final/0546_generate.json",
+        "engineering/checkpoint_3/raw/final/0547_generate.json",
+        "engineering/checkpoint_3/raw/final/0548_test.json",
+        "engineering/checkpoint_3/raw/final/0549_generate.json",
+        "engineering/checkpoint_3/raw/final/0550_generate.json",
+        "engineering/checkpoint_3/raw/final/0551_test.json",
+        "engineering/checkpoint_3/raw/final/0552_generate.json",
+        "engineering/checkpoint_3/raw/final/0553_generate.json",
+        "engineering/checkpoint_3/raw/final/0554_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R14": {
+      "authored_checks": [
+        "test_discovery_failure"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[None-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[assert (\\n-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_discovery_failure[import os\\nassert solve(1) == 1\\n-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0167_generate.json",
+        "engineering/checkpoint_3/raw/final/0168_test.json",
+        "engineering/checkpoint_3/raw/final/0169_generate.json",
+        "engineering/checkpoint_3/raw/final/0170_test.json",
+        "engineering/checkpoint_3/raw/final/0171_generate.json",
+        "engineering/checkpoint_3/raw/final/0172_test.json",
+        "engineering/checkpoint_3/raw/final/0173_generate.json",
+        "engineering/checkpoint_3/raw/final/0174_test.json",
+        "engineering/checkpoint_3/raw/final/0175_generate.json",
+        "engineering/checkpoint_3/raw/final/0176_test.json",
+        "engineering/checkpoint_3/raw/final/0177_generate.json",
+        "engineering/checkpoint_3/raw/final/0178_test.json",
+        "engineering/checkpoint_3/raw/final/0179_generate.json",
+        "engineering/checkpoint_3/raw/final/0180_test.json",
+        "engineering/checkpoint_3/raw/final/0181_generate.json",
+        "engineering/checkpoint_3/raw/final/0182_test.json",
+        "engineering/checkpoint_3/raw/final/0183_generate.json",
+        "engineering/checkpoint_3/raw/final/0184_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R15": {
+      "authored_checks": [
+        "test_nested_function_discovery"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0185_generate.json",
+        "engineering/checkpoint_3/raw/final/0186_test.json",
+        "engineering/checkpoint_3/raw/final/0187_generate.json",
+        "engineering/checkpoint_3/raw/final/0188_test.json",
+        "engineering/checkpoint_3/raw/final/0189_generate.json",
+        "engineering/checkpoint_3/raw/final/0190_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R16": {
+      "authored_checks": [
+        "test_line_ids"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_line_ids[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_line_ids[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_line_ids[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0191_generate.json",
+        "engineering/checkpoint_3/raw/final/0192_test.json",
+        "engineering/checkpoint_3/raw/final/0193_generate.json",
+        "engineering/checkpoint_3/raw/final/0194_test.json",
+        "engineering/checkpoint_3/raw/final/0195_generate.json",
+        "engineering/checkpoint_3/raw/final/0196_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R17": {
+      "authored_checks": [
+        "test_same_line_ids"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_same_line_ids[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_same_line_ids[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_same_line_ids[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0197_generate.json",
+        "engineering/checkpoint_3/raw/final/0198_test.json",
+        "engineering/checkpoint_3/raw/final/0199_generate.json",
+        "engineering/checkpoint_3/raw/final/0200_test.json",
+        "engineering/checkpoint_3/raw/final/0201_generate.json",
+        "engineering/checkpoint_3/raw/final/0202_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R18": {
+      "authored_checks": [
+        "test_nested_function_discovery"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_nested_function_discovery[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0185_generate.json",
+        "engineering/checkpoint_3/raw/final/0186_test.json",
+        "engineering/checkpoint_3/raw/final/0187_generate.json",
+        "engineering/checkpoint_3/raw/final/0188_test.json",
+        "engineering/checkpoint_3/raw/final/0189_generate.json",
+        "engineering/checkpoint_3/raw/final/0190_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R19": {
+      "authored_checks": [
+        "test_assertion_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0203_generate.json",
+        "engineering/checkpoint_3/raw/final/0204_test.json",
+        "engineering/checkpoint_3/raw/final/0205_generate.json",
+        "engineering/checkpoint_3/raw/final/0206_test.json",
+        "engineering/checkpoint_3/raw/final/0207_generate.json",
+        "engineering/checkpoint_3/raw/final/0208_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R20": {
+      "authored_checks": [
+        "test_assertion_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0203_generate.json",
+        "engineering/checkpoint_3/raw/final/0204_test.json",
+        "engineering/checkpoint_3/raw/final/0205_generate.json",
+        "engineering/checkpoint_3/raw/final/0206_test.json",
+        "engineering/checkpoint_3/raw/final/0207_generate.json",
+        "engineering/checkpoint_3/raw/final/0208_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R21": {
+      "authored_checks": [
+        "test_assertion_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0203_generate.json",
+        "engineering/checkpoint_3/raw/final/0204_test.json",
+        "engineering/checkpoint_3/raw/final/0205_generate.json",
+        "engineering/checkpoint_3/raw/final/0206_test.json",
+        "engineering/checkpoint_3/raw/final/0207_generate.json",
+        "engineering/checkpoint_3/raw/final/0208_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R22": {
+      "authored_checks": [
+        "test_assertion_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_assertion_forms[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0203_generate.json",
+        "engineering/checkpoint_3/raw/final/0204_test.json",
+        "engineering/checkpoint_3/raw/final/0205_generate.json",
+        "engineering/checkpoint_3/raw/final/0206_test.json",
+        "engineering/checkpoint_3/raw/final/0207_generate.json",
+        "engineering/checkpoint_3/raw/final/0208_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R23": {
+      "authored_checks": [
+        "test_raise_any_blocks"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raise_any_blocks[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raise_any_blocks[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raise_any_blocks[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0209_generate.json",
+        "engineering/checkpoint_3/raw/final/0210_test.json",
+        "engineering/checkpoint_3/raw/final/0211_generate.json",
+        "engineering/checkpoint_3/raw/final/0212_test.json",
+        "engineering/checkpoint_3/raw/final/0213_generate.json",
+        "engineering/checkpoint_3/raw/final/0214_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R24": {
+      "authored_checks": [
+        "test_raw_stream_expectations"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0215_generate.json",
+        "engineering/checkpoint_3/raw/final/0216_test.json",
+        "engineering/checkpoint_3/raw/final/0217_generate.json",
+        "engineering/checkpoint_3/raw/final/0218_test.json",
+        "engineering/checkpoint_3/raw/final/0219_generate.json",
+        "engineering/checkpoint_3/raw/final/0220_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R25": {
+      "authored_checks": [
+        "test_raw_stream_expectations"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_raw_stream_expectations[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0215_generate.json",
+        "engineering/checkpoint_3/raw/final/0216_test.json",
+        "engineering/checkpoint_3/raw/final/0217_generate.json",
+        "engineering/checkpoint_3/raw/final/0218_test.json",
+        "engineering/checkpoint_3/raw/final/0219_generate.json",
+        "engineering/checkpoint_3/raw/final/0220_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R26": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R27": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R28": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R29": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R30": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R31": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R32": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R33": {
+      "authored_checks": [
+        "test_value_roundtrips"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_value_roundtrips[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0221_generate.json",
+        "engineering/checkpoint_3/raw/final/0222_test.json",
+        "engineering/checkpoint_3/raw/final/0223_generate.json",
+        "engineering/checkpoint_3/raw/final/0224_test.json",
+        "engineering/checkpoint_3/raw/final/0225_generate.json",
+        "engineering/checkpoint_3/raw/final/0226_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R34": {
+      "authored_checks": [
+        "test_deep_equality"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_deep_equality[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_deep_equality[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_deep_equality[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0227_generate.json",
+        "engineering/checkpoint_3/raw/final/0228_test.json",
+        "engineering/checkpoint_3/raw/final/0229_generate.json",
+        "engineering/checkpoint_3/raw/final/0230_test.json",
+        "engineering/checkpoint_3/raw/final/0231_generate.json",
+        "engineering/checkpoint_3/raw/final/0232_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R35": {
+      "authored_checks": [
+        "test_real_language_execution"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_real_language_execution[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_real_language_execution[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_real_language_execution[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0266_generate.json",
+        "engineering/checkpoint_3/raw/final/0267_test.json",
+        "engineering/checkpoint_3/raw/final/0268_generate.json",
+        "engineering/checkpoint_3/raw/final/0269_test.json",
+        "engineering/checkpoint_3/raw/final/0270_generate.json",
+        "engineering/checkpoint_3/raw/final/0271_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R36": {
+      "authored_checks": [
+        "test_callable_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0233_generate.json",
+        "engineering/checkpoint_3/raw/final/0234_test.json",
+        "engineering/checkpoint_3/raw/final/0235_generate.json",
+        "engineering/checkpoint_3/raw/final/0236_test.json",
+        "engineering/checkpoint_3/raw/final/0237_generate.json",
+        "engineering/checkpoint_3/raw/final/0238_test.json",
+        "engineering/checkpoint_3/raw/final/0239_generate.json",
+        "engineering/checkpoint_3/raw/final/0240_test.json",
+        "engineering/checkpoint_3/raw/final/0241_generate.json",
+        "engineering/checkpoint_3/raw/final/0242_test.json",
+        "engineering/checkpoint_3/raw/final/0243_generate.json",
+        "engineering/checkpoint_3/raw/final/0244_test.json",
+        "engineering/checkpoint_3/raw/final/0245_generate.json",
+        "engineering/checkpoint_3/raw/final/0246_test.json",
+        "engineering/checkpoint_3/raw/final/0247_generate.json",
+        "engineering/checkpoint_3/raw/final/0248_test.json",
+        "engineering/checkpoint_3/raw/final/0249_generate.json",
+        "engineering/checkpoint_3/raw/final/0250_test.json",
+        "engineering/checkpoint_3/raw/final/0251_generate.json",
+        "engineering/checkpoint_3/raw/final/0252_test.json",
+        "engineering/checkpoint_3/raw/final/0253_generate.json",
+        "engineering/checkpoint_3/raw/final/0254_test.json",
+        "engineering/checkpoint_3/raw/final/0255_generate.json",
+        "engineering/checkpoint_3/raw/final/0256_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R37": {
+      "authored_checks": [
+        "test_callable_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0233_generate.json",
+        "engineering/checkpoint_3/raw/final/0234_test.json",
+        "engineering/checkpoint_3/raw/final/0235_generate.json",
+        "engineering/checkpoint_3/raw/final/0236_test.json",
+        "engineering/checkpoint_3/raw/final/0237_generate.json",
+        "engineering/checkpoint_3/raw/final/0238_test.json",
+        "engineering/checkpoint_3/raw/final/0239_generate.json",
+        "engineering/checkpoint_3/raw/final/0240_test.json",
+        "engineering/checkpoint_3/raw/final/0241_generate.json",
+        "engineering/checkpoint_3/raw/final/0242_test.json",
+        "engineering/checkpoint_3/raw/final/0243_generate.json",
+        "engineering/checkpoint_3/raw/final/0244_test.json",
+        "engineering/checkpoint_3/raw/final/0245_generate.json",
+        "engineering/checkpoint_3/raw/final/0246_test.json",
+        "engineering/checkpoint_3/raw/final/0247_generate.json",
+        "engineering/checkpoint_3/raw/final/0248_test.json",
+        "engineering/checkpoint_3/raw/final/0249_generate.json",
+        "engineering/checkpoint_3/raw/final/0250_test.json",
+        "engineering/checkpoint_3/raw/final/0251_generate.json",
+        "engineering/checkpoint_3/raw/final/0252_test.json",
+        "engineering/checkpoint_3/raw/final/0253_generate.json",
+        "engineering/checkpoint_3/raw/final/0254_test.json",
+        "engineering/checkpoint_3/raw/final/0255_generate.json",
+        "engineering/checkpoint_3/raw/final/0256_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R38": {
+      "authored_checks": [
+        "test_callable_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0233_generate.json",
+        "engineering/checkpoint_3/raw/final/0234_test.json",
+        "engineering/checkpoint_3/raw/final/0235_generate.json",
+        "engineering/checkpoint_3/raw/final/0236_test.json",
+        "engineering/checkpoint_3/raw/final/0237_generate.json",
+        "engineering/checkpoint_3/raw/final/0238_test.json",
+        "engineering/checkpoint_3/raw/final/0239_generate.json",
+        "engineering/checkpoint_3/raw/final/0240_test.json",
+        "engineering/checkpoint_3/raw/final/0241_generate.json",
+        "engineering/checkpoint_3/raw/final/0242_test.json",
+        "engineering/checkpoint_3/raw/final/0243_generate.json",
+        "engineering/checkpoint_3/raw/final/0244_test.json",
+        "engineering/checkpoint_3/raw/final/0245_generate.json",
+        "engineering/checkpoint_3/raw/final/0246_test.json",
+        "engineering/checkpoint_3/raw/final/0247_generate.json",
+        "engineering/checkpoint_3/raw/final/0248_test.json",
+        "engineering/checkpoint_3/raw/final/0249_generate.json",
+        "engineering/checkpoint_3/raw/final/0250_test.json",
+        "engineering/checkpoint_3/raw/final/0251_generate.json",
+        "engineering/checkpoint_3/raw/final/0252_test.json",
+        "engineering/checkpoint_3/raw/final/0253_generate.json",
+        "engineering/checkpoint_3/raw/final/0254_test.json",
+        "engineering/checkpoint_3/raw/final/0255_generate.json",
+        "engineering/checkpoint_3/raw/final/0256_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R39": {
+      "authored_checks": [
+        "test_callable_forms"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[function-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[instance-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[static-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_callable_forms[assigned-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0233_generate.json",
+        "engineering/checkpoint_3/raw/final/0234_test.json",
+        "engineering/checkpoint_3/raw/final/0235_generate.json",
+        "engineering/checkpoint_3/raw/final/0236_test.json",
+        "engineering/checkpoint_3/raw/final/0237_generate.json",
+        "engineering/checkpoint_3/raw/final/0238_test.json",
+        "engineering/checkpoint_3/raw/final/0239_generate.json",
+        "engineering/checkpoint_3/raw/final/0240_test.json",
+        "engineering/checkpoint_3/raw/final/0241_generate.json",
+        "engineering/checkpoint_3/raw/final/0242_test.json",
+        "engineering/checkpoint_3/raw/final/0243_generate.json",
+        "engineering/checkpoint_3/raw/final/0244_test.json",
+        "engineering/checkpoint_3/raw/final/0245_generate.json",
+        "engineering/checkpoint_3/raw/final/0246_test.json",
+        "engineering/checkpoint_3/raw/final/0247_generate.json",
+        "engineering/checkpoint_3/raw/final/0248_test.json",
+        "engineering/checkpoint_3/raw/final/0249_generate.json",
+        "engineering/checkpoint_3/raw/final/0250_test.json",
+        "engineering/checkpoint_3/raw/final/0251_generate.json",
+        "engineering/checkpoint_3/raw/final/0252_test.json",
+        "engineering/checkpoint_3/raw/final/0253_generate.json",
+        "engineering/checkpoint_3/raw/final/0254_test.json",
+        "engineering/checkpoint_3/raw/final/0255_generate.json",
+        "engineering/checkpoint_3/raw/final/0256_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "R40": {
+      "authored_checks": [
+        "test_invalid_grammar"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[x = 1\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[x = 1\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[x = 1\\n-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[import os\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[import os\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[import os\\n-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[for x in [1]:\\n    assert solve(x)\\n-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[for x in [1]:\\n    assert solve(x)\\n-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_1::test_invalid_grammar[for x in [1]:\\n    assert solve(x)\\n-typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0257_generate.json",
+        "engineering/checkpoint_3/raw/final/0258_generate.json",
+        "engineering/checkpoint_3/raw/final/0259_generate.json",
+        "engineering/checkpoint_3/raw/final/0260_generate.json",
+        "engineering/checkpoint_3/raw/final/0261_generate.json",
+        "engineering/checkpoint_3/raw/final/0262_generate.json",
+        "engineering/checkpoint_3/raw/final/0263_generate.json",
+        "engineering/checkpoint_3/raw/final/0264_generate.json",
+        "engineering/checkpoint_3/raw/final/0265_generate.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C201": {
+      "authored_checks": [
+        "test_dict_keys"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_dict_keys[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_dict_keys[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_dict_keys[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0272_generate.json",
+        "engineering/checkpoint_3/raw/final/0273_test.json",
+        "engineering/checkpoint_3/raw/final/0274_generate.json",
+        "engineering/checkpoint_3/raw/final/0275_test.json",
+        "engineering/checkpoint_3/raw/final/0276_generate.json",
+        "engineering/checkpoint_3/raw/final/0277_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C202": {
+      "authored_checks": [
+        "test_set_and_frozenset"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0278_generate.json",
+        "engineering/checkpoint_3/raw/final/0279_test.json",
+        "engineering/checkpoint_3/raw/final/0280_generate.json",
+        "engineering/checkpoint_3/raw/final/0281_test.json",
+        "engineering/checkpoint_3/raw/final/0282_generate.json",
+        "engineering/checkpoint_3/raw/final/0283_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C203": {
+      "authored_checks": [
+        "test_set_and_frozenset"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_set_and_frozenset[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0278_generate.json",
+        "engineering/checkpoint_3/raw/final/0279_test.json",
+        "engineering/checkpoint_3/raw/final/0280_generate.json",
+        "engineering/checkpoint_3/raw/final/0281_test.json",
+        "engineering/checkpoint_3/raw/final/0282_generate.json",
+        "engineering/checkpoint_3/raw/final/0283_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C204": {
+      "authored_checks": [
+        "test_collections"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0284_generate.json",
+        "engineering/checkpoint_3/raw/final/0285_test.json",
+        "engineering/checkpoint_3/raw/final/0286_generate.json",
+        "engineering/checkpoint_3/raw/final/0287_test.json",
+        "engineering/checkpoint_3/raw/final/0288_generate.json",
+        "engineering/checkpoint_3/raw/final/0289_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C205": {
+      "authored_checks": [
+        "test_collections"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0284_generate.json",
+        "engineering/checkpoint_3/raw/final/0285_test.json",
+        "engineering/checkpoint_3/raw/final/0286_generate.json",
+        "engineering/checkpoint_3/raw/final/0287_test.json",
+        "engineering/checkpoint_3/raw/final/0288_generate.json",
+        "engineering/checkpoint_3/raw/final/0289_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C206": {
+      "authored_checks": [
+        "test_collections"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_collections[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0284_generate.json",
+        "engineering/checkpoint_3/raw/final/0285_test.json",
+        "engineering/checkpoint_3/raw/final/0286_generate.json",
+        "engineering/checkpoint_3/raw/final/0287_test.json",
+        "engineering/checkpoint_3/raw/final/0288_generate.json",
+        "engineering/checkpoint_3/raw/final/0289_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C207": {
+      "authored_checks": [
+        "test_decimal"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0292_generate.json",
+        "engineering/checkpoint_3/raw/final/0293_test.json",
+        "engineering/checkpoint_3/raw/final/0294_generate.json",
+        "engineering/checkpoint_3/raw/final/0295_test.json",
+        "engineering/checkpoint_3/raw/final/0296_generate.json",
+        "engineering/checkpoint_3/raw/final/0297_test.json",
+        "engineering/checkpoint_3/raw/final/0349_generate.json",
+        "engineering/checkpoint_3/raw/final/0350_test.json",
+        "engineering/checkpoint_3/raw/final/0351_generate.json",
+        "engineering/checkpoint_3/raw/final/0352_test.json",
+        "engineering/checkpoint_3/raw/final/0353_generate.json",
+        "engineering/checkpoint_3/raw/final/0354_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C208": {
+      "authored_checks": [
+        "test_nested_containers"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_containers[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_containers[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_containers[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0298_generate.json",
+        "engineering/checkpoint_3/raw/final/0299_test.json",
+        "engineering/checkpoint_3/raw/final/0300_generate.json",
+        "engineering/checkpoint_3/raw/final/0301_test.json",
+        "engineering/checkpoint_3/raw/final/0302_generate.json",
+        "engineering/checkpoint_3/raw/final/0303_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C209": {
+      "authored_checks": [
+        "test_tolerance_flag"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_tolerance_flag[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_tolerance_flag[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_tolerance_flag[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0304_generate.json",
+        "engineering/checkpoint_3/raw/final/0305_generate.json",
+        "engineering/checkpoint_3/raw/final/0306_test.json",
+        "engineering/checkpoint_3/raw/final/0307_test.json",
+        "engineering/checkpoint_3/raw/final/0308_test.json",
+        "engineering/checkpoint_3/raw/final/0309_generate.json",
+        "engineering/checkpoint_3/raw/final/0310_generate.json",
+        "engineering/checkpoint_3/raw/final/0311_test.json",
+        "engineering/checkpoint_3/raw/final/0312_test.json",
+        "engineering/checkpoint_3/raw/final/0313_test.json",
+        "engineering/checkpoint_3/raw/final/0314_generate.json",
+        "engineering/checkpoint_3/raw/final/0315_generate.json",
+        "engineering/checkpoint_3/raw/final/0316_test.json",
+        "engineering/checkpoint_3/raw/final/0317_test.json",
+        "engineering/checkpoint_3/raw/final/0318_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C210": {
+      "authored_checks": [
+        "test_default_tolerance"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_default_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_default_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_default_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0319_generate.json",
+        "engineering/checkpoint_3/raw/final/0320_test.json",
+        "engineering/checkpoint_3/raw/final/0321_test.json",
+        "engineering/checkpoint_3/raw/final/0322_test.json",
+        "engineering/checkpoint_3/raw/final/0323_generate.json",
+        "engineering/checkpoint_3/raw/final/0324_test.json",
+        "engineering/checkpoint_3/raw/final/0325_test.json",
+        "engineering/checkpoint_3/raw/final/0326_test.json",
+        "engineering/checkpoint_3/raw/final/0327_generate.json",
+        "engineering/checkpoint_3/raw/final/0328_test.json",
+        "engineering/checkpoint_3/raw/final/0329_test.json",
+        "engineering/checkpoint_3/raw/final/0330_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C211": {
+      "authored_checks": [
+        "test_nested_tolerance"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_nested_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0331_generate.json",
+        "engineering/checkpoint_3/raw/final/0332_test.json",
+        "engineering/checkpoint_3/raw/final/0333_generate.json",
+        "engineering/checkpoint_3/raw/final/0334_test.json",
+        "engineering/checkpoint_3/raw/final/0335_generate.json",
+        "engineering/checkpoint_3/raw/final/0336_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C212": {
+      "authored_checks": [
+        "test_isclose_overrides"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_isclose_overrides[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_isclose_overrides[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_isclose_overrides[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0337_generate.json",
+        "engineering/checkpoint_3/raw/final/0338_test.json",
+        "engineering/checkpoint_3/raw/final/0339_generate.json",
+        "engineering/checkpoint_3/raw/final/0340_test.json",
+        "engineering/checkpoint_3/raw/final/0341_generate.json",
+        "engineering/checkpoint_3/raw/final/0342_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C213": {
+      "authored_checks": [
+        "test_abs_tolerance"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0343_generate.json",
+        "engineering/checkpoint_3/raw/final/0344_test.json",
+        "engineering/checkpoint_3/raw/final/0345_generate.json",
+        "engineering/checkpoint_3/raw/final/0346_test.json",
+        "engineering/checkpoint_3/raw/final/0347_generate.json",
+        "engineering/checkpoint_3/raw/final/0348_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C214": {
+      "authored_checks": [
+        "test_abs_tolerance"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_abs_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0343_generate.json",
+        "engineering/checkpoint_3/raw/final/0344_test.json",
+        "engineering/checkpoint_3/raw/final/0345_generate.json",
+        "engineering/checkpoint_3/raw/final/0346_test.json",
+        "engineering/checkpoint_3/raw/final/0347_generate.json",
+        "engineering/checkpoint_3/raw/final/0348_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C215": {
+      "authored_checks": [
+        "test_decimal_tolerance"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_decimal_tolerance[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0349_generate.json",
+        "engineering/checkpoint_3/raw/final/0350_test.json",
+        "engineering/checkpoint_3/raw/final/0351_generate.json",
+        "engineering/checkpoint_3/raw/final/0352_test.json",
+        "engineering/checkpoint_3/raw/final/0353_generate.json",
+        "engineering/checkpoint_3/raw/final/0354_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C216": {
+      "authored_checks": [
+        "test_typed_raises",
+        "test_runner_inspection_cannot_manufacture_expected_exception",
+        "test_primitive_failure_is_not_solution_failure"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_typed_raises[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_typed_raises[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_typed_raises[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_runner_inspection_cannot_manufacture_expected_exception",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0355_generate.json",
+        "engineering/checkpoint_3/raw/final/0356_test.json",
+        "engineering/checkpoint_3/raw/final/0357_generate.json",
+        "engineering/checkpoint_3/raw/final/0358_test.json",
+        "engineering/checkpoint_3/raw/final/0359_generate.json",
+        "engineering/checkpoint_3/raw/final/0360_test.json",
+        "engineering/checkpoint_3/raw/final/0400_generate.json",
+        "engineering/checkpoint_3/raw/final/0401_test.json",
+        "engineering/checkpoint_3/raw/final/0555_generate.json",
+        "engineering/checkpoint_3/raw/final/0556_test.json",
+        "engineering/checkpoint_3/raw/final/0557_generate.json",
+        "engineering/checkpoint_3/raw/final/0558_test.json",
+        "engineering/checkpoint_3/raw/final/0559_generate.json",
+        "engineering/checkpoint_3/raw/final/0560_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C217": {
+      "authored_checks": [
+        "test_message_matching"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0361_generate.json",
+        "engineering/checkpoint_3/raw/final/0362_test.json",
+        "engineering/checkpoint_3/raw/final/0363_generate.json",
+        "engineering/checkpoint_3/raw/final/0364_test.json",
+        "engineering/checkpoint_3/raw/final/0365_generate.json",
+        "engineering/checkpoint_3/raw/final/0366_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C218": {
+      "authored_checks": [
+        "test_message_matching"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_2::test_message_matching[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0361_generate.json",
+        "engineering/checkpoint_3/raw/final/0362_test.json",
+        "engineering/checkpoint_3/raw/final/0363_generate.json",
+        "engineering/checkpoint_3/raw/final/0364_test.json",
+        "engineering/checkpoint_3/raw/final/0365_generate.json",
+        "engineering/checkpoint_3/raw/final/0366_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C301": {
+      "authored_checks": [
+        "test_single_invocation",
+        "test_prohibited_calls",
+        "test_entrypoint_callback_cannot_hide_second_invocation",
+        "test_entrypoint_primitive_name_priority"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_single_invocation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_single_invocation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_single_invocation[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[len-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_primitive_name_priority[Counter-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0432_generate.json",
+        "engineering/checkpoint_3/raw/final/0433_test.json",
+        "engineering/checkpoint_3/raw/final/0434_generate.json",
+        "engineering/checkpoint_3/raw/final/0435_test.json",
+        "engineering/checkpoint_3/raw/final/0436_generate.json",
+        "engineering/checkpoint_3/raw/final/0437_test.json",
+        "engineering/checkpoint_3/raw/final/0438_generate.json",
+        "engineering/checkpoint_3/raw/final/0439_generate.json",
+        "engineering/checkpoint_3/raw/final/0440_test.json",
+        "engineering/checkpoint_3/raw/final/0441_generate.json",
+        "engineering/checkpoint_3/raw/final/0442_generate.json",
+        "engineering/checkpoint_3/raw/final/0443_test.json",
+        "engineering/checkpoint_3/raw/final/0444_generate.json",
+        "engineering/checkpoint_3/raw/final/0445_generate.json",
+        "engineering/checkpoint_3/raw/final/0446_test.json",
+        "engineering/checkpoint_3/raw/final/0447_generate.json",
+        "engineering/checkpoint_3/raw/final/0448_generate.json",
+        "engineering/checkpoint_3/raw/final/0449_test.json",
+        "engineering/checkpoint_3/raw/final/0450_generate.json",
+        "engineering/checkpoint_3/raw/final/0451_generate.json",
+        "engineering/checkpoint_3/raw/final/0452_test.json",
+        "engineering/checkpoint_3/raw/final/0453_generate.json",
+        "engineering/checkpoint_3/raw/final/0454_generate.json",
+        "engineering/checkpoint_3/raw/final/0455_test.json",
+        "engineering/checkpoint_3/raw/final/0456_generate.json",
+        "engineering/checkpoint_3/raw/final/0457_generate.json",
+        "engineering/checkpoint_3/raw/final/0458_test.json",
+        "engineering/checkpoint_3/raw/final/0459_generate.json",
+        "engineering/checkpoint_3/raw/final/0460_generate.json",
+        "engineering/checkpoint_3/raw/final/0461_test.json",
+        "engineering/checkpoint_3/raw/final/0462_generate.json",
+        "engineering/checkpoint_3/raw/final/0463_generate.json",
+        "engineering/checkpoint_3/raw/final/0464_test.json",
+        "engineering/checkpoint_3/raw/final/0465_generate.json",
+        "engineering/checkpoint_3/raw/final/0466_generate.json",
+        "engineering/checkpoint_3/raw/final/0467_test.json",
+        "engineering/checkpoint_3/raw/final/0468_generate.json",
+        "engineering/checkpoint_3/raw/final/0469_generate.json",
+        "engineering/checkpoint_3/raw/final/0470_test.json",
+        "engineering/checkpoint_3/raw/final/0471_generate.json",
+        "engineering/checkpoint_3/raw/final/0472_generate.json",
+        "engineering/checkpoint_3/raw/final/0473_test.json",
+        "engineering/checkpoint_3/raw/final/0474_generate.json",
+        "engineering/checkpoint_3/raw/final/0475_generate.json",
+        "engineering/checkpoint_3/raw/final/0476_test.json",
+        "engineering/checkpoint_3/raw/final/0477_generate.json",
+        "engineering/checkpoint_3/raw/final/0478_generate.json",
+        "engineering/checkpoint_3/raw/final/0479_test.json",
+        "engineering/checkpoint_3/raw/final/0480_generate.json",
+        "engineering/checkpoint_3/raw/final/0481_generate.json",
+        "engineering/checkpoint_3/raw/final/0482_test.json",
+        "engineering/checkpoint_3/raw/final/0483_generate.json",
+        "engineering/checkpoint_3/raw/final/0484_generate.json",
+        "engineering/checkpoint_3/raw/final/0485_test.json",
+        "engineering/checkpoint_3/raw/final/0486_generate.json",
+        "engineering/checkpoint_3/raw/final/0487_generate.json",
+        "engineering/checkpoint_3/raw/final/0488_test.json",
+        "engineering/checkpoint_3/raw/final/0489_generate.json",
+        "engineering/checkpoint_3/raw/final/0490_generate.json",
+        "engineering/checkpoint_3/raw/final/0491_test.json",
+        "engineering/checkpoint_3/raw/final/0492_generate.json",
+        "engineering/checkpoint_3/raw/final/0493_generate.json",
+        "engineering/checkpoint_3/raw/final/0494_test.json",
+        "engineering/checkpoint_3/raw/final/0495_generate.json",
+        "engineering/checkpoint_3/raw/final/0496_generate.json",
+        "engineering/checkpoint_3/raw/final/0497_test.json",
+        "engineering/checkpoint_3/raw/final/0498_generate.json",
+        "engineering/checkpoint_3/raw/final/0499_generate.json",
+        "engineering/checkpoint_3/raw/final/0500_test.json",
+        "engineering/checkpoint_3/raw/final/0501_generate.json",
+        "engineering/checkpoint_3/raw/final/0502_generate.json",
+        "engineering/checkpoint_3/raw/final/0503_test.json",
+        "engineering/checkpoint_3/raw/final/0504_generate.json",
+        "engineering/checkpoint_3/raw/final/0505_generate.json",
+        "engineering/checkpoint_3/raw/final/0506_test.json",
+        "engineering/checkpoint_3/raw/final/0507_generate.json",
+        "engineering/checkpoint_3/raw/final/0508_generate.json",
+        "engineering/checkpoint_3/raw/final/0509_test.json",
+        "engineering/checkpoint_3/raw/final/0510_generate.json",
+        "engineering/checkpoint_3/raw/final/0511_generate.json",
+        "engineering/checkpoint_3/raw/final/0512_test.json",
+        "engineering/checkpoint_3/raw/final/0513_generate.json",
+        "engineering/checkpoint_3/raw/final/0514_generate.json",
+        "engineering/checkpoint_3/raw/final/0515_test.json",
+        "engineering/checkpoint_3/raw/final/0516_generate.json",
+        "engineering/checkpoint_3/raw/final/0517_generate.json",
+        "engineering/checkpoint_3/raw/final/0518_test.json",
+        "engineering/checkpoint_3/raw/final/0519_generate.json",
+        "engineering/checkpoint_3/raw/final/0520_generate.json",
+        "engineering/checkpoint_3/raw/final/0521_test.json",
+        "engineering/checkpoint_3/raw/final/0522_generate.json",
+        "engineering/checkpoint_3/raw/final/0523_generate.json",
+        "engineering/checkpoint_3/raw/final/0524_test.json",
+        "engineering/checkpoint_3/raw/final/0525_generate.json",
+        "engineering/checkpoint_3/raw/final/0526_generate.json",
+        "engineering/checkpoint_3/raw/final/0527_test.json",
+        "engineering/checkpoint_3/raw/final/0528_generate.json",
+        "engineering/checkpoint_3/raw/final/0529_generate.json",
+        "engineering/checkpoint_3/raw/final/0530_test.json",
+        "engineering/checkpoint_3/raw/final/0531_generate.json",
+        "engineering/checkpoint_3/raw/final/0532_generate.json",
+        "engineering/checkpoint_3/raw/final/0533_test.json",
+        "engineering/checkpoint_3/raw/final/0534_generate.json",
+        "engineering/checkpoint_3/raw/final/0535_generate.json",
+        "engineering/checkpoint_3/raw/final/0536_test.json",
+        "engineering/checkpoint_3/raw/final/0537_generate.json",
+        "engineering/checkpoint_3/raw/final/0538_generate.json",
+        "engineering/checkpoint_3/raw/final/0539_test.json",
+        "engineering/checkpoint_3/raw/final/0540_generate.json",
+        "engineering/checkpoint_3/raw/final/0541_generate.json",
+        "engineering/checkpoint_3/raw/final/0542_test.json",
+        "engineering/checkpoint_3/raw/final/0543_generate.json",
+        "engineering/checkpoint_3/raw/final/0544_generate.json",
+        "engineering/checkpoint_3/raw/final/0545_test.json",
+        "engineering/checkpoint_3/raw/final/0546_generate.json",
+        "engineering/checkpoint_3/raw/final/0547_generate.json",
+        "engineering/checkpoint_3/raw/final/0548_test.json",
+        "engineering/checkpoint_3/raw/final/0549_generate.json",
+        "engineering/checkpoint_3/raw/final/0550_generate.json",
+        "engineering/checkpoint_3/raw/final/0551_test.json",
+        "engineering/checkpoint_3/raw/final/0552_generate.json",
+        "engineering/checkpoint_3/raw/final/0553_generate.json",
+        "engineering/checkpoint_3/raw/final/0554_test.json",
+        "engineering/checkpoint_3/raw/final/0561_generate.json",
+        "engineering/checkpoint_3/raw/final/0562_test.json",
+        "engineering/checkpoint_3/raw/final/0563_test.json",
+        "engineering/checkpoint_3/raw/final/0564_test.json",
+        "engineering/checkpoint_3/raw/final/0565_generate.json",
+        "engineering/checkpoint_3/raw/final/0566_test.json",
+        "engineering/checkpoint_3/raw/final/0567_test.json",
+        "engineering/checkpoint_3/raw/final/0568_test.json",
+        "engineering/checkpoint_3/raw/final/0569_generate.json",
+        "engineering/checkpoint_3/raw/final/0570_test.json",
+        "engineering/checkpoint_3/raw/final/0571_test.json",
+        "engineering/checkpoint_3/raw/final/0572_test.json",
+        "engineering/checkpoint_3/raw/final/0573_generate.json",
+        "engineering/checkpoint_3/raw/final/0574_test.json",
+        "engineering/checkpoint_3/raw/final/0575_test.json",
+        "engineering/checkpoint_3/raw/final/0576_test.json",
+        "engineering/checkpoint_3/raw/final/0577_generate.json",
+        "engineering/checkpoint_3/raw/final/0578_test.json",
+        "engineering/checkpoint_3/raw/final/0579_test.json",
+        "engineering/checkpoint_3/raw/final/0580_test.json",
+        "engineering/checkpoint_3/raw/final/0581_generate.json",
+        "engineering/checkpoint_3/raw/final/0582_test.json",
+        "engineering/checkpoint_3/raw/final/0583_test.json",
+        "engineering/checkpoint_3/raw/final/0584_test.json",
+        "engineering/checkpoint_3/raw/final/0585_generate.json",
+        "engineering/checkpoint_3/raw/final/0586_generate.json",
+        "engineering/checkpoint_3/raw/final/0587_test.json",
+        "engineering/checkpoint_3/raw/final/0588_generate.json",
+        "engineering/checkpoint_3/raw/final/0589_generate.json",
+        "engineering/checkpoint_3/raw/final/0590_test.json",
+        "engineering/checkpoint_3/raw/final/0591_generate.json",
+        "engineering/checkpoint_3/raw/final/0592_generate.json",
+        "engineering/checkpoint_3/raw/final/0593_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C302": {
+      "authored_checks": [
+        "test_prohibited_calls",
+        "test_entrypoint_callback_cannot_hide_second_invocation"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0438_generate.json",
+        "engineering/checkpoint_3/raw/final/0439_generate.json",
+        "engineering/checkpoint_3/raw/final/0440_test.json",
+        "engineering/checkpoint_3/raw/final/0441_generate.json",
+        "engineering/checkpoint_3/raw/final/0442_generate.json",
+        "engineering/checkpoint_3/raw/final/0443_test.json",
+        "engineering/checkpoint_3/raw/final/0444_generate.json",
+        "engineering/checkpoint_3/raw/final/0445_generate.json",
+        "engineering/checkpoint_3/raw/final/0446_test.json",
+        "engineering/checkpoint_3/raw/final/0447_generate.json",
+        "engineering/checkpoint_3/raw/final/0448_generate.json",
+        "engineering/checkpoint_3/raw/final/0449_test.json",
+        "engineering/checkpoint_3/raw/final/0450_generate.json",
+        "engineering/checkpoint_3/raw/final/0451_generate.json",
+        "engineering/checkpoint_3/raw/final/0452_test.json",
+        "engineering/checkpoint_3/raw/final/0453_generate.json",
+        "engineering/checkpoint_3/raw/final/0454_generate.json",
+        "engineering/checkpoint_3/raw/final/0455_test.json",
+        "engineering/checkpoint_3/raw/final/0456_generate.json",
+        "engineering/checkpoint_3/raw/final/0457_generate.json",
+        "engineering/checkpoint_3/raw/final/0458_test.json",
+        "engineering/checkpoint_3/raw/final/0459_generate.json",
+        "engineering/checkpoint_3/raw/final/0460_generate.json",
+        "engineering/checkpoint_3/raw/final/0461_test.json",
+        "engineering/checkpoint_3/raw/final/0462_generate.json",
+        "engineering/checkpoint_3/raw/final/0463_generate.json",
+        "engineering/checkpoint_3/raw/final/0464_test.json",
+        "engineering/checkpoint_3/raw/final/0465_generate.json",
+        "engineering/checkpoint_3/raw/final/0466_generate.json",
+        "engineering/checkpoint_3/raw/final/0467_test.json",
+        "engineering/checkpoint_3/raw/final/0468_generate.json",
+        "engineering/checkpoint_3/raw/final/0469_generate.json",
+        "engineering/checkpoint_3/raw/final/0470_test.json",
+        "engineering/checkpoint_3/raw/final/0471_generate.json",
+        "engineering/checkpoint_3/raw/final/0472_generate.json",
+        "engineering/checkpoint_3/raw/final/0473_test.json",
+        "engineering/checkpoint_3/raw/final/0474_generate.json",
+        "engineering/checkpoint_3/raw/final/0475_generate.json",
+        "engineering/checkpoint_3/raw/final/0476_test.json",
+        "engineering/checkpoint_3/raw/final/0477_generate.json",
+        "engineering/checkpoint_3/raw/final/0478_generate.json",
+        "engineering/checkpoint_3/raw/final/0479_test.json",
+        "engineering/checkpoint_3/raw/final/0480_generate.json",
+        "engineering/checkpoint_3/raw/final/0481_generate.json",
+        "engineering/checkpoint_3/raw/final/0482_test.json",
+        "engineering/checkpoint_3/raw/final/0483_generate.json",
+        "engineering/checkpoint_3/raw/final/0484_generate.json",
+        "engineering/checkpoint_3/raw/final/0485_test.json",
+        "engineering/checkpoint_3/raw/final/0486_generate.json",
+        "engineering/checkpoint_3/raw/final/0487_generate.json",
+        "engineering/checkpoint_3/raw/final/0488_test.json",
+        "engineering/checkpoint_3/raw/final/0489_generate.json",
+        "engineering/checkpoint_3/raw/final/0490_generate.json",
+        "engineering/checkpoint_3/raw/final/0491_test.json",
+        "engineering/checkpoint_3/raw/final/0492_generate.json",
+        "engineering/checkpoint_3/raw/final/0493_generate.json",
+        "engineering/checkpoint_3/raw/final/0494_test.json",
+        "engineering/checkpoint_3/raw/final/0495_generate.json",
+        "engineering/checkpoint_3/raw/final/0496_generate.json",
+        "engineering/checkpoint_3/raw/final/0497_test.json",
+        "engineering/checkpoint_3/raw/final/0498_generate.json",
+        "engineering/checkpoint_3/raw/final/0499_generate.json",
+        "engineering/checkpoint_3/raw/final/0500_test.json",
+        "engineering/checkpoint_3/raw/final/0501_generate.json",
+        "engineering/checkpoint_3/raw/final/0502_generate.json",
+        "engineering/checkpoint_3/raw/final/0503_test.json",
+        "engineering/checkpoint_3/raw/final/0504_generate.json",
+        "engineering/checkpoint_3/raw/final/0505_generate.json",
+        "engineering/checkpoint_3/raw/final/0506_test.json",
+        "engineering/checkpoint_3/raw/final/0507_generate.json",
+        "engineering/checkpoint_3/raw/final/0508_generate.json",
+        "engineering/checkpoint_3/raw/final/0509_test.json",
+        "engineering/checkpoint_3/raw/final/0510_generate.json",
+        "engineering/checkpoint_3/raw/final/0511_generate.json",
+        "engineering/checkpoint_3/raw/final/0512_test.json",
+        "engineering/checkpoint_3/raw/final/0513_generate.json",
+        "engineering/checkpoint_3/raw/final/0514_generate.json",
+        "engineering/checkpoint_3/raw/final/0515_test.json",
+        "engineering/checkpoint_3/raw/final/0516_generate.json",
+        "engineering/checkpoint_3/raw/final/0517_generate.json",
+        "engineering/checkpoint_3/raw/final/0518_test.json",
+        "engineering/checkpoint_3/raw/final/0519_generate.json",
+        "engineering/checkpoint_3/raw/final/0520_generate.json",
+        "engineering/checkpoint_3/raw/final/0521_test.json",
+        "engineering/checkpoint_3/raw/final/0522_generate.json",
+        "engineering/checkpoint_3/raw/final/0523_generate.json",
+        "engineering/checkpoint_3/raw/final/0524_test.json",
+        "engineering/checkpoint_3/raw/final/0525_generate.json",
+        "engineering/checkpoint_3/raw/final/0526_generate.json",
+        "engineering/checkpoint_3/raw/final/0527_test.json",
+        "engineering/checkpoint_3/raw/final/0528_generate.json",
+        "engineering/checkpoint_3/raw/final/0529_generate.json",
+        "engineering/checkpoint_3/raw/final/0530_test.json",
+        "engineering/checkpoint_3/raw/final/0531_generate.json",
+        "engineering/checkpoint_3/raw/final/0532_generate.json",
+        "engineering/checkpoint_3/raw/final/0533_test.json",
+        "engineering/checkpoint_3/raw/final/0534_generate.json",
+        "engineering/checkpoint_3/raw/final/0535_generate.json",
+        "engineering/checkpoint_3/raw/final/0536_test.json",
+        "engineering/checkpoint_3/raw/final/0537_generate.json",
+        "engineering/checkpoint_3/raw/final/0538_generate.json",
+        "engineering/checkpoint_3/raw/final/0539_test.json",
+        "engineering/checkpoint_3/raw/final/0540_generate.json",
+        "engineering/checkpoint_3/raw/final/0541_generate.json",
+        "engineering/checkpoint_3/raw/final/0542_test.json",
+        "engineering/checkpoint_3/raw/final/0543_generate.json",
+        "engineering/checkpoint_3/raw/final/0544_generate.json",
+        "engineering/checkpoint_3/raw/final/0545_test.json",
+        "engineering/checkpoint_3/raw/final/0546_generate.json",
+        "engineering/checkpoint_3/raw/final/0547_generate.json",
+        "engineering/checkpoint_3/raw/final/0548_test.json",
+        "engineering/checkpoint_3/raw/final/0549_generate.json",
+        "engineering/checkpoint_3/raw/final/0550_generate.json",
+        "engineering/checkpoint_3/raw/final/0551_test.json",
+        "engineering/checkpoint_3/raw/final/0552_generate.json",
+        "engineering/checkpoint_3/raw/final/0553_generate.json",
+        "engineering/checkpoint_3/raw/final/0554_test.json",
+        "engineering/checkpoint_3/raw/final/0585_generate.json",
+        "engineering/checkpoint_3/raw/final/0586_generate.json",
+        "engineering/checkpoint_3/raw/final/0587_test.json",
+        "engineering/checkpoint_3/raw/final/0588_generate.json",
+        "engineering/checkpoint_3/raw/final/0589_generate.json",
+        "engineering/checkpoint_3/raw/final/0590_test.json",
+        "engineering/checkpoint_3/raw/final/0591_generate.json",
+        "engineering/checkpoint_3/raw/final/0592_generate.json",
+        "engineering/checkpoint_3/raw/final/0593_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C303": {
+      "authored_checks": [
+        "test_prohibited_calls",
+        "test_nested_traceability",
+        "test_entrypoint_callback_cannot_hide_second_invocation"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) == solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(1) or solve(2)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[(solve(1) if True else solve(2)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[helper(solve(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[solve(helper(1)) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[other(1) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[True or solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[False and solve(1)-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[[solve(x) for x in [1,2]] == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[all(solve(x) for x in [1,2])-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[list(map(solve, [1,2])) == [1,2]-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_prohibited_calls[len([1]) == 1-typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_entrypoint_callback_cannot_hide_second_invocation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0426_generate.json",
+        "engineering/checkpoint_3/raw/final/0427_test.json",
+        "engineering/checkpoint_3/raw/final/0428_generate.json",
+        "engineering/checkpoint_3/raw/final/0429_test.json",
+        "engineering/checkpoint_3/raw/final/0430_generate.json",
+        "engineering/checkpoint_3/raw/final/0431_test.json",
+        "engineering/checkpoint_3/raw/final/0438_generate.json",
+        "engineering/checkpoint_3/raw/final/0439_generate.json",
+        "engineering/checkpoint_3/raw/final/0440_test.json",
+        "engineering/checkpoint_3/raw/final/0441_generate.json",
+        "engineering/checkpoint_3/raw/final/0442_generate.json",
+        "engineering/checkpoint_3/raw/final/0443_test.json",
+        "engineering/checkpoint_3/raw/final/0444_generate.json",
+        "engineering/checkpoint_3/raw/final/0445_generate.json",
+        "engineering/checkpoint_3/raw/final/0446_test.json",
+        "engineering/checkpoint_3/raw/final/0447_generate.json",
+        "engineering/checkpoint_3/raw/final/0448_generate.json",
+        "engineering/checkpoint_3/raw/final/0449_test.json",
+        "engineering/checkpoint_3/raw/final/0450_generate.json",
+        "engineering/checkpoint_3/raw/final/0451_generate.json",
+        "engineering/checkpoint_3/raw/final/0452_test.json",
+        "engineering/checkpoint_3/raw/final/0453_generate.json",
+        "engineering/checkpoint_3/raw/final/0454_generate.json",
+        "engineering/checkpoint_3/raw/final/0455_test.json",
+        "engineering/checkpoint_3/raw/final/0456_generate.json",
+        "engineering/checkpoint_3/raw/final/0457_generate.json",
+        "engineering/checkpoint_3/raw/final/0458_test.json",
+        "engineering/checkpoint_3/raw/final/0459_generate.json",
+        "engineering/checkpoint_3/raw/final/0460_generate.json",
+        "engineering/checkpoint_3/raw/final/0461_test.json",
+        "engineering/checkpoint_3/raw/final/0462_generate.json",
+        "engineering/checkpoint_3/raw/final/0463_generate.json",
+        "engineering/checkpoint_3/raw/final/0464_test.json",
+        "engineering/checkpoint_3/raw/final/0465_generate.json",
+        "engineering/checkpoint_3/raw/final/0466_generate.json",
+        "engineering/checkpoint_3/raw/final/0467_test.json",
+        "engineering/checkpoint_3/raw/final/0468_generate.json",
+        "engineering/checkpoint_3/raw/final/0469_generate.json",
+        "engineering/checkpoint_3/raw/final/0470_test.json",
+        "engineering/checkpoint_3/raw/final/0471_generate.json",
+        "engineering/checkpoint_3/raw/final/0472_generate.json",
+        "engineering/checkpoint_3/raw/final/0473_test.json",
+        "engineering/checkpoint_3/raw/final/0474_generate.json",
+        "engineering/checkpoint_3/raw/final/0475_generate.json",
+        "engineering/checkpoint_3/raw/final/0476_test.json",
+        "engineering/checkpoint_3/raw/final/0477_generate.json",
+        "engineering/checkpoint_3/raw/final/0478_generate.json",
+        "engineering/checkpoint_3/raw/final/0479_test.json",
+        "engineering/checkpoint_3/raw/final/0480_generate.json",
+        "engineering/checkpoint_3/raw/final/0481_generate.json",
+        "engineering/checkpoint_3/raw/final/0482_test.json",
+        "engineering/checkpoint_3/raw/final/0483_generate.json",
+        "engineering/checkpoint_3/raw/final/0484_generate.json",
+        "engineering/checkpoint_3/raw/final/0485_test.json",
+        "engineering/checkpoint_3/raw/final/0486_generate.json",
+        "engineering/checkpoint_3/raw/final/0487_generate.json",
+        "engineering/checkpoint_3/raw/final/0488_test.json",
+        "engineering/checkpoint_3/raw/final/0489_generate.json",
+        "engineering/checkpoint_3/raw/final/0490_generate.json",
+        "engineering/checkpoint_3/raw/final/0491_test.json",
+        "engineering/checkpoint_3/raw/final/0492_generate.json",
+        "engineering/checkpoint_3/raw/final/0493_generate.json",
+        "engineering/checkpoint_3/raw/final/0494_test.json",
+        "engineering/checkpoint_3/raw/final/0495_generate.json",
+        "engineering/checkpoint_3/raw/final/0496_generate.json",
+        "engineering/checkpoint_3/raw/final/0497_test.json",
+        "engineering/checkpoint_3/raw/final/0498_generate.json",
+        "engineering/checkpoint_3/raw/final/0499_generate.json",
+        "engineering/checkpoint_3/raw/final/0500_test.json",
+        "engineering/checkpoint_3/raw/final/0501_generate.json",
+        "engineering/checkpoint_3/raw/final/0502_generate.json",
+        "engineering/checkpoint_3/raw/final/0503_test.json",
+        "engineering/checkpoint_3/raw/final/0504_generate.json",
+        "engineering/checkpoint_3/raw/final/0505_generate.json",
+        "engineering/checkpoint_3/raw/final/0506_test.json",
+        "engineering/checkpoint_3/raw/final/0507_generate.json",
+        "engineering/checkpoint_3/raw/final/0508_generate.json",
+        "engineering/checkpoint_3/raw/final/0509_test.json",
+        "engineering/checkpoint_3/raw/final/0510_generate.json",
+        "engineering/checkpoint_3/raw/final/0511_generate.json",
+        "engineering/checkpoint_3/raw/final/0512_test.json",
+        "engineering/checkpoint_3/raw/final/0513_generate.json",
+        "engineering/checkpoint_3/raw/final/0514_generate.json",
+        "engineering/checkpoint_3/raw/final/0515_test.json",
+        "engineering/checkpoint_3/raw/final/0516_generate.json",
+        "engineering/checkpoint_3/raw/final/0517_generate.json",
+        "engineering/checkpoint_3/raw/final/0518_test.json",
+        "engineering/checkpoint_3/raw/final/0519_generate.json",
+        "engineering/checkpoint_3/raw/final/0520_generate.json",
+        "engineering/checkpoint_3/raw/final/0521_test.json",
+        "engineering/checkpoint_3/raw/final/0522_generate.json",
+        "engineering/checkpoint_3/raw/final/0523_generate.json",
+        "engineering/checkpoint_3/raw/final/0524_test.json",
+        "engineering/checkpoint_3/raw/final/0525_generate.json",
+        "engineering/checkpoint_3/raw/final/0526_generate.json",
+        "engineering/checkpoint_3/raw/final/0527_test.json",
+        "engineering/checkpoint_3/raw/final/0528_generate.json",
+        "engineering/checkpoint_3/raw/final/0529_generate.json",
+        "engineering/checkpoint_3/raw/final/0530_test.json",
+        "engineering/checkpoint_3/raw/final/0531_generate.json",
+        "engineering/checkpoint_3/raw/final/0532_generate.json",
+        "engineering/checkpoint_3/raw/final/0533_test.json",
+        "engineering/checkpoint_3/raw/final/0534_generate.json",
+        "engineering/checkpoint_3/raw/final/0535_generate.json",
+        "engineering/checkpoint_3/raw/final/0536_test.json",
+        "engineering/checkpoint_3/raw/final/0537_generate.json",
+        "engineering/checkpoint_3/raw/final/0538_generate.json",
+        "engineering/checkpoint_3/raw/final/0539_test.json",
+        "engineering/checkpoint_3/raw/final/0540_generate.json",
+        "engineering/checkpoint_3/raw/final/0541_generate.json",
+        "engineering/checkpoint_3/raw/final/0542_test.json",
+        "engineering/checkpoint_3/raw/final/0543_generate.json",
+        "engineering/checkpoint_3/raw/final/0544_generate.json",
+        "engineering/checkpoint_3/raw/final/0545_test.json",
+        "engineering/checkpoint_3/raw/final/0546_generate.json",
+        "engineering/checkpoint_3/raw/final/0547_generate.json",
+        "engineering/checkpoint_3/raw/final/0548_test.json",
+        "engineering/checkpoint_3/raw/final/0549_generate.json",
+        "engineering/checkpoint_3/raw/final/0550_generate.json",
+        "engineering/checkpoint_3/raw/final/0551_test.json",
+        "engineering/checkpoint_3/raw/final/0552_generate.json",
+        "engineering/checkpoint_3/raw/final/0553_generate.json",
+        "engineering/checkpoint_3/raw/final/0554_test.json",
+        "engineering/checkpoint_3/raw/final/0585_generate.json",
+        "engineering/checkpoint_3/raw/final/0586_generate.json",
+        "engineering/checkpoint_3/raw/final/0587_test.json",
+        "engineering/checkpoint_3/raw/final/0588_generate.json",
+        "engineering/checkpoint_3/raw/final/0589_generate.json",
+        "engineering/checkpoint_3/raw/final/0590_test.json",
+        "engineering/checkpoint_3/raw/final/0591_generate.json",
+        "engineering/checkpoint_3/raw/final/0592_generate.json",
+        "engineering/checkpoint_3/raw/final/0593_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C304": {
+      "authored_checks": [
+        "test_numeric_primitives",
+        "test_nested_traceability"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_numeric_primitives[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_numeric_primitives[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_numeric_primitives[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0408_generate.json",
+        "engineering/checkpoint_3/raw/final/0409_test.json",
+        "engineering/checkpoint_3/raw/final/0410_generate.json",
+        "engineering/checkpoint_3/raw/final/0411_test.json",
+        "engineering/checkpoint_3/raw/final/0412_generate.json",
+        "engineering/checkpoint_3/raw/final/0413_test.json",
+        "engineering/checkpoint_3/raw/final/0426_generate.json",
+        "engineering/checkpoint_3/raw/final/0427_test.json",
+        "engineering/checkpoint_3/raw/final/0428_generate.json",
+        "engineering/checkpoint_3/raw/final/0429_test.json",
+        "engineering/checkpoint_3/raw/final/0430_generate.json",
+        "engineering/checkpoint_3/raw/final/0431_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C305": {
+      "authored_checks": [
+        "test_string_primitives"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_string_primitives[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_string_primitives[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_string_primitives[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0414_generate.json",
+        "engineering/checkpoint_3/raw/final/0415_test.json",
+        "engineering/checkpoint_3/raw/final/0416_generate.json",
+        "engineering/checkpoint_3/raw/final/0417_test.json",
+        "engineering/checkpoint_3/raw/final/0418_generate.json",
+        "engineering/checkpoint_3/raw/final/0419_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C306": {
+      "authored_checks": [
+        "test_container_primitives",
+        "test_argument_repetition_retains_shared_containers",
+        "test_observed_references_preserve_primitive_mutation"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0420_generate.json",
+        "engineering/checkpoint_3/raw/final/0421_test.json",
+        "engineering/checkpoint_3/raw/final/0422_generate.json",
+        "engineering/checkpoint_3/raw/final/0423_test.json",
+        "engineering/checkpoint_3/raw/final/0424_generate.json",
+        "engineering/checkpoint_3/raw/final/0425_test.json",
+        "engineering/checkpoint_3/raw/final/0594_generate.json",
+        "engineering/checkpoint_3/raw/final/0595_test.json",
+        "engineering/checkpoint_3/raw/final/0596_generate.json",
+        "engineering/checkpoint_3/raw/final/0597_test.json",
+        "engineering/checkpoint_3/raw/final/0598_generate.json",
+        "engineering/checkpoint_3/raw/final/0599_test.json",
+        "engineering/checkpoint_3/raw/final/0600_generate.json",
+        "engineering/checkpoint_3/raw/final/0601_test.json",
+        "engineering/checkpoint_3/raw/final/0602_generate.json",
+        "engineering/checkpoint_3/raw/final/0603_test.json",
+        "engineering/checkpoint_3/raw/final/0604_generate.json",
+        "engineering/checkpoint_3/raw/final/0605_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C307": {
+      "authored_checks": [
+        "test_nested_traceability",
+        "test_argument_repetition_retains_shared_containers",
+        "test_observed_references_preserve_primitive_mutation",
+        "test_primitive_failure_is_not_solution_failure"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_primitive_failure_is_not_solution_failure[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_argument_repetition_retains_shared_containers[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_observed_references_preserve_primitive_mutation[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0426_generate.json",
+        "engineering/checkpoint_3/raw/final/0427_test.json",
+        "engineering/checkpoint_3/raw/final/0428_generate.json",
+        "engineering/checkpoint_3/raw/final/0429_test.json",
+        "engineering/checkpoint_3/raw/final/0430_generate.json",
+        "engineering/checkpoint_3/raw/final/0431_test.json",
+        "engineering/checkpoint_3/raw/final/0555_generate.json",
+        "engineering/checkpoint_3/raw/final/0556_test.json",
+        "engineering/checkpoint_3/raw/final/0557_generate.json",
+        "engineering/checkpoint_3/raw/final/0558_test.json",
+        "engineering/checkpoint_3/raw/final/0559_generate.json",
+        "engineering/checkpoint_3/raw/final/0560_test.json",
+        "engineering/checkpoint_3/raw/final/0594_generate.json",
+        "engineering/checkpoint_3/raw/final/0595_test.json",
+        "engineering/checkpoint_3/raw/final/0596_generate.json",
+        "engineering/checkpoint_3/raw/final/0597_test.json",
+        "engineering/checkpoint_3/raw/final/0598_generate.json",
+        "engineering/checkpoint_3/raw/final/0599_test.json",
+        "engineering/checkpoint_3/raw/final/0600_generate.json",
+        "engineering/checkpoint_3/raw/final/0601_test.json",
+        "engineering/checkpoint_3/raw/final/0602_generate.json",
+        "engineering/checkpoint_3/raw/final/0603_test.json",
+        "engineering/checkpoint_3/raw/final/0604_generate.json",
+        "engineering/checkpoint_3/raw/final/0605_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C308": {
+      "authored_checks": [
+        "test_released_examples",
+        "test_nested_traceability"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0402_generate.json",
+        "engineering/checkpoint_3/raw/final/0403_test.json",
+        "engineering/checkpoint_3/raw/final/0404_generate.json",
+        "engineering/checkpoint_3/raw/final/0405_test.json",
+        "engineering/checkpoint_3/raw/final/0406_generate.json",
+        "engineering/checkpoint_3/raw/final/0407_test.json",
+        "engineering/checkpoint_3/raw/final/0426_generate.json",
+        "engineering/checkpoint_3/raw/final/0427_test.json",
+        "engineering/checkpoint_3/raw/final/0428_generate.json",
+        "engineering/checkpoint_3/raw/final/0429_test.json",
+        "engineering/checkpoint_3/raw/final/0430_generate.json",
+        "engineering/checkpoint_3/raw/final/0431_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C309": {
+      "authored_checks": [
+        "test_released_examples",
+        "test_container_primitives"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_container_primitives[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0402_generate.json",
+        "engineering/checkpoint_3/raw/final/0403_test.json",
+        "engineering/checkpoint_3/raw/final/0404_generate.json",
+        "engineering/checkpoint_3/raw/final/0405_test.json",
+        "engineering/checkpoint_3/raw/final/0406_generate.json",
+        "engineering/checkpoint_3/raw/final/0407_test.json",
+        "engineering/checkpoint_3/raw/final/0420_generate.json",
+        "engineering/checkpoint_3/raw/final/0421_test.json",
+        "engineering/checkpoint_3/raw/final/0422_generate.json",
+        "engineering/checkpoint_3/raw/final/0423_test.json",
+        "engineering/checkpoint_3/raw/final/0424_generate.json",
+        "engineering/checkpoint_3/raw/final/0425_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    },
+    "C310": {
+      "authored_checks": [
+        "test_released_examples",
+        "test_nested_traceability"
+      ],
+      "junit_cases": [
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_released_examples[typescript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[python]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[javascript]",
+        "problems.test_translator.authored_tests.test_checkpoint_3::test_nested_traceability[typescript]"
+      ],
+      "raw_invocation_records": [
+        "engineering/checkpoint_3/raw/final/0402_generate.json",
+        "engineering/checkpoint_3/raw/final/0403_test.json",
+        "engineering/checkpoint_3/raw/final/0404_generate.json",
+        "engineering/checkpoint_3/raw/final/0405_test.json",
+        "engineering/checkpoint_3/raw/final/0406_generate.json",
+        "engineering/checkpoint_3/raw/final/0407_test.json",
+        "engineering/checkpoint_3/raw/final/0426_generate.json",
+        "engineering/checkpoint_3/raw/final/0427_test.json",
+        "engineering/checkpoint_3/raw/final/0428_generate.json",
+        "engineering/checkpoint_3/raw/final/0429_test.json",
+        "engineering/checkpoint_3/raw/final/0430_generate.json",
+        "engineering/checkpoint_3/raw/final/0431_test.json"
+      ],
+      "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+      "status": "VERIFIED_LOCAL"
+    }
+  }
+}

@@ -115,7 +115,7 @@ def observe(case, function):
                     observation["truth"] = bool(actual)
                 except Exception:
                     observation["inspection_error"] = True
-            elif case["op"] != "raises":
+            elif case["op"] != "raises" or case.get("raise_expression"):
                 try:
                     observation["value"] = encode_value(actual)
                 except (ValueError, TypeError, RecursionError):

@@ -1,0 +1,14 @@
+{
+  "question_id": "Q02",
+  "question_sha256": "c02e9cfcc1e52da6bff7cf3ec40e71e7914122e0e615c85d6c24ff4150b4bf0b",
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+  "independent_reasoning": "Classification now follows call identity and evaluation order. Unknown, multiple or skipped calls are discovery errors; ordinary post-call primitive errors fail the assertion, and an explicitly requested primitive operation inside a raises block can supply its own exception. Gratuitous runner inspection still cannot manufacture an expected exception. Six invalid-option/builtin-name cases exposed missing IDs; shared optional metadata reading now preserves coverage. Broader failure taxonomy remains a documented interpretation where the release is silent.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.jsonl",
+    "raw/suite_usage_priority_before.stdout",
+    "release_review.md",
+    "sensors/python_freeze.stdout"
+  ],
+  "disposition": "Demonstrated defects corrected; retain bounded unresolved semantic/capability questions."
+}

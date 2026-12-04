@@ -6,7 +6,7 @@ import sys
 
 from .discovery import DiscoveryError, discover
 from .execution import error_result, run_tests
-from .generation import EXTENSIONS, generate
+from .generation import EXTENSIONS, existing_config, generate
 
 
 class UsageError(ValueError):
@@ -45,7 +45,14 @@ def usage_failure(argv, message):
         ids = []
         if len(argv) >= 3:
             try:
-                ids = [case["id"] for case in discover(argv[2])]
+                language = None
+                for index, value in enumerate(argv):
+                    if value == "--lang" and index + 1 < len(argv):
+                        language = argv[index + 1]
+                    elif value.startswith("--lang="):
+                        language = value.split("=", 1)[1]
+                config = existing_config(argv[2], language)
+                ids = [case["id"] for case in discover(argv[2], config["entrypoint"] if config else None)]
             except DiscoveryError:
                 pass
         return emit(error_result(ids))

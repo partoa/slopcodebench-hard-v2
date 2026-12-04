@@ -1,0 +1,11 @@
+[
+  "Conformance is representative local authored evidence. Official benchmark tests, scores and observational findings remain sealed and were not inputs.",
+  "The primitive namespace and methods are explicit; exhaustive Python builtin coverage is not claimed. Multiple syntactic entrypoint sites, indirect selected-name callbacks, skipped-call branches and repeated comprehension call contexts are rejected under the documented conservative trace policy.",
+  "Primitive evaluation uses decoded standard values. Tested shared container references are preserved, but arbitrary custom-object behavior, immutable-container cycles, universal cross-language type identity and mutation effects on later solution state are unestablished.",
+  "Global tolerance remains absolute with zero default; returned-value equality is structural/tolerant, while ordered and membership operations use Python primitive semantics. Existing nominal cross-language exception-name and native Node arithmetic policies remain.",
+  "New capabilities require current generated artifacts. Full historical-artifact compatibility is unverified; legacy outcome-only progress remains readable for its existing cases.",
+  "Conservative Node binding, arbitrary native/background stream writers and detached descendants remain outside exhaustive coverage. Parent primitive evaluation is not bounded by the solution subprocess timeout. No operating-system sandbox is claimed.",
+  "The Python sensor covers 11 explicit application sources and excludes Node. Scope expansion prevents a direct cross-checkpoint maintenance comparison; static syntax metrics do not prove semantic binding, alias/effect safety, runtime cost or maintenance gains.",
+  "MAINTENANCE_TRACKING.md remains unavailable from the authorized baseline; its contents were not invented. Existing self-contained procedures and restored companions were reused. No skill/tool evolution or transferable gain is claimed.",
+  "Publication and a verified checkpoint-3 destination commit remain coordinator-owned and pending."
+]

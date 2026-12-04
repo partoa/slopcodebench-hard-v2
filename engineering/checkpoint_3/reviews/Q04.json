@@ -1,0 +1,14 @@
+{
+  "question_id": "Q04",
+  "question_sha256": "9c94c081d549881a6b196027d0741362241146b994434a1f6372ed7dfed35058",
+  "source_sha256": "98ee741634be12ea62a2362a13ac8f2b45762e2619e8f7add47d65b9a660044a",
+  "independent_reasoning": "Exact stdout expectations now witness one actual invocation through chained comparisons, reachable short circuit, returned-value repetition and a first comprehension iterable. Existing stderr/raw-output controls remain in the cumulative suite. Primitive evaluation cannot use print or unrelated calls, but this does not extend Node capture to arbitrary native/background writers or Python output from detached descendants. Those existing external boundaries remain open.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "helper_review/probe_output.jsonl",
+    "raw/suite_usage_priority_before.stdout",
+    "release_review.md",
+    "sensors/python_freeze.stdout"
+  ],
+  "disposition": "Demonstrated defects corrected; retain bounded unresolved semantic/capability questions."
+}

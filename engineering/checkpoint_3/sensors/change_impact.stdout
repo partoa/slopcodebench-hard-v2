@@ -1,0 +1,446 @@
+{
+  "decision": "INVESTIGATE_IF_RELEVANT_NOT_AUTOMATIC_REFACTOR",
+  "input_evidence_sha256": [
+    {
+      "path": "engineering/checkpoint_2/sensors/python_final.stdout",
+      "sha256": "cec2329a871c4951e792d775190a853a70e16b7607e22a1cbbd872738267bc3a"
+    },
+    {
+      "path": "engineering/checkpoint_3/sensors/python_final.stdout",
+      "sha256": "a68ade9ca3596a36855221841a676c7e418ae39ee164eb936f84c480df174b39"
+    }
+  ],
+  "limits": [
+    "Static metrics are Python AST proxies, not the benchmark scorer.",
+    "A changed source cannot prove a maintenance improvement without a concrete task.",
+    "A matched task-family comparison is descriptive and may be confounded.",
+    "Parse failures, coverage changes and definition-identity uncertainty require review."
+  ],
+  "matched_work": {
+    "reason": "no comparable baseline task trial supplied",
+    "status": "NOT_MEASURED"
+  },
+  "overall_maintenance_conclusion": "UNESTABLISHED",
+  "schema_version": 1,
+  "structural": {
+    "after_label": "checkpoint-3",
+    "after_scope": {
+      "complete": true,
+      "files": [
+        {
+          "functions": 0,
+          "path": "babel_code_goat",
+          "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_code_goat.py",
+          "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_goat/__init__.py",
+          "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/cli.py",
+          "sha256": "5fab35b9e50649d781bcb646afa4120c84761283ea651ed892dd6493b2bdfe8d",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 19,
+          "path": "babel_goat/discovery.py",
+          "sha256": "11ba2e7ecbd7563ab1b2852a2d8ad42396e3a972484fcc22d800c88927fad25c",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/execution.py",
+          "sha256": "911aeb8825f9cf248ef0680b07d668b7142d0d9adf3653c9fe56288f3dce94e1",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 24,
+          "path": "babel_goat/expressions.py",
+          "sha256": "88ee896027506e33362fb608125f6b654d183f7bba81f340d0e81cb1e78fa9b4",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 2,
+          "path": "babel_goat/generation.py",
+          "sha256": "4561b04d93d3d06bc90577c2a0bae4b6e77dc8f6936e2082375d4c3e4b3798af",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/semantics.py",
+          "sha256": "a85a025db0b46a22a1f23e6a486e0523633aa29661e76936f6f3df010adad1d3",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/templates/python_tester.py",
+          "sha256": "88a06a4ace463a1db8067a0d0aab3ace436734d048dfddeadee8897e750a22f4",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/values.py",
+          "sha256": "9819e00516c623dd64dd57c6858aca8a2853fce028644fa20eea0b5c80532658",
+          "status": "SCANNED"
+        }
+      ],
+      "requested_sources": [
+        "babel_code_goat",
+        "babel_code_goat.py",
+        "babel_goat/__init__.py",
+        "babel_goat/cli.py",
+        "babel_goat/discovery.py",
+        "babel_goat/execution.py",
+        "babel_goat/expressions.py",
+        "babel_goat/generation.py",
+        "babel_goat/semantics.py",
+        "babel_goat/templates/python_tester.py",
+        "babel_goat/values.py"
+      ]
+    },
+    "after_summary": {
+      "functions": 72,
+      "high_cc_functions": 17,
+      "high_mass_fraction_proxy": 0.6571085862309163,
+      "high_mass_proxy": 1496.478728771288,
+      "max_cc_proxy": 28,
+      "threshold": 10,
+      "total_mass_proxy": 2277.369007388691
+    },
+    "before_label": "checkpoint-2",
+    "before_scope": {
+      "complete": true,
+      "files": [
+        {
+          "functions": 0,
+          "path": "babel_code_goat",
+          "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_code_goat.py",
+          "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 0,
+          "path": "babel_goat/__init__.py",
+          "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/cli.py",
+          "sha256": "5fab35b9e50649d781bcb646afa4120c84761283ea651ed892dd6493b2bdfe8d",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 17,
+          "path": "babel_goat/discovery.py",
+          "sha256": "be13e821a672c59e3c2782181ffc79df2647dd654ee5ce90d476292e10c412f1",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 3,
+          "path": "babel_goat/execution.py",
+          "sha256": "5c1da4c7fdb5579cce9687c48f26eae801b6c0cf98cf11225950a91634812d65",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 2,
+          "path": "babel_goat/generation.py",
+          "sha256": "4561b04d93d3d06bc90577c2a0bae4b6e77dc8f6936e2082375d4c3e4b3798af",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/semantics.py",
+          "sha256": "39ff17af43a44426bc39db51135b9a1505adf2d79b2a909edc9109f81811d235",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 7,
+          "path": "babel_goat/templates/python_tester.py",
+          "sha256": "d31069b9cb402c0df8cb239384d20ef69561154add6f909ce54c8a068f997938",
+          "status": "SCANNED"
+        },
+        {
+          "functions": 5,
+          "path": "babel_goat/values.py",
+          "sha256": "a3b8fed3a502a08c451b4506b7f665b239f93a34ac48eebbf0339cdaa515d029",
+          "status": "SCANNED"
+        }
+      ],
+      "requested_sources": [
+        "babel_code_goat",
+        "babel_code_goat.py",
+        "babel_goat/__init__.py",
+        "babel_goat/cli.py",
+        "babel_goat/discovery.py",
+        "babel_goat/execution.py",
+        "babel_goat/generation.py",
+        "babel_goat/semantics.py",
+        "babel_goat/templates/python_tester.py",
+        "babel_goat/values.py"
+      ]
+    },
+    "before_summary": {
+      "functions": 46,
+      "high_cc_functions": 12,
+      "high_mass_fraction_proxy": 0.6072547418734572,
+      "high_mass_proxy": 996.5551039644538,
+      "max_cc_proxy": 28,
+      "threshold": 10,
+      "total_mass_proxy": 1641.0824572401955
+    },
+    "changed_or_unmatched_functions": [
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:callable_name_safe",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 0,
+          "mass_proxy": 0.0,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:discover",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 0,
+          "code_lines": 0,
+          "mass_proxy": 0.0,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:discover.visit",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": -8,
+          "code_lines": -9,
+          "mass_proxy": -52.05784847311388,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:parse_assert",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/discovery.py:parse_legacy_assert",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 2,
+          "code_lines": 5,
+          "mass_proxy": 18.9793281855693,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/discovery.py:parse_raise",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 3,
+          "code_lines": 4,
+          "mass_proxy": 23.17540874816332,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/execution.py:run_tests",
+        "status": "CHANGED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ComparisonPolicy.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ComparisonPolicy.depends",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ComparisonPolicy.visit_Compare",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ComparisonPolicy.visit_comprehension_expression",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.generic_visit",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.visit_Attribute",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.visit_Call",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.visit_Constant",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.visit_Name",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:PrimitiveGrammar.visit_comprehension_expression",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ReplaceCall.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:ReplaceCall.visit_Call",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:TraceReached.__init__",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:capture_call",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:contains",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:dotted_name",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:environment",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:evaluate_ast",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:evaluate_expression",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:evaluate_expression.compare",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:is_helper",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:name_of",
+        "status": "ADDED"
+      },
+      {
+        "delta": null,
+        "id": "babel_goat/expressions.py:trace_expression",
+        "status": "ADDED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 5,
+          "code_lines": 9,
+          "mass_proxy": 36.612307844216026,
+          "max_control_nesting": 2
+        },
+        "id": "babel_goat/semantics.py:evaluate_case",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 1,
+          "code_lines": 0,
+          "mass_proxy": 4.795831523312721,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/templates/python_tester.py:observe",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 8,
+          "code_lines": 11,
+          "mass_proxy": 58.60626381287942,
+          "max_control_nesting": 1
+        },
+        "id": "babel_goat/values.py:decode_value",
+        "status": "CHANGED"
+      },
+      {
+        "delta": {
+          "cc_proxy": 2,
+          "code_lines": 6,
+          "mass_proxy": 24.023811773811786,
+          "max_control_nesting": 0
+        },
+        "id": "babel_goat/values.py:encode_value",
+        "status": "CHANGED"
+      }
+    ],
+    "complexity_is_maintainability": false,
+    "deltas": {
+      "functions": null,
+      "high_cc_functions": null,
+      "high_mass_fraction_proxy": null,
+      "high_mass_proxy": null,
+      "max_cc_proxy": null,
+      "total_mass_proxy": null
+    },
+    "function_identity_limit": "Exact file/qualified-name/source-order ordinal; renames, moves and duplicate-name reordering are unresolved.",
+    "ratio_dilution_candidate": false,
+    "status": "INCOMPARABLE_SCOPE_COVERAGE_OR_THRESHOLD"
+  },
+  "work": {
+    "data": null,
+    "status": "NOT_MEASURED"
+  }
+}
