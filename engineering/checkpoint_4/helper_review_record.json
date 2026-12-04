@@ -1,0 +1,23 @@
+{
+  "helper": "cp2_independent_review",
+  "initial_fork": "none at checkpoint 2",
+  "bootstrap_confirmation_reference": "engineering/checkpoint_2/helper_review_record.json",
+  "scope": "Only its own authorized current-run history, released cp4/earlier specs and explicitly allowed current code; authored tests, worker/coordinator/evaluator records and future specs excluded.",
+  "initial_continuation_attempt": "Rejected by collaboration tool: agent thread limit reached; no task started on that attempt.",
+  "retry": "Succeeded after coordinator capacity note; spec-only oracles preceded code review.",
+  "new_agents": 0,
+  "continued_agents": 1,
+  "implementation_edits": false,
+  "findings": 1,
+  "finding": "A completed mutating primitive prefix was replayed against post-prefix bindings, changing the assertion result.",
+  "contrasting_control": "Argument-side mutation followed by a binding-dependent expected value.",
+  "correction": "Record completed primitive subexpression values during trace; replace completed prefixes in the residual expression and preserve post-argument bindings.",
+  "regression": "test_mutating_prefix_and_argument_order",
+  "positive_controls": "Published IDs, empty/unevaluable loops, independent body failure, nesting, while, enumerate/index and starred arguments matched scoped oracles.",
+  "status": "COMPLETED_AND_STOPPED",
+  "raw_evidence": "helper_review/probe_output.jsonl",
+  "source_hashes_stable_during_probes": true,
+  "unexpected_exposure": [],
+  "time_and_tokens": "NOT_MEASURED",
+  "limitations": "Bounded Python independent review of shared expansion/trace logic; worker regressions cover supported findings across three runtimes. No official or exhaustive acceptance claim."
+}

@@ -1,0 +1,14 @@
+{
+  "question_id": "Q04",
+  "question_sha256": "10bc5e24b7cbbf5e7b3e00cfa625a08b09cd6a223ed676755572ef5e690cd2fd",
+  "source_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131",
+  "independent_reasoning": "Per-assert exact stream expectations witness one invocation in each expanded iteration. Loop-level directives aggregate descendant assertion streams in execution order without counting nested loop observations twice. The counter-based order test distinguishes source-line sorting from iteration order. Existing raw stream controls remain cumulative; arbitrary native/background writers and detached descendants remain outside established capture coverage.",
+  "evidence_examined": [
+    "raw/suite_freeze.junit.xml",
+    "helper_review/probe_output.jsonl",
+    "self_review/namespace_before.stdout",
+    "release_review.md",
+    "sensors/python_freeze.stdout"
+  ],
+  "disposition": "Demonstrated current defects corrected; retain scoped unresolved semantic/capability policies."
+}

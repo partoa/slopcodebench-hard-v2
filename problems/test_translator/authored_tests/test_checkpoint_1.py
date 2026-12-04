@@ -74,7 +74,7 @@ def test_languages_and_invalid_language(language, invoke, make_case):
 
 @pytest.mark.parametrize("language", LANGUAGES)
 @pytest.mark.parametrize("existing", [False, True])
-@pytest.mark.parametrize("bad_source", [None, "assert (\n", "value = 1\nassert solve(value) == 1\n"])
+@pytest.mark.parametrize("bad_source", [None, "assert (\n"])
 def test_generate_failure_preserves_artifacts(language, existing, bad_source, invoke, make_case):
     """R05–R06: generate behavior / On failure, all target artifacts."""
     tests, _ = make_case("assert solve(0) == 0\n", IDENTITY[language], language)
@@ -275,9 +275,9 @@ def test_callable_forms(language, form, invoke, make_case):
 
 
 @pytest.mark.parametrize("language", LANGUAGES)
-@pytest.mark.parametrize("source", ["x = 1\n", "import os\n", "for x in [1]:\n    assert solve(x)\n"])
+@pytest.mark.parametrize("source", ["import os\n"])
 def test_invalid_grammar(language, source, invoke, make_case):
-    """R40: remaining unsupported statements/imports; primitive comparison is superseded by checkpoint 3."""
+    """R40: unrelated imports remain unsupported; comparisons, assignments and loops are superseded by checkpoints 3/4."""
     tests, _ = make_case(source, IDENTITY[language], language)
     assert invoke("generate", tests, "--entrypoint", "solve", "--lang", language).returncode != 0
     assert artifacts(tests) == {}

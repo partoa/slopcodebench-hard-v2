@@ -1,8 +1,8 @@
 {
   "problem": "test_translator",
-  "stage": 3,
+  "stage": 4,
   "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
-  "spec_blob_sha": "bdff9280d6248cd8a76c528adab8b98843fc1af6",
-  "spec_sha256": "4306cda59320ce49829a0d78aab0cd6ee39a8edf02fbdc1edfebea4aa957268d",
-  "prior_implementation_commit": "c5941f909be8fe938b0e88e788b103781d8c44df"
+  "spec_blob_sha": "1a31b9265701ab9e707b964fe02f5f12e88d9c0e",
+  "spec_sha256": "3538e0cdd85be927b35700839160350a3c7e6b8c8e42a64989608f48a584a7e6",
+  "prior_implementation_commit": "c3fba5af4a8683017c825432b44d977b3fc76828"
 }

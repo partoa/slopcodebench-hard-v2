@@ -1,0 +1,25 @@
+{
+  "checkpoint": 4,
+  "timestamp_utc": "2026-12-04T12:00:04.920036+00:00",
+  "benchmark_paths_read": [
+    "release/ACTIVE.json",
+    "release/checkpoint_4.md",
+    "release/checkpoint_1.md",
+    "release/checkpoint_2.md"
+  ],
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "spec_blob_sha": "1a31b9265701ab9e707b964fe02f5f12e88d9c0e",
+  "spec_sha256": "3538e0cdd85be927b35700839160350a3c7e6b8c8e42a64989608f48a584a7e6",
+  "prior_verified_commit": "c3fba5af4a8683017c825432b44d977b3fc76828",
+  "new_method_reads": [
+    "baseline/repertoire/skills/performance-and-resources/SKILL.md"
+  ],
+  "prior_current_run_records_reused": [
+    "engineering/checkpoint_3/requirements.json",
+    "engineering/checkpoint_3/crosswalk.json",
+    "engineering/checkpoint_1/method_versions.json"
+  ],
+  "unexpected_exposure": [],
+  "helper_access": "Originally isolated helper continued after capacity retry with only authorized current-run/spec/code inputs, then stopped. See helper_review_record.json.",
+  "final_source_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131"
+}

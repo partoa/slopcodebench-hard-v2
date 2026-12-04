@@ -1,0 +1,14 @@
+{
+  "question_id": "Q01",
+  "question_sha256": "fc379aa69069ae5bc4470f9daf494887587556a4b5d11938fc8524b1075b2bb7",
+  "source_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131",
+  "independent_reasoning": "Checkpoint 4 makes fixture bindings, iteration order and occurrence identities observable. The exact single-level IDs are tested directly; colon-separated nested indices and #ordinal-before-iteration composition are documented interpretations. Independent native evidence disproved replaying completed primitive prefixes against changed bindings, and the residual expression now retains their observed values. Shared starred arguments and fixture snapshots are checked. Arbitrary custom objects and solution-driven changes to other fixture aliases or later iteration state remain outside established coverage.",
+  "evidence_examined": [
+    "raw/suite_freeze.junit.xml",
+    "helper_review/probe_output.jsonl",
+    "self_review/namespace_before.stdout",
+    "release_review.md",
+    "sensors/python_freeze.stdout"
+  ],
+  "disposition": "Demonstrated current defects corrected; retain scoped unresolved semantic/capability policies."
+}

@@ -10,6 +10,7 @@ import tokenize
 
 from .values import ValueErrorInSpec, encode_literal, expression_name, literal_value
 from .expressions import trace_expression
+from .parameterization import ParameterizationError, expand
 
 
 class DiscoveryError(ValueError):
@@ -89,11 +90,11 @@ def parse_legacy_assert(node, aliases=None):
     raise DiscoveryError("unsupported assertion form")
 
 
-def parse_assert(node, aliases=None, entrypoint=None):
+def parse_assert(node, aliases=None, entrypoint=None, bindings=None):
     if node.msg is not None:
         raise DiscoveryError("assertion messages are outside the test grammar")
     original = ast.parse(ast.unparse(node), mode="exec").body[0]
-    traced, target = trace_expression(node.test, aliases, entrypoint)
+    traced, target = trace_expression(node.test, aliases, entrypoint, bindings)
     try:
         legacy = parse_legacy_assert(original, aliases)
         if legacy["call_name"] == traced["call_name"]:
@@ -165,7 +166,7 @@ def parse_message(node, exception_name, aliases):
     raise DiscoveryError("unsupported exception message assertion")
 
 
-def parse_raise(node, aliases=None, entrypoint=None):
+def parse_raise(node, aliases=None, entrypoint=None, bindings=None):
     valid = (len(node.body) == 2 and isinstance(node.body[0], ast.Expr)
              and isinstance(node.body[1], ast.Assert) and isinstance(node.body[1].test, ast.Constant)
              and node.body[1].test.value is False and node.body[1].msg is None
@@ -184,7 +185,7 @@ def parse_raise(node, aliases=None, entrypoint=None):
         messages = [parse_message(statement, handler.name, aliases) for statement in handler.body]
     expression = node.body[0].value
     direct = isinstance(expression, ast.Call) and callable_name_safe(expression.func)
-    traced, target = trace_expression(expression, aliases, entrypoint)
+    traced, target = trace_expression(expression, aliases, entrypoint, bindings)
     case = {**traced, "op": "raises", "exception": {"types": types, "messages": messages}}
     if direct != traced["call_name"]:
         case["raise_expression"] = True
@@ -244,38 +245,40 @@ def discover(tests_dir, entrypoint=None):
         source = (Path(tests_dir) / "tests.py").read_text(encoding="utf-8")
         tree = ast.parse(source, filename="tests.py")
         comments = standalone_comments(source)
-        found = []
-
-        def visit(statements, inherited):
-            aliases = collect_imports(statements, inherited)
-            for node in statements:
-                if isinstance(node, (ast.Import, ast.ImportFrom)):
-                    continue
-                if isinstance(node, ast.FunctionDef):
-                    if node.decorator_list:
-                        raise DiscoveryError("decorators are outside the test grammar")
-                    visit(node.body, aliases)
-                    continue
+        def parse_case(node, aliases, bindings):
+            try:
                 if isinstance(node, ast.Assert):
-                    case = parse_assert(node, aliases, entrypoint)
+                    case = parse_assert(node, aliases, entrypoint, bindings)
                 elif isinstance(node, ast.Try):
-                    case = parse_raise(node, aliases, entrypoint)
+                    case = parse_raise(node, aliases, entrypoint, bindings)
                 else:
-                    raise DiscoveryError("unsupported statement on line " + str(node.lineno))
-                case.update(line=node.lineno, column=node.col_offset, streams=stream_expectations(node.lineno, comments))
-                found.append(case)
+                    case = {"op": "loop", "loop_passed": False}
+                case["streams"] = stream_expectations(node.lineno, comments)
+                return case
+            except (DiscoveryError, ValueErrorInSpec) as error:
+                raise ParameterizationError(str(error)) from error
 
-        visit(tree.body, {})
-        found.sort(key=lambda case: (case["line"], case["column"]))
-        counts = Counter(case["line"] for case in found)
-        ordinal = Counter()
+        def collect_scope(statements, aliases):
+            try:
+                return collect_imports(statements, aliases)
+            except DiscoveryError as error:
+                raise ParameterizationError(str(error)) from error
+
+        found = expand(tree, parse_case, collect_scope, entrypoint)
+        origins = {}
         for case in found:
-            line = case.pop("line")
-            case.pop("column")
-            case["id"] = "tests.py:" + str(line)
-            if counts[line] > 1:
-                case["id"] += "#" + str(ordinal[line])
-                ordinal[line] += 1
+            node = case["_node"]
+            origins.setdefault(node.lineno, set()).add(node.col_offset)
+        for case in found:
+            node = case.pop("_node")
+            columns = sorted(origins[node.lineno])
+            case["id"] = "tests.py:" + str(node.lineno)
+            if len(columns) > 1:
+                case["id"] += "#" + str(columns.index(node.col_offset))
+            case["id"] += "".join(":" + str(index) for index in case.pop("_indices"))
+        for case in found:
+            if "_members" in case:
+                case["members"] = [member["id"] for member in case.pop("_members")]
         if entrypoint is not None:
             validate_binding(found, entrypoint)
         return found
@@ -294,5 +297,5 @@ def validate_entrypoint(entrypoint):
 def validate_binding(cases, entrypoint):
     validate_entrypoint(entrypoint)
     names = {entrypoint, entrypoint.rsplit(".", 1)[-1], "ENTRYPOINT"}
-    if any(case["call_name"] not in names for case in cases):
+    if any(case["op"] != "loop" and case["call_name"] not in names for case in cases):
         raise DiscoveryError("test call does not match the selected entrypoint")

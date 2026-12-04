@@ -1,0 +1,17 @@
+{
+  "unchanged_registry_reference": "engineering/checkpoint_1/method_versions.json",
+  "skill_registry_sha256": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "prior_retrieval_reference": "engineering/checkpoint_3/method_versions.json",
+  "additional_retrieved_applied_skills": [
+    {
+      "path": "baseline/repertoire/skills/performance-and-resources/SKILL.md",
+      "sha256": "2c073fb972fcfabb94dc8c16210b3ead2b0b4ea71f0c7caa2172aabbc15b732c"
+    }
+  ],
+  "reread_applied_skill": "baseline/repertoire/skills/state-machine-lifecycle/SKILL.md",
+  "skill_changes": [],
+  "tool_changes": [],
+  "transfer_gain_claim": false,
+  "all_original_skill_and_tool_hashes_reverified": true,
+  "original_files_reverified": 48
+}

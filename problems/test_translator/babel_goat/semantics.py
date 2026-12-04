@@ -107,6 +107,8 @@ def evaluate_case(case, observation, tolerance):
             return False
         error = observation.get("exception")
         operation = case["op"]
+        if operation == "loop":
+            return case["loop_passed"] is True and observation.get("loop_executed") is True
         policy = case.get("tolerance", {"abs": tolerance, "rel": 0.0, "strict": False})
         equal_values = lambda left, right: deep_equal(left, right, policy)
         if operation == "raises":
@@ -142,6 +144,7 @@ def interpret_progress(cases, progress, tolerance):
     by_id = {case["id"]: case for case in cases}
     seen = set()
     result = {"passed": [], "failed": [], "complete": progress.get("complete") is True}
+    observed_by_id = {item.get("id"): item for item in observations if isinstance(item, dict) and isinstance(item.get("id"), str)}
     for observation in observations:
         if not isinstance(observation, dict):
             return None
@@ -149,6 +152,12 @@ def interpret_progress(cases, progress, tolerance):
         if not isinstance(identity, str) or identity not in by_id or identity in seen:
             return None
         seen.add(identity)
-        passed = evaluate_case(by_id[identity], observation, tolerance)
+        case = by_id[identity]
+        if case["op"] == "loop" and case["streams"]:
+            members = [observed_by_id.get(member) for member in case["members"]]
+            observation = {**observation, "inspection_error": any(member is None for member in members)}
+            for stream in ("stdout", "stderr"):
+                observation[stream] = "".join(member.get(stream, "") for member in members if member is not None)
+        passed = evaluate_case(case, observation, tolerance)
         result["passed" if passed else "failed"].append(identity)
     return result

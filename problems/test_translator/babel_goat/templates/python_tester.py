@@ -100,10 +100,13 @@ def resolve_callable(module, name):
 
 
 def observe(case, function):
+    if case["op"] == "loop":
+        return {"id": case["id"], "loop_executed": True, "stdout": "", "stderr": ""}
     observation = {"id": case["id"], "exception": None, "truth": False}
     with capture_streams() as streams:
         try:
-            actual = function(*(decode_value(arg) for arg in case["args"]))
+            argument_memo = {}
+            actual = function(*(decode_value(arg, argument_memo) for arg in case["args"]))
             if inspect.isawaitable(actual):
                 actual = asyncio.run(actual)
         except Exception as error:
@@ -138,10 +141,12 @@ def main():
     try:
         request = sys.stdin.read()
         cases = json.loads(request)["cases"] if request else DEFAULT_CASES
-        with capture_streams():
-            module = load_solution(solution)
-            function = resolve_callable(module, CONFIG["entrypoint"])
+        function = None
         for case in cases:
+            if case["op"] != "loop" and function is None:
+                with capture_streams():
+                    module = load_solution(solution)
+                    function = resolve_callable(module, CONFIG["entrypoint"])
             progress["observations"].append(observe(case, function))
             persist(result, progress)
         progress["complete"] = True

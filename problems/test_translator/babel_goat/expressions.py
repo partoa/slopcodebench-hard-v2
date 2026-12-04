@@ -8,14 +8,14 @@ import math
 import operator
 from types import SimpleNamespace
 
-from .values import DEFAULT_NAMES, ValueErrorInSpec, encode_value, expression_name
+from .values import DEFAULT_NAMES, ValueErrorInSpec, decode_value, encode_value, expression_name
 
 RESULT = "_babel_result"
 BUILTINS = {name: getattr(builtins, name) for name in (
     "abs", "all", "any", "bin", "bool", "chr", "dict", "divmod", "enumerate", "filter",
     "float", "format", "frozenset", "hex", "int", "len", "list", "map", "max", "min",
     "oct", "ord", "pow", "range", "reversed", "round", "set", "slice", "sorted", "str",
-    "sum", "tuple", "zip")}
+    "sum", "tuple", "zip", "iter", "next")}
 MODULES = {"math": {name: getattr(math, name) for name in dir(math) if not name.startswith("_")},
            "collections": {"Counter": Counter, "deque": deque, "defaultdict": defaultdict},
            "decimal": {"Decimal": Decimal}}
@@ -38,7 +38,7 @@ NATIVE_COMPARE = {"Eq": operator.eq, "NotEq": operator.ne, "Lt": operator.lt,
                   "Is": operator.is_, "IsNot": operator.is_not}
 
 
-def environment(aliases=None):
+def environment(aliases=None, bindings=None):
     names = {**BUILTINS, **{name: SimpleNamespace(**values) for name, values in MODULES.items()}}
     for name, canonical in {**DEFAULT_NAMES, **(aliases or {})}.items():
         parts = canonical.split(".")
@@ -46,7 +46,7 @@ def environment(aliases=None):
             names[name] = names[canonical]
         elif len(parts) == 2 and parts[1] in MODULES.get(parts[0], {}):
             names[name] = MODULES[parts[0]][parts[1]]
-    return {"__builtins__": {}, **names}
+    return {"__builtins__": {}, **names, **(bindings or {})}
 
 
 def name_of(node, aliases):
@@ -79,11 +79,12 @@ def is_helper(node, aliases, names, bound):
 
 
 class PrimitiveGrammar(ast.NodeVisitor):
-    def __init__(self, target, aliases, selected):
+    def __init__(self, target, aliases, selected, bindings=None, allow_unbound=False):
         self.target = target
         self.selected = selected
         self.aliases = aliases
-        self.names = environment(aliases)
+        self.names = environment(aliases, bindings)
+        self.allow_unbound = allow_unbound
         self.bound = set()
 
     def generic_visit(self, node):
@@ -98,7 +99,7 @@ class PrimitiveGrammar(ast.NodeVisitor):
     def visit_Name(self, node):
         if node.id in self.selected:
             raise ValueErrorInSpec("entrypoint references are only allowed as the sole direct call")
-        if node.id in {RESULT, "_capture_call", "_compare", "__builtins__"} or node.id not in self.names and node.id not in self.bound:
+        if node.id in {RESULT, "_capture_call", "_compare", "__builtins__"} or not self.allow_unbound and node.id not in self.names and node.id not in self.bound:
             raise ValueErrorInSpec("unknown primitive name: " + node.id)
 
     def visit_Attribute(self, node):
@@ -115,7 +116,7 @@ class PrimitiveGrammar(ast.NodeVisitor):
 
     def visit_Call(self, node):
         if node is self.target:
-            if node.keywords or any(isinstance(arg, ast.Starred) for arg in node.args):
+            if node.keywords:
                 raise ValueErrorInSpec("entrypoint requires positional value arguments")
         else:
             if not is_helper(node.func, self.aliases, self.names, self.bound):
@@ -181,9 +182,72 @@ def capture_call(*arguments):
     raise TraceReached(arguments)
 
 
-def trace_expression(expression, aliases=None, entrypoint=None):
+class PrefixRecorder(ast.NodeTransformer):
+    """Instrument native evaluation without changing its expression/control order."""
+    def __init__(self, target_id, record_name):
+        self.target_id = target_id
+        self.record_name = record_name
+
+    def visit(self, node):
+        if not isinstance(node, ast.expr):
+            return super().visit(node)
+        token = node._trace_id
+        if token == self.target_id:
+            return ast.copy_location(ast.Call(func=ast.Name(id="_capture_call", ctx=ast.Load()),
+                                               args=[self.visit(arg) for arg in node.args], keywords=[]), node)
+        if isinstance(node, ast.JoinedStr):
+            # JoinedStr only accepts constant/formatted parts, not arbitrary call wrappers.
+            for part in node.values:
+                if isinstance(part, ast.FormattedValue):
+                    part.value = self.visit(part.value)
+                    if part.format_spec is not None:
+                        part.format_spec = self.visit(part.format_spec)
+            rewritten = node
+        else:
+            rewritten = super().visit(node)
+        if isinstance(node, (ast.Starred, ast.Slice, ast.FormattedValue)) or isinstance(getattr(node, "ctx", None), ast.Store):
+            return rewritten
+        return ast.copy_location(ast.Call(func=ast.Name(id=self.record_name, ctx=ast.Load()),
+                                          args=[ast.Constant(token), rewritten], keywords=[]), node)
+
+
+class ResidualExpression(ast.NodeTransformer):
+    def __init__(self, target_id, completed, names):
+        self.target_id = target_id
+        self.completed = completed
+        self.names = names
+        self.bindings = {}
+
+    def visit(self, node):
+        if not isinstance(node, ast.expr):
+            return super().visit(node)
+        token = node._trace_id
+        if token == self.target_id:
+            return ast.copy_location(ast.Name(id=RESULT, ctx=ast.Load()), node)
+        if token in self.completed:
+            value = self.completed[token]
+            try:
+                encode_value(value)
+            except (ValueError, TypeError, RecursionError):
+                pass
+            else:
+                name = "__babel_prefix_" + str(token)
+                while name in self.names or name in self.bindings:
+                    name += "_"
+                self.bindings[name] = value
+                return ast.copy_location(ast.Name(id=name, ctx=ast.Load()), node)
+        return super().visit(node)
+
+
+def evaluate_primitive(expression, aliases=None, bindings=None, entrypoint=None):
+    selected = {entrypoint, entrypoint.rsplit(".", 1)[-1], "ENTRYPOINT"} if entrypoint else {"ENTRYPOINT"}
+    PrimitiveGrammar(None, aliases, selected, bindings, allow_unbound=True).visit(expression)
+    return evaluate_ast(copy.deepcopy(expression), environment(aliases, bindings))
+
+
+def trace_expression(expression, aliases=None, entrypoint=None, bindings=None):
     """Validate all syntax, then stop native primitive evaluation at the sole call."""
-    names = environment(aliases)
+    names = environment(aliases, bindings)
     bound = {item.id for comp in ast.walk(expression) if isinstance(comp, ast.comprehension)
              for item in ast.walk(comp.target) if isinstance(item, ast.Name)}
     selected = {entrypoint, entrypoint.rsplit(".", 1)[-1], "ENTRYPOINT"} if entrypoint else None
@@ -204,7 +268,7 @@ def trace_expression(expression, aliases=None, entrypoint=None):
         for candidate in ast.walk(expression):
             if isinstance(candidate, ast.Call) and dotted_name(candidate.func):
                 try:
-                    return trace_expression(expression, aliases, dotted_name(candidate.func))
+                    return trace_expression(expression, aliases, dotted_name(candidate.func), bindings)
                 except ValueErrorInSpec:
                     pass
     if len(calls) != 1:
@@ -212,25 +276,43 @@ def trace_expression(expression, aliases=None, entrypoint=None):
     target = calls[0]
     target_name = dotted_name(target.func)
     protected = selected or {target_name, target_name.rsplit(".", 1)[-1], "ENTRYPOINT"}
-    PrimitiveGrammar(target, aliases, protected).visit(expression)
-    marker = ast.Call(func=ast.Name(id="_capture_call", ctx=ast.Load()),
-                      args=copy.deepcopy(target.args), keywords=[])
+    PrimitiveGrammar(target, aliases, protected, bindings).visit(expression)
     memo = {}
     copied = copy.deepcopy(expression, memo)
-    trace = ReplaceCall(memo[id(target)], marker).visit(copied)
+    for index, node in enumerate(ast.walk(copied)):
+        if isinstance(node, ast.expr):
+            node._trace_id = index
+    target_id = memo[id(target)]._trace_id
+    residual_tree = copy.deepcopy(copied)
+    completed = {}
+
+    def record(token, value):
+        completed[token] = value
+        return value
+
+    record_name = "_record_prefix"
+    while record_name in names:
+        record_name += "_"
+    trace = PrefixRecorder(target_id, record_name).visit(copied)
     try:
-        evaluate_ast(trace, {**names, "_capture_call": capture_call})
+        evaluate_ast(trace, {**names, "_capture_call": capture_call, record_name: record})
     except TraceReached as reached:
-        arguments = [encode_value(argument) for argument in reached.arguments]
+        argument_memo = {}
+        arguments = [encode_value(argument, argument_memo) for argument in reached.arguments]
     except Exception as exc:
         raise ValueErrorInSpec("primitive prefix failed before entrypoint: " + str(exc)) from exc
     else:
         raise ValueErrorInSpec("primitive control flow skips the entrypoint")
-    memo = {}
-    copied = copy.deepcopy(expression, memo)
-    substituted = ReplaceCall(memo[id(target)], ast.Name(id=RESULT, ctx=ast.Load())).visit(copied)
+    residual = ResidualExpression(target_id, completed, names)
+    substituted = residual.visit(residual_tree)
+    referenced = {node.id for node in ast.walk(substituted) if isinstance(node, ast.Name)}
+    captured_bindings = {name: value for name, value in (bindings or {}).items() if name in referenced}
+    captured_bindings.update(residual.bindings)
+    ranges = {name: [value.start, value.stop, value.step] for name, value in captured_bindings.items() if isinstance(value, range)}
+    captured_bindings = {name: value for name, value in captured_bindings.items() if name not in ranges}
     return {"call_name": dotted_name(target.func), "args": arguments,
-            "expression": ast.unparse(substituted), "aliases": aliases or {}}, target
+            "expression": ast.unparse(substituted), "aliases": aliases or {},
+            "bindings": encode_value(captured_bindings), "ranges": ranges}, target
 
 
 class ComparisonPolicy(ast.NodeTransformer):
@@ -289,4 +371,6 @@ def evaluate_expression(case, actual, equal):
         return True
 
     tree = ComparisonPolicy().visit(ast.parse(case["expression"], mode="eval").body)
-    return evaluate_ast(tree, {**environment(case.get("aliases")), RESULT: actual, "_compare": compare})
+    bindings = decode_value(case["bindings"]) if "bindings" in case else {}
+    bindings.update({name: range(*arguments) for name, arguments in case.get("ranges", {}).items()})
+    return evaluate_ast(tree, {**environment(case.get("aliases"), bindings), RESULT: actual, "_compare": compare})

@@ -1,0 +1,1495 @@
+{
+  "checkpoint": 4,
+  "reused_method_versions": "engineering/checkpoint_1/method_versions.json; engineering/checkpoint_3/method_versions.json",
+  "new_methods": [
+    "performance-and-resources"
+  ],
+  "release_review": "release_review.md",
+  "records": [
+    {
+      "obligation": "R01",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R01",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R01"
+    },
+    {
+      "obligation": "R02",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R02",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R02"
+    },
+    {
+      "obligation": "R03",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R03",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R03"
+    },
+    {
+      "obligation": "R04",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R04",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R04"
+    },
+    {
+      "obligation": "R05",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R05",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R05",
+      "post_implementation_review": "The first run exposed six additional old fixture-assignment rejection oracles. They were explicitly superseded and converted to positive checks, preserving the raw contradictory run and correcting inherited scope to 256 cases."
+    },
+    {
+      "obligation": "R06",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R06",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R06",
+      "post_implementation_review": "The first run exposed six additional old fixture-assignment rejection oracles. They were explicitly superseded and converted to positive checks, preserving the raw contradictory run and correcting inherited scope to 256 cases."
+    },
+    {
+      "obligation": "R07",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R07",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R07"
+    },
+    {
+      "obligation": "R08",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R08",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R08"
+    },
+    {
+      "obligation": "R09",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R09",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R09"
+    },
+    {
+      "obligation": "R10",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R10",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R10"
+    },
+    {
+      "obligation": "R11",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R11",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R11",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "R12",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R12",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R12",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "R13",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R13",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R13"
+    },
+    {
+      "obligation": "R14",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R14",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R14"
+    },
+    {
+      "obligation": "R15",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R15",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R15"
+    },
+    {
+      "obligation": "R16",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R16",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R16"
+    },
+    {
+      "obligation": "R17",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R17",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R17"
+    },
+    {
+      "obligation": "R18",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R18",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R18",
+      "scope_review": "For/while/if blocks share enclosing alias state; function scopes copy it. The dedicated loop-import-alias check validates that boundary."
+    },
+    {
+      "obligation": "R19",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R19",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R19"
+    },
+    {
+      "obligation": "R20",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R20",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R20"
+    },
+    {
+      "obligation": "R21",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R21",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R21"
+    },
+    {
+      "obligation": "R22",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R22",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R22"
+    },
+    {
+      "obligation": "R23",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R23",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R23"
+    },
+    {
+      "obligation": "R24",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R24",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R24",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "R25",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R25",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R25",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "R26",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R26",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R26"
+    },
+    {
+      "obligation": "R27",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R27",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R27"
+    },
+    {
+      "obligation": "R28",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R28",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R28"
+    },
+    {
+      "obligation": "R29",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R29",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R29"
+    },
+    {
+      "obligation": "R30",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R30",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R30"
+    },
+    {
+      "obligation": "R31",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R31",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R31"
+    },
+    {
+      "obligation": "R32",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R32",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R32"
+    },
+    {
+      "obligation": "R33",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R33",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R33"
+    },
+    {
+      "obligation": "R34",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R34",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R34"
+    },
+    {
+      "obligation": "R35",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R35",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R35"
+    },
+    {
+      "obligation": "R36",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R36",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R36"
+    },
+    {
+      "obligation": "R37",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R37",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R37"
+    },
+    {
+      "obligation": "R38",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R38",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R38"
+    },
+    {
+      "obligation": "R39",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R39",
+      "review": "Loop observations are runtime progress without an invocation; callable loading is delayed until a body assertion needs it. Preserve inherited raise/stream/language behavior and per-ID coverage when execution stops. Loop stream expectations aggregate descendant assertion observations under a documented composition policy.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R39"
+    },
+    {
+      "obligation": "R40",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: R40",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: R40",
+      "post_implementation_review": "The first run exposed six additional old fixture-assignment rejection oracles. They were explicitly superseded and converted to positive checks, preserving the raw contradictory run and correcting inherited scope to 256 cases."
+    },
+    {
+      "obligation": "C201",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C201",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C201"
+    },
+    {
+      "obligation": "C202",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C202",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C202"
+    },
+    {
+      "obligation": "C203",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C203",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C203"
+    },
+    {
+      "obligation": "C204",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C204",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C204"
+    },
+    {
+      "obligation": "C205",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C205",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C205"
+    },
+    {
+      "obligation": "C206",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C206",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C206"
+    },
+    {
+      "obligation": "C207",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C207",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C207"
+    },
+    {
+      "obligation": "C208",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C208",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C208"
+    },
+    {
+      "obligation": "C209",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C209",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C209"
+    },
+    {
+      "obligation": "C210",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C210",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C210"
+    },
+    {
+      "obligation": "C211",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C211",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C211"
+    },
+    {
+      "obligation": "C212",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C212",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C212"
+    },
+    {
+      "obligation": "C213",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C213",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C213"
+    },
+    {
+      "obligation": "C214",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C214",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C214"
+    },
+    {
+      "obligation": "C215",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C215",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C215"
+    },
+    {
+      "obligation": "C216",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C216",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C216"
+    },
+    {
+      "obligation": "C217",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C217",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C217"
+    },
+    {
+      "obligation": "C218",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C218",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C218"
+    },
+    {
+      "obligation": "C301",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C301",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C301"
+    },
+    {
+      "obligation": "C302",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C302",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C302"
+    },
+    {
+      "obligation": "C303",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C303",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C303"
+    },
+    {
+      "obligation": "C304",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C304",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C304"
+    },
+    {
+      "obligation": "C305",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C305",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C305"
+    },
+    {
+      "obligation": "C306",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C306",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C306"
+    },
+    {
+      "obligation": "C307",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C307",
+      "review": "The loop release changes discovery and occurrence identity. Reuse the prior core axes, with explicit review of reached versus zero-iteration bodies, nested function scopes, line/iteration suffix composition, ordered expansion, and assertion-only single-call ownership. Invalid reachable traceability remains discovery failure.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C307",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings."
+    },
+    {
+      "obligation": "C308",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C308",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C308"
+    },
+    {
+      "obligation": "C309",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C309",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C309"
+    },
+    {
+      "obligation": "C310",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: C310",
+      "review": "Prior authority, eight-axis applicability and representative oracle remain valid. Fixture-bound expressions and shared starred arguments affect value transport, so current cumulative checks must revalidate rather than inherit a pass claim.",
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C310"
+    },
+    {
+      "obligation": "C401",
+      "authority": "release/checkpoint_4.md / Opening / Python Loop Constructs",
+      "meaning": "For-loop statements are valid test constructs.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Opening / Python Loop Constructs explicitly supplies: For-loop statements are valid test constructs."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Generate and execute a for-loop over primitive iterable values in all three runtimes. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C401"
+    },
+    {
+      "obligation": "C402",
+      "authority": "release/checkpoint_4.md / Loop-as-Test",
+      "meaning": "The loop statement itself is one test occurrence.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop-as-Test explicitly supplies: The loop statement itself is one test occurrence."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Each nonnested loop has one result independently of its number of body assertions. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C402"
+    },
+    {
+      "obligation": "C403",
+      "authority": "release/checkpoint_4.md / Loop-as-Test",
+      "meaning": "A loop test passes if it iterates at least once.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop-as-Test explicitly supplies: A loop test passes if it iterates at least once."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Nonempty loops pass their own ID even if a body assertion fails. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C403",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "C404",
+      "authority": "release/checkpoint_4.md / Loop-as-Test / Zero-Iteration Loops",
+      "meaning": "A loop test fails if zero iterations occur.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop-as-Test / Zero-Iteration Loops explicitly supplies: A loop test fails if zero iterations occur."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Empty list, range(0), empty string and while False report a failed loop ID. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C404"
+    },
+    {
+      "obligation": "C405",
+      "authority": "release/checkpoint_4.md / Loop-as-Test",
+      "meaning": "A loop that cannot be evaluated fails.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop-as-Test explicitly supplies: A loop that cannot be evaluated fails."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Noniterable or invalid primitive iteration/condition evaluation reports loop failure and no unevaluated body IDs. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C405",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "C406",
+      "authority": "release/checkpoint_4.md / Loop Body Tests Follow Traceability Rules",
+      "meaning": "Each body assertion generates a test with exactly one entrypoint invocation.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop Body Tests Follow Traceability Rules explicitly supplies: Each body assertion generates a test with exactly one entrypoint invocation."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Each expanded assertion executes once with exact invocation-count output; two calls reject. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C406",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings."
+    },
+    {
+      "obligation": "C407",
+      "authority": "release/checkpoint_4.md / Zero-Iteration Loops",
+      "meaning": "Zero-iteration body assertions are neither executed nor reported.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Zero-Iteration Loops explicitly supplies: Zero-iteration body assertions are neither executed nor reported."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The released zero-loop example produces only tests.py:1 with no body invocation. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C407"
+    },
+    {
+      "obligation": "C408",
+      "authority": "release/checkpoint_4.md / Zero-Iteration Loops",
+      "meaning": "A zero-iteration loop yields overall fail and exit 1 when it is the only test.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Zero-Iteration Loops explicitly supplies: A zero-iteration loop yields overall fail and exit 1 when it is the only test."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Assert exact single-line JSON, failed loop list and exit 1 for the released example. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C408"
+    },
+    {
+      "obligation": "C409",
+      "authority": "release/checkpoint_4.md / Python Loop Constructs / for ... in",
+      "meaning": "Support unpacking loop targets in standard for loops.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Python Loop Constructs / for ... in explicitly supplies: Support unpacking loop targets in standard for loops."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Pair/nested tuple targets bind each primitive fixture value correctly. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C409"
+    },
+    {
+      "obligation": "C410",
+      "authority": "release/checkpoint_4.md / Python Loop Constructs / enumerate",
+      "meaning": "Support enumerate iteration and nested target unpacking.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Python Loop Constructs / enumerate explicitly supplies: Support enumerate iteration and nested target unpacking."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The released underscore/index and nested (a,b,expected) example creates two correct assertions. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C410"
+    },
+    {
+      "obligation": "C411",
+      "authority": "release/checkpoint_4.md / Python Loop Constructs / Index-based loop",
+      "meaning": "Support range(len(cases)) and body unpacking assignments.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Python Loop Constructs / Index-based loop explicitly supplies: Support range(len(cases)) and body unpacking assignments."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The released index loop reads each row, unpacks body locals and compares add(a,b). Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C411"
+    },
+    {
+      "obligation": "C412",
+      "authority": "release/checkpoint_4.md / Python Loop Constructs / while loop",
+      "meaning": "Support while loops and updating their parameterization state.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Python Loop Constructs / while loop explicitly supplies: Support while loops and updating their parameterization state."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The released i=0, while i<len(cases), tuple assignment and i+=1 example expands finitely. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C412",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings."
+    },
+    {
+      "obligation": "C413",
+      "authority": "release/checkpoint_4.md / Nested Loops",
+      "meaning": "Each nested loop level is a separate loop test per outer iteration.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Nested Loops explicitly supplies: Each nested loop level is a separate loop test per outer iteration."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Mixed nonempty/empty inner fixtures retain one outer result, distinct inner results and only reached assertions. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C413"
+    },
+    {
+      "obligation": "C414",
+      "authority": "release/checkpoint_4.md / Nested Loops / multiple calls",
+      "meaning": "Nesting does not permit multiple entrypoint invocations in one assertion.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Nested Loops / multiple calls explicitly supplies: Nesting does not permit multiple entrypoint invocations in one assertion."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Reject the released add(a,b)==add(b,a) nested-body contrast without tester changes. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C414"
+    },
+    {
+      "obligation": "C415",
+      "authority": "release/checkpoint_4.md / Test ID Generation",
+      "meaning": "Loop statements receive a line-based test ID.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Test ID Generation explicitly supplies: Loop statements receive a line-based test ID."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The published fixture/for/assert example uses tests.py:2 for the loop. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C415"
+    },
+    {
+      "obligation": "C416",
+      "authority": "release/checkpoint_4.md / Test ID Generation",
+      "meaning": "Body assertions receive iteration-index suffixes.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Test ID Generation explicitly supplies: Body assertions receive iteration-index suffixes."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "The published two-iteration example produces tests.py:3:0 and tests.py:3:1. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C416"
+    },
+    {
+      "obligation": "C417",
+      "authority": "release/checkpoint_4.md / Test ID Generation",
+      "meaning": "Multiple assertions per iteration receive separate IDs.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Test ID Generation explicitly supplies: Multiple assertions per iteration receive separate IDs."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Two distinct assertion lines retain each line and iteration suffix with complete unique coverage. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C417"
+    },
+    {
+      "obligation": "C418",
+      "authority": "release/checkpoint_4.md / Loop-as-Test and ID examples",
+      "meaning": "Support fixture assignments and starred positional argument unpacking.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "release/checkpoint_4.md / Loop-as-Test and ID examples explicitly supplies: Support fixture assignments and starred positional argument unpacking."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "A test author must distinguish the loop occurrence from its body assertions, see each reached iteration once, and receive no phantom body results for an empty loop."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Exact single-level example IDs and zero-loop output are fixed by the release. Nested/same-line suffix spelling, partial fixture-evaluation failures and operational expansion limits remain documented policies; no universal Python execution equivalence is presumed."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Use state-machine-lifecycle and temporal-order-and-causality for iteration/fixture transitions; classification-contracts for loop versus assertion outcomes; native primitive oracles and exact public JSON for verification."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Primitive fixture expansion is owned and does not call the supplied solution. The actual solution remains in its selected runtime. A finite step budget limits loop expansion without claiming full expression sandboxing."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "parameterization.py expands fixture state and loop occurrences; expressions.py captures bound arguments; discovery.py assigns origin/iteration IDs; runtime templates persist loop/call observations; semantics.py evaluates independent outcomes."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "cases=[((1,2),3)] followed by for args,exp and add(*args) preserves arguments and expected bindings. Exercise actual generate/test commands, preserve tester non-effects, and retain raw status/output/source identities."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "The release and helper spec-only review triggered the current inventory before application edits. Current regression and bounded implementation review will decide whether assumptions need correction before freeze."
+        }
+      },
+      "conditional_methods": [
+        "state-machine-lifecycle",
+        "temporal-order-and-causality",
+        "classification-contracts",
+        "performance-and-resources",
+        "verification-and-oracles"
+      ],
+      "status": "VERIFIED_LOCAL",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json :: C418",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings.",
+      "scope_review": "For/while/if blocks share enclosing alias state; function scopes copy it. The dedicated loop-import-alias check validates that boundary."
+    },
+    {
+      "obligation": "D01",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D01",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D02",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D02",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "D03",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D03",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D04",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D04",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D05",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D05",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json"
+    },
+    {
+      "obligation": "D06",
+      "prior_core_axes_reference": "engineering/checkpoint_3/crosswalk.json :: D06",
+      "review": "Retain the original boundary/observation/source-evidence obligation. Loop cases explicitly lack a selected invocation; assertion cases still have one. Shared argument references now span starred positional arguments, while iteration snapshots preserve fixture bindings.",
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings."
+    },
+    {
+      "obligation": "D07",
+      "authority": "Accepted internal architecture for checkpoint 4",
+      "meaning": "Loop state expansion must preserve reached iteration order and keep loop outcomes independent of body assertion outcomes.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "This internal decomposition is required to realize the released while, nesting, fixture assignment and starred-call examples."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Incorrect state or binding order can give correct-looking IDs attached to the wrong arguments or expected values."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Retain explicit limits for inter-test solution mutations, arbitrary iterator resource costs, and unprescribed nested suffix spelling."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Track pending/evaluating/binding/body/next/completed/failed states, then contrast empty, failed-body, cannot-evaluate and counter-based order cases."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Only the primitive fixture namespace is evaluated during discovery; runtime solution state is external and not used to invent future parameter values."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "The expander owns mutable fixture state and ordered occurrence paths; the tagged codec freezes each case and the runner consumes cases in that order."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Use the exact released IDs, a stateful runtime counter, later fixture reassignment, shared-starred-argument mutation, and a nonterminating no-assert loop bound."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review any current helper or regression contradiction and preserve pre-fix evidence. Do not infer semantic correctness from source metrics."
+        }
+      },
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json",
+      "post_implementation_review": "Loops and body assertions have independent criteria. Lazy callable loading, descendant stream aggregation and loop-plus-process-death coverage are included in current tests, with evaluation error and unsupported traceability kept distinct."
+    },
+    {
+      "obligation": "D08",
+      "authority": "Accepted internal architecture for checkpoint 4",
+      "meaning": "Each occurrence must snapshot primitive fixture bindings and preserve shared references across expanded positional arguments.",
+      "core_applicability": {
+        "contract-grounding": {
+          "status": "APPLIES",
+          "reason": "This internal decomposition is required to realize the released while, nesting, fixture assignment and starred-call examples."
+        },
+        "consumer-outcomes": {
+          "status": "APPLIES",
+          "reason": "Incorrect state or binding order can give correct-looking IDs attached to the wrong arguments or expected values."
+        },
+        "epistemic-inventory": {
+          "status": "APPLIES",
+          "reason": "Retain explicit limits for inter-test solution mutations, arbitrary iterator resource costs, and unprescribed nested suffix spelling."
+        },
+        "reasoning-method-selection": {
+          "status": "APPLIES",
+          "reason": "Track pending/evaluating/binding/body/next/completed/failed states, then contrast empty, failed-body, cannot-evaluate and counter-based order cases."
+        },
+        "boundary-control-externality": {
+          "status": "APPLIES",
+          "reason": "Only the primitive fixture namespace is evaluated during discovery; runtime solution state is external and not used to invent future parameter values."
+        },
+        "integration-realization": {
+          "status": "APPLIES",
+          "reason": "The expander owns mutable fixture state and ordered occurrence paths; the tagged codec freezes each case and the runner consumes cases in that order."
+        },
+        "verification-and-oracles": {
+          "status": "APPLIES",
+          "reason": "Use the exact released IDs, a stateful runtime counter, later fixture reassignment, shared-starred-argument mutation, and a nonterminating no-assert loop bound."
+        },
+        "evidence-triggered-contemplation": {
+          "status": "APPLIES",
+          "reason": "Review any current helper or regression contradiction and preserve pre-fix evidence. Do not infer semantic correctness from source metrics."
+        }
+      },
+      "status": "VERIFIED_LOCAL_SCOPED",
+      "evidence": "engineering/checkpoint_4/raw/suite_freeze.junit.xml; engineering/checkpoint_4/requirement_evidence_index.json; helper_review_record.json; app_manifest.json",
+      "post_implementation_review": "Independent review demonstrated prefix re-evaluation. Completed primitive values are now retained in residual expressions; argument-side mutation and later fixture snapshots remain contrasting controls. A native self-probe then demonstrated an instrumentation-name collision; helper names are now chosen outside fixture bindings.",
+      "scope_review": "For/while/if blocks share enclosing alias state; function scopes copy it. The dedicated loop-import-alias check validates that boundary."
+    }
+  ],
+  "source_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131"
+}

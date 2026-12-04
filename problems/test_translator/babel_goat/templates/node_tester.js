@@ -278,7 +278,9 @@ function exceptionInfo(error) {
 }
 
 async function observe(test, callable) {
-  const captured = await captureStreams(() => callable(...test.args.map(value => decode(value))));
+  if (test.op === 'loop') return {id: test.id, loop_executed: true, stdout: '', stderr: ''};
+  const argumentMemo = new Map();
+  const captured = await captureStreams(() => callable(...test.args.map(value => decode(value, argumentMemo))));
   const observation = {id: test.id, exception: captured.raised ? exceptionInfo(captured.error) : null,
     stdout: captured.stdout, stderr: captured.stderr, truth: false};
   if (!captured.raised) {
@@ -305,10 +307,14 @@ async function main() {
   try {
     const request = fs.readFileSync(0, 'utf8');
     const tests = request ? JSON.parse(request).cases : DEFAULT_CASES;
-    const load = await captureStreams(async () => resolveCallable(await loadSolution(solution), CONFIG.entrypoint));
-    if (load.raised) throw load.error;
+    let callable;
     for (const test of tests) {
-      progress.observations.push(await observe(test, load.value));
+      if (test.op !== 'loop' && callable === undefined) {
+        const load = await captureStreams(async () => resolveCallable(await loadSolution(solution), CONFIG.entrypoint));
+        if (load.raised) throw load.error;
+        callable = load.value;
+      }
+      progress.observations.push(await observe(test, callable));
       persist(result, progress);
     }
     progress.complete = true;

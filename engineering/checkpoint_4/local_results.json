@@ -1,0 +1,13 @@
+{
+  "authored_cases": 368,
+  "applicable_inherited_cases": 256,
+  "new_and_review_cases": 112,
+  "raw_final_cli_invocations": 829,
+  "explicit_requirements_verified_local": 86,
+  "tool_test_count": 35,
+  "helper_stopped": true,
+  "implementation_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131",
+  "maintenance_outcome": "UNESTABLISHED",
+  "official_evaluation": "NOT_RUN",
+  "publication": "NOT_RUN"
+}

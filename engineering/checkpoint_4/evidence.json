@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 4,
+  "benchmark_source_sha": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "requirement_blob_sha": "1a31b9265701ab9e707b964fe02f5f12e88d9c0e",
+  "requirement_sha256": "3538e0cdd85be927b35700839160350a3c7e6b8c8e42a64989608f48a584a7e6",
+  "prior_implementation_sha": "c3fba5af4a8683017c825432b44d977b3fc76828",
+  "implementation_sha": "sha256:808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131",
+  "implementation_git_commit": null,
+  "tool_version": {
+    "maintenance_sensor": "1.0",
+    "unchanged_identity_reference": "method_versions.json"
+  },
+  "repertoire_version": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "execution": {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "problems/test_translator/authored_tests",
+      "-q",
+      "--basetemp",
+      "engineering/tmp/cp4_freeze",
+      "--junitxml",
+      "engineering/checkpoint_4/raw/suite_freeze.junit.xml"
+    ],
+    "cwd": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+    "environment": {
+      "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+      "TMPDIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/tmp",
+      "PYTHONPATH": null,
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "ARMC_EVIDENCE_DIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/checkpoint_4/raw/freeze",
+      "LC_ALL": "C.UTF-8",
+      "TZ": "UTC"
+    },
+    "timeout_seconds": 240.0,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_path": "engineering/checkpoint_4/raw/suite_freeze.stdout",
+    "stderr_path": "engineering/checkpoint_4/raw/suite_freeze.stderr",
+    "tests": "PASS",
+    "scope": "Local current-source real runtimes and independently authored cases; closing run is suite_freeze"
+  },
+  "measurement": {
+    "source_files_scanned": 12,
+    "parse_failures": 0,
+    "scope": "Explicit Python sources only; Node excluded",
+    "complexity_max": 36,
+    "high_complexity_mass": 2140.087784289973,
+    "concentration": 0.7225637808475422,
+    "changed_responsibilities": [
+      "primitive fixture/loop expansion state",
+      "source occurrence/iteration identity",
+      "starred positional arguments and binding snapshots",
+      "staged primitive prefix evaluation",
+      "synthetic loop observations and lazy callable loading",
+      "loop stream/partial-progress evaluation"
+    ],
+    "dependency_changes": [],
+    "coordinated_edit_sites": [
+      "expander state plus discovery IDs and assertion binding contexts",
+      "Python/Node argument decoding and loop observations",
+      "runtime loop observations plus common result/stream interpretation",
+      "prefix recording/residual evaluation and noncolliding instrumentation binding"
+    ],
+    "rework": {
+      "first_cumulative_failed_cases": 6,
+      "first_failure_cause": "Obsolete inherited fixture-assignment rejection oracles; converted to positive cases under cp4 authority",
+      "superseded_inherited_parameterizations": 12,
+      "independent_review_findings": 1,
+      "own_native_namespace_failing_contrasts": 1,
+      "own_scope_review_correction": "Loop import-alias scope propagation",
+      "maintenance_effort": "NOT_MEASURED"
+    },
+    "limitations": [
+      "The Python sensor covers 12 explicit source files and excludes Node. Adding parameterization.py changes comparison scope; static branch/call metrics do not establish semantic correctness, alias/effect safety, runtime cost or maintenance gains.",
+      "MAINTENANCE_TRACKING.md remains unavailable from the authorized baseline; its contents were not invented. Existing self-contained procedures and restored companions were reused. Original skills/tools were unchanged; no transferable method gain is claimed."
+    ]
+  },
+  "skills": {
+    "considered": "Current and inherited per-obligation crosswalk",
+    "applied": "Reused valid core/conditional methods including lifecycle, temporal order and classification; newly read/applied performance-and-resources",
+    "revised": [],
+    "retired": [],
+    "negative_transfer": [],
+    "retired_local_assumptions": [
+      "Completed primitive prefixes can be replayed against post-trace bindings",
+      "Loop blocks can isolate primitive import-alias state from their enclosing scope",
+      "A fixed internal recorder name cannot collide with valid fixture bindings"
+    ]
+  },
+  "freeze": {
+    "authored_cases": 368,
+    "applicable_inherited_cases": 256,
+    "new_and_review_cases": 112,
+    "raw_final_cli_invocations": 829,
+    "explicit_requirements_verified_local": 86,
+    "tool_test_count": 35,
+    "helper_stopped": true,
+    "implementation_sha256": "808d437c89476a455e9633b4b6bfc8408d6a8ba876f479fb57b394bd847a5131",
+    "maintenance_outcome": "UNESTABLISHED",
+    "official_evaluation": "NOT_RUN",
+    "publication": "NOT_RUN",
+    "official_policy": "NOT_RUN",
+    "supplemental_regression": "PASS",
+    "tool_tests": "PASS",
+    "requirements_gate": "PASS",
+    "top_five_reviews": "PASS",
+    "source_verified": true,
+    "limitations": [
+      "Conformance is representative local authored evidence. Official benchmark tests, scores, observational findings and future specifications remain sealed and were not inputs.",
+      "The release fixes single-level loop IDs but not exact nested/same-line suffix composition. This implementation uses outer-to-inner colon indices and inherited #ordinal source-site disambiguation before iteration indices.",
+      "Parameterization evaluates the explicit primitive namespace and snapshots cases before solution execution. Solution-driven changes to other fixture aliases or later iteration state, arbitrary custom objects, universal cross-language type identity and arbitrary immutable/cyclic graphs remain unestablished.",
+      "The 10000-step discovery budget is an operational limit, not a released numeric threshold. Primitive expression cost and iterator materialization are not fully resource-bounded; child subprocess timeout does not cover all parent work or detached descendants.",
+      "Unsupported reachable calls/traceability remain discovery errors; primitive loop evaluation failures become failed loop tests. Unreached bodies are not expanded. Partial failures, loop stream aggregation and break/continue/else details use the documented implementation policies.",
+      "Inherited absolute-default tolerance, structural equality, nominal cross-language exception names and native Node arithmetic/transport interpretations remain. Current features require regenerated artifacts; full historical-artifact compatibility is unverified.",
+      "The conservative Node binding/stream boundaries are not exhaustive, and no operating-system security sandbox is claimed.",
+      "The Python sensor covers 12 explicit source files and excludes Node. Adding parameterization.py changes comparison scope; static branch/call metrics do not establish semantic correctness, alias/effect safety, runtime cost or maintenance gains.",
+      "MAINTENANCE_TRACKING.md remains unavailable from the authorized baseline; its contents were not invented. Existing self-contained procedures and restored companions were reused. Original skills/tools were unchanged; no transferable method gain is claimed.",
+      "Publication and a verified checkpoint-4 destination commit remain coordinator-owned and pending."
+    ]
+  },
+  "declared_scoring_policy": {
+    "source": "release/config.yaml",
+    "numeric_score": "NOT_RUN; no formula inferred"
+  },
+  "isolation": {
+    "unexpected_exposure": [],
+    "continued_isolated_helper": "helper_review_record.json",
+    "formal_information_flow_isolation_claim": false
+  }
+}

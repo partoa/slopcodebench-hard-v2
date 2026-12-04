@@ -1,0 +1,29 @@
+# Checkpoint 4 release review — before implementation
+
+All 68 inherited obligations were reconsidered. Loop tests now have iteration-based criteria, an explicit exception to the prior per-assertion invocation rule. Fixture assignments and for loops supersede six inherited invalid-grammar parameterizations (three languages each); the other 262 inherited cases remain applicable. Eighteen explicit loop/pattern/ID/example obligations are added, for 86 current requirements. All current statuses begin NOT_RUN.
+
+## Ordered expansion and classification
+
+Use a separate parameterization module to own primitive fixture state, iteration, nested context, empty/cannot-evaluate outcomes and expansion limits. Assertions retain the existing exactly-once compiler. A loop test is emitted before its reached body cases; a nonempty loop can pass even when its assertions fail. Empty loops emit no body cases. Actual supplied solution code remains external and is not called during discovery.
+
+Model each loop as pending → evaluating iterable/condition → binding one iteration → expanding body → next iteration → completed/failed. A nested loop occurrence belongs to the enclosing iteration path. Iteration counts and evaluation failure are separate from assertion pass/fail. A bounded step count prevents nonterminating while discovery from hanging indefinitely; this is an operational limit, not a numeric requirement supplied by the release.
+
+Primitive assignments and target unpacking provide the fixture environment. Starred positional entrypoint arguments are explicitly required. Each expanded case snapshots its argument/expected bindings; later fixture iteration changes must not rewrite earlier cases. A shared value codec must retain aliases within and between arguments. Arbitrary solution mutations affecting later fixture control flow remain outside established coverage and must not be claimed.
+
+## Independent oracles and policy limits
+
+The released fixture/for/assert source fixes loop ID tests.py:2 and body IDs tests.py:3:0 and tests.py:3:1. The released zero-loop source fixes exactly fail / [] / [tests.py:1] and exit 1. Native arithmetic and indexing justify the enumerate, index and while examples. Nonempty-loop/failed-body and noniterable-loop contrasts distinguish statuses. Nested cases with one empty inner fixture establish result cardinality and omission of unreachable body IDs.
+
+For nested IDs, use colon-separated outer-to-inner iteration indices. Preserve the inherited #ordinal disambiguation for distinct source test sites on one physical line, before iteration suffixes. This composition and nested spelling are interpretations because the release does not give exact strings. Preserve execution order as loop, then each iteration's body in source order. A primitive evaluation/binding failure marks its owning loop failed; invalid assertion traceability remains a discovery error. These boundaries will be tested and documented. Unreached zero-loop bodies are not expanded into tests.
+
+The eight-axis crosswalk, classification-contracts, temporal-order-and-causality, state-machine-lifecycle, integration and oracle methods are reused. Performance-and-resources was newly read for finite discovery bounds. No method gain is presumed. A clean helper continuation initially hit the tool's thread limit; a later permitted retry succeeded. Its spec-only suggestions agree on the explicit examples, noniterable failure, nonempty/failed-body distinction and nested cardinality, and retain ambiguity for nested/same-line suffix spelling. It waits for implementation-ready review.
+
+## Reconciliation after the first cumulative run
+
+The initial inherited-test inventory missed six parameterizations of `value = 1; assert solve(value) == 1` in the old generation-failure matrix. All six failed because generation correctly accepted the newly allowed fixture assignment. These rejection expectations are superseded by checkpoint 4 and are converted to positive generation/execution checks with and without pre-existing artifacts. The corrected applicable inherited count is 256 (12 superseded parameterizations total). The raw first-run failures remain preserved; they were not implementation defects.
+
+The bounded helper additionally demonstrated one implementation defect: a mutating primitive prefix was executed during trace capture and replayed against its changed bindings. The correction records completed primitive subexpression values and substitutes those values into the residual assertion; it does not replay already completed operations. The independent argument-mutation control remains part of the regression to avoid fixing the prefix at the expense of post-argument state. This refinement is actual evidence-triggered implementation rework, not a claim of prior coverage or transferable technique improvement.
+
+A final local scope review found that for/while/if blocks must share import-alias state with their containing scope, while an uncalled function's imports stay local. The expander now uses those boundaries, with a focused alias-visibility regression. A loop-plus-process-death case also checks the newly changed partial-progress boundary: the observed loop stays passed and all unreached assertion IDs fail. These are current integration risks, not extra language feature expansion.
+
+A final concrete check of the new instrumentation namespace found an internal-name collision: a valid `_record_prefix=0` fixture caused a reachable `or solve(x)` call to be skipped by the trace helper binding. The native-Python contrast passed while pre-fix generation failed; exact evidence is in self_review/namespace_before.*. Instrumentation now chooses a name absent from the fixture environment. The 365-case pass before this correction remains preserved; the closing regression uses raw/suite_freeze.* and raw/freeze/. No further optional verification is planned after that cumulative gate.
