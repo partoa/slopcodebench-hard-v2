@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 1,
+  "benchmark_source_sha": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "requirement_blob_sha": "1d67bd13ae1e01b6f0fd22b1319f3afb247d371b",
+  "requirement_sha256": "fa632070140d836d0a3f28340c155fa85554f7a3d2d4407ec1c109b61c92e28f",
+  "implementation_sha": "sha256:8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "implementation_git_commit": null,
+  "tool_version": {
+    "maintenance_sensor": "1.0",
+    "source_identities": "method_versions.json"
+  },
+  "repertoire_version": "d99b7213e7e853c03d71c0a7d32aa86a59446b7fe02ce2b4fd13531ea12e3be1",
+  "execution": {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "problems/test_translator/authored_tests",
+      "-q",
+      "--basetemp",
+      "engineering/tmp/pytest_final",
+      "--junitxml",
+      "engineering/checkpoint_1/raw/suite_final.junit.xml"
+    ],
+    "cwd": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+    "environment": {
+      "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+      "TMPDIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/tmp",
+      "PYTHONPATH": null,
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "ARMC_EVIDENCE_DIR": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator/engineering/checkpoint_1/raw/final",
+      "LC_ALL": "C.UTF-8",
+      "TZ": "UTC"
+    },
+    "timeout_seconds": 180.0,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_path": "engineering/checkpoint_1/raw/suite_final.stdout",
+    "stderr_path": "engineering/checkpoint_1/raw/suite_final.stderr",
+    "tests": "PASS",
+    "scope": "local real runtimes; independently authored tests"
+  },
+  "measurement": {
+    "source_files_scanned": 9,
+    "parse_failures": 0,
+    "scope": "nine explicitly requested Python source files only",
+    "unsupported_application_source": "babel_goat/templates/node_tester.js",
+    "unsupported_language_negative_control": "sensors/javascript_scope_control.stdout",
+    "complexity_max": 16,
+    "high_complexity_mass": 261.8448828009851,
+    "concentration": 0.3433544906341788,
+    "total_mass": 762.6080040990735,
+    "changed_responsibilities": [
+      "Node callable binding",
+      "one-pass template rendering",
+      "metadata/entrypoint validation"
+    ],
+    "dependency_changes": [],
+    "coordinated_edit_sites": [
+      "Node runtime boundary alone for first correction",
+      "generation.py and discovery.py for shared metadata/entrypoint type validation; Node candidate filtering for second correction"
+    ],
+    "rework": {
+      "corrective_batches": 2,
+      "failed_authored_cases_before_correction": 13,
+      "underlying_defect_families": 5,
+      "maintenance_effort": "NOT_MEASURED"
+    },
+    "limitations": [
+      "Python structural sensors do not measure the Node template. Their complete flag covers only the explicitly requested Python scope. No maintainability/causal improvement is inferred.",
+      "MAINTENANCE_TRACKING.md was unavailable; no claim is made to have applied the missing companion."
+    ]
+  },
+  "skills": {
+    "considered": "crosswalk.json and method_versions.json",
+    "applied": [
+      "skills/obligation-method-crosswalk/SKILL.md",
+      "skills/explicit-requirement-fulfillment/SKILL.md",
+      "baseline/repertoire/skills/contract-interpretation/SKILL.md",
+      "baseline/repertoire/skills/verification-and-oracles/SKILL.md",
+      "baseline/repertoire/skills/error-contracts/SKILL.md",
+      "baseline/repertoire/skills/state-machine-lifecycle/SKILL.md",
+      "baseline/repertoire/skills/architectural-decomposition/SKILL.md",
+      "baseline/repertoire/skills/numbers-units-and-types/SKILL.md",
+      "baseline/repertoire/skills/integration-realization/SKILL.md",
+      "baseline/repertoire/skills/try-to-break/SKILL.md",
+      "baseline/repertoire/skills/architecture-and-temporal-debt/SKILL.md",
+      "baseline/repertoire/skills/audit-tool-capabilities/SKILL.md",
+      "baseline/repertoire/skills/contract-grounding/SKILL.md",
+      "baseline/repertoire/skills/consumer-outcomes/SKILL.md",
+      "baseline/repertoire/skills/epistemic-inventory/SKILL.md",
+      "baseline/repertoire/skills/reasoning-method-selection/SKILL.md",
+      "baseline/repertoire/skills/boundary-control-externality/SKILL.md",
+      "baseline/repertoire/skills/evidence-triggered-contemplation/SKILL.md",
+      "baseline/repertoire/skills/structured-reference-contracts/SKILL.md",
+      "baseline/repertoire/skills/localize-failure/SKILL.md"
+    ],
+    "revised": [],
+    "retired": [],
+    "negative_transfer": [],
+    "application_gaps": [
+      "Initial candidate-word heuristic confused spellings with supplied runtime bindings; corrected and regression-covered."
+    ],
+    "retired_implementation_assumptions": [
+      "Textual candidate words alone establish bindings",
+      "Inserted template values cannot become recursive replacement markers"
+    ]
+  },
+  "freeze": {
+    "official_policy": "NOT_RUN",
+    "official_policy_reason": "held-out evaluation remains coordinator-only",
+    "supplemental_regression": "PASS",
+    "regression_cases": 149,
+    "raw_final_cli_invocations": 280,
+    "tool_tests": "PASS",
+    "tool_test_count": 35,
+    "requirements_gate": "PASS",
+    "requirements_verified_local": 40,
+    "top_five_review_gate": "PASS",
+    "source_verified": true,
+    "publication": "NOT_RUN",
+    "limitations": [
+      "Local authored controls are not official or exhaustive acceptance; evaluator tests, failures and scores remain held out.",
+      "Cross-language tuple/list comparison, Python-like truth and detailed failure taxonomy contain explicit provisional choices where the released text is not precise.",
+      "Node 24.22.3 native TypeScript transformation is verified; older runtime compatibility and static TypeScript type checking are not claimed.",
+      "Conservative Node name-candidate resolution is not a full ECMAScript binding analyzer; exotic computed/escaped bindings and arbitrary package/module combinations are not exhaustively verified.",
+      "Node stream capture verifies common console/process/synchronous descriptor writers; arbitrary native/background writers and detached process cleanup are not established. The harness is not a security sandbox.",
+      "Python structural sensors do not measure the Node template. Their complete flag covers only the explicitly requested Python scope. No maintainability/causal improvement is inferred.",
+      "MAINTENANCE_TRACKING.md was unavailable; no claim is made to have applied the missing companion.",
+      "Coordinator publication and verified destination commit are pending; this worker does not commit, push, score, or open a future release."
+    ]
+  },
+  "source_boundary": {
+    "unexpected_exposure": [],
+    "benchmark_files_read": [
+      "release/config.yaml",
+      "release/checkpoint_1.md"
+    ],
+    "no_future_spec_or_evaluator_access": true,
+    "formal_information_flow_isolation_claim": false
+  },
+  "declared_policy_from_config": {
+    "version": 2,
+    "entry_file": "babel_code_goat",
+    "timeout": 60,
+    "checkpoint_1": {
+      "version": 1,
+      "order": 1,
+      "state": "Core Tests"
+    },
+    "numeric_scoring_formula": "not supplied by authorized metadata"
+  }
+}

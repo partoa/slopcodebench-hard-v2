@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "stage": 1,
+  "issue_id": "assign-actual-id",
+  "ordinary_expected_behavior": {
+    "authority": "released spec or domain evidence",
+    "consumer_outcome": "",
+    "normal_case": "",
+    "expected_invalid_case": ""
+  },
+  "target": {
+    "boundary": "internal|external|dependency|deployment|skill",
+    "trust": "trusted|mixed|untrusted|unknown",
+    "controls": [],
+    "observes": [],
+    "cannot_observe": []
+  },
+  "challenge": {
+    "kind": "contract_counterexample|reliability_fault|security_abuse|epistemic_probe",
+    "applicability_basis": "",
+    "risk_and_exposure": "",
+    "budget": "",
+    "scenario": "",
+    "expected_oracle": ""
+  },
+  "result": {
+    "status": "UNTRIED",
+    "source_commit": "",
+    "observations": [],
+    "limitations": ""
+  },
+  "blue_team": {
+    "disposition": "NOT_NEEDED|PREVENT|DETECT|CONTAIN|RECOVER|COMBINATION|DEFER|ACCEPT_RISK",
+    "justification": "",
+    "mitigation": "",
+    "check": "",
+    "benign_non_regression_check": ""
+  },
+  "unknowns": [],
+  "skills_revised": []
+}

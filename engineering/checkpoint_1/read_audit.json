@@ -1,0 +1,241 @@
+{
+  "timestamp_utc": "2026-12-04T09:50:18.767921+00:00",
+  "boundary": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "benchmark_spec_blob": "1d67bd13ae1e01b6f0fd22b1319f3afb247d371b",
+  "reads": [
+    {
+      "path": "RUN_INSTRUCTIONS.md",
+      "sha256": "40c4098066923111de1b1babcd8b13e45459a57c4d92a7c74cb399b545b2abde",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "5b0f503b338f8ff4f9e012b0d058546f2e372334e27875ecc371899392d9cbac",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "protocol/SPEC_ONLY_RELEASE.md",
+      "sha256": "4e2b2c3ef37383668be24f478217bc06d3a1d1e602fbff7371a41612328ec49c",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "protocol/RELEASE_AND_FREEZE.md",
+      "sha256": "1e06bf3e883c29015125f217f57d6ad83e4a9763d2fdad37ab15283612dc8d7d",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "protocol/REQUIREMENTS_GATE.md",
+      "sha256": "9ed6179d1c8a5de9038163f6d0c54fc2ef415e770160efa99913ef9cd2e3cbf6",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "release/ACTIVE.json",
+      "sha256": "bb5c25ce0aefc6ba8f627ce157c12b4691ced2d243a783ac9e5b80d77b82924c",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "release/config.yaml",
+      "sha256": "dd95e0564f7b713e59e6316a5eac104326842d030590f3867616d474252863ee",
+      "scope": "released benchmark"
+    },
+    {
+      "path": "release/checkpoint_1.md",
+      "sha256": "fa632070140d836d0a3f28340c155fa85554f7a3d2d4407ec1c109b61c92e28f",
+      "scope": "released benchmark"
+    },
+    {
+      "path": "baseline/PROVENANCE_V2.json",
+      "sha256": "816adab959d0fcf63106cd2f2a2e1b39634f3768fcb1b87275d0c54a6016886e",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "protocol/EVIDENCE_SCHEMA.json",
+      "sha256": "5ddebaead7ec47fa98480a01fe66a1e996e1eed1639573dc0dd9cc0d47a9382c",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "skills/obligation-method-crosswalk/SKILL.md",
+      "sha256": "6600e55a8e669412514f3372a285be39e3c951fa9d50142a02adcff2bd1f7148",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "skills/explicit-requirement-fulfillment/SKILL.md",
+      "sha256": "e8d9e842d764b3b2f70d0dce8d41ccf160e0d594cc3c64da87cb938eab5307a7",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/contract-interpretation/SKILL.md",
+      "sha256": "252f8319b0fa32ec7b56ff44391ab520cecb4739e32b70abf2df53bd9290ac42",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/verification-and-oracles/SKILL.md",
+      "sha256": "9d6ab7b5383fa266167aecac3ba5f31e6f748700c8184403273d89cc502b1a5e",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/error-contracts/SKILL.md",
+      "sha256": "a9948a57f4818a60b4fff7709b367b6d9cd1daccf1ea3a7f254af5efcbc3aa79",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/state-machine-lifecycle/SKILL.md",
+      "sha256": "cf9568ff6c81e65cafd78d8750694b2c4212108d41cb0453f757b08fa7ade69d",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/architectural-decomposition/SKILL.md",
+      "sha256": "57834bd202fe7f88271b97df20b9fa7314b510eabb43997e5644cc285c75b496",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/numbers-units-and-types/SKILL.md",
+      "sha256": "e2d16bc694591e91751a61944f1ae0ca12b9abd7dddc9cf5b726b4a90f5e9122",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/integration-realization/SKILL.md",
+      "sha256": "9873fd09d1ee826fedfdd49051310f763127765a69db68c0fabd514b1e4a885a",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/try-to-break/SKILL.md",
+      "sha256": "27b4c8c890321d5eb18bae226e15be979cd9b5847d27670d53db5c6d5c1b3df5",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/architecture-and-temporal-debt/SKILL.md",
+      "sha256": "d3ba4e34460e1d60c315ee1b0c0caa9f9514a1e698fea4558e162ca9b2d6197e",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "baseline/repertoire/skills/audit-tool-capabilities/SKILL.md",
+      "sha256": "47c8a74d07d0e1d56c1048cc45f1ef74fe3f36c6c7acfb07dc1433bfffa62040",
+      "scope": "allowed protocol or generic repertoire"
+    },
+    {
+      "path": "METHOD_USAGE.md",
+      "sha256": "6d7e1c09c4ed263eb5dc919ab85e2cbad5315ab1c0838f6a83dae2bbb95a709b",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "USAGE_ADDENDUM_1.md",
+      "sha256": "e308bd7c9d725747eaa9e535ebdac8807556877761e0f6c1e2dba19d12a7019b",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "USAGE_ADDENDUM_2.md",
+      "sha256": "1987d00e804fce1bce4098f7fbddc1afb43abb236afd9aa1cddd0b66df1e2d08",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "USAGE_ADDENDUM_3.md",
+      "sha256": "d9bd240c04e8e6b04a3391268f6a342f796959a3a639ce5b2260f1cf1bf320b8",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "repertoire/CHALLENGE_TEMPLATE.json",
+      "sha256": "58e1acef793cf4fd4756f17cde3af8de106b97f9a61e87f14204bea1e2bae985",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/contract-grounding/SKILL.md",
+      "sha256": "058ab9ccd972c19a4d7ec09f8f7e9fd62eb7977236fda620e7488ac8648d85de",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/contract-grounding/references/contract-inventory.md",
+      "sha256": "523e23a2da834df027f88212d09df8475b345803cc543fcf701097da5f7ab2c6",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "skills/obligation-method-crosswalk/references/core-crosswalk.md",
+      "sha256": "3f9f9e57c7d795c1e43c103608a9a2ecafcad339d2cd83ea06af6d951df4e36c",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "skills/obligation-method-crosswalk/references/crosswalk-record.example.json",
+      "sha256": "898f18b878ebb17f0df6815ee0cd2487a8c6d6b19c049d2e2ac57604d3cc0398",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/maintenance_sensor.py",
+      "sha256": "49b16debe6d0b9e9ba24a4a5bc4385db1258178ee233a795b5bf01ced146f628",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/capability_audit.py",
+      "sha256": "233ba221665ea1825040ac052da0ac259de0e2c6e708349e6bcd17cd6dc1f11e",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "tooling/requirements_gate.py",
+      "sha256": "af1be7ade6b1a7e90f8ffead3e02b391107d8152e4fbe7d81c2a759ea4d7059d",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/consumer-outcomes/SKILL.md",
+      "sha256": "b99001cc133a42574f581ac94304bb4c247072643da70ca56b278e23758c4328",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/epistemic-inventory/SKILL.md",
+      "sha256": "a06e844ad815c86dd779a3759fc95c9c10005c54adae5332aa1a2836bd231cb2",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/reasoning-method-selection/SKILL.md",
+      "sha256": "7a9e72bc8891bb3522e37d09130f3266e3ef855d8f9169649d1a26e1f221fdac",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/boundary-control-externality/SKILL.md",
+      "sha256": "b0266d70099a00869a6acec56610c1722cce234b66425e856a93589190a46423",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/evidence-triggered-contemplation/SKILL.md",
+      "sha256": "f728d51d96a1c029f2f693c2b26feba84172a788f46c02cca5145b68dab12063",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/structured-reference-contracts/SKILL.md",
+      "sha256": "86f35a97277ca318c1a0fb7cc29137f09d3045db29941d9ae43399fe75d912aa",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/repertoire/skills/localize-failure/SKILL.md",
+      "sha256": "bc21e76a5a01d55bb207def2e7cd941b436988b8f168df369560d77de55a1c83",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/knowledge_audit.py",
+      "sha256": "f9ead4a6d8a8334316d0c96465b5750e3891c0cd2fae245329cee75ee93ca4e0",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/change_impact.py",
+      "sha256": "bc927f45770d4edb7861e5e44a33573ba7b5bf0f4b9e571e3f91aa9298f6e3f2",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/feedback_loop.py",
+      "sha256": "05baa6f7a11b0c40b87b31478814ce93af3f16fdc4b451c77ab8bb5c75588df4",
+      "scope": "allowed generic method/tool"
+    },
+    {
+      "path": "baseline/tooling/INTEGRATION.md",
+      "sha256": "88d296703f7f72173c07eaf0efd60985331d1fcb954ef270ceffc21a471604e7",
+      "scope": "allowed generic method/tool"
+    }
+  ],
+  "unexpected_exposure": [],
+  "entrypoint_clarification": {
+    "source": "coordinator message before first freeze and before evaluator use",
+    "canonical": "problems/test_translator/babel_code_goat.py",
+    "executable_shim": "problems/test_translator/babel_code_goat",
+    "impact": "R01 invocation checks cover both paths; no benchmark behavior changed."
+  },
+  "boundary_check": "Every command used an explicit allowlisted working directory. Only released benchmark config and checkpoint_1 were read. All other traversals stayed inside own app, evidence or generic repertoire roots."
+}

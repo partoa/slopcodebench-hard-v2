@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sensor_version": "1.0",
+  "label": "checkpoint-1-js-negative-control",
+  "sensor_sha256": "49b16debe6d0b9e9ba24a4a5bc4385db1258178ee233a795b5bf01ced146f628",
+  "scope": {
+    "requested_sources": [
+      "babel_goat/templates/node_tester.js"
+    ],
+    "files": [
+      {
+        "path": "babel_goat/templates/node_tester.js",
+        "sha256": "ff1621f2c039da1ceed13c4348c49552e975f04af8b2b2ce36893d81c94ac636",
+        "status": "UNSCANNED",
+        "error_type": "SyntaxError",
+        "error": "invalid syntax (<unknown>, line 2)"
+      }
+    ],
+    "complete": false
+  },
+  "definition": "CC proxy = 1 + if/loop/except/ternary/assert + boolean extra operands + comprehension generators/filters + non-default or guarded match cases. Nested scopes excluded. Code lines contain non-comment tokens, including docstrings; nested definitions excluded. Definition-time expressions on nested scopes are not attributed.",
+  "limitations": [
+    "Python named functions only; module execution and lambda bodies are not profiled.",
+    "CC is the documented AST decision proxy, not exact scb-check compatibility.",
+    "Calls are lexical sites, not resolved dependencies or runtime execution counts.",
+    "Repeated syntax does not establish stable values, purity, reachability or safe reuse.",
+    "Comparison matches file and qualified name; renames/moves appear as removals/additions.",
+    "Duplicate qualified names use source-order ordinals; their cross-version identity is uncertain.",
+    "No maintenance effort, domain necessity, semantic coupling or defect is inferred."
+  ],
+  "summary": {
+    "functions": 0,
+    "threshold": 10,
+    "total_mass_proxy": 0,
+    "high_mass_proxy": 0,
+    "high_mass_fraction_proxy": null,
+    "high_cc_functions": 0,
+    "max_cc_proxy": null
+  },
+  "functions": []
+}

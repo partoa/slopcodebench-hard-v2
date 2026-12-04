@@ -1,0 +1,12 @@
+{
+  "question_id": "Q04",
+  "question_sha256": "ad1d250fc6153111efc7ed82a9060316590852fb51412d30a52ad1e584dcafb0",
+  "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "event": "CP1_FREEZE_REVIEW",
+  "independent_reasoning": "The exact raw-text contract is established locally for Python descriptor/Python stream writes, Node console/process writes and synchronous descriptor writes; CRLF, Unicode, tabs, trailing spaces and throwing calls are contrasted. Node capture wraps common stream APIs rather than providing an OS-level descriptor sandbox. Arbitrary native/background writers and timing outside an awaited call were not exhaustively exercised. Preserve this instrumentation scope rather than interpreting ordinary passing examples as proof of every possible I/O source.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "problems/test_translator/README.md"
+  ],
+  "disposition": "Retain a scoped unresolved interpretation/capability question; no further change justified for this freeze."
+}

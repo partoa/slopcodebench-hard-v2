@@ -1,0 +1,8 @@
+{
+  "problem": "test_translator",
+  "stage": 1,
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "spec_blob_sha": "1d67bd13ae1e01b6f0fd22b1319f3afb247d371b",
+  "prior_implementation_commit": null
+}
+

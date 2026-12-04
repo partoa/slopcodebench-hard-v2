@@ -1,0 +1,11 @@
+{
+  "record_status": "TEMPLATE_NOT_AN_EXECUTED_TRIAL",
+  "task": {"id": null, "family": null, "released_requirement": null, "external_acceptance_criterion": null},
+  "conditions": {"source_commit": null, "source_scope": [], "agent_model": null, "skill_and_tool_versions": [], "budget": null, "prior_exposure": null},
+  "structural_signal": {"artifact": null, "source_identity": null, "coverage_limits": []},
+  "investigation": {"hypothesis": null, "necessary_domain_work": null, "possible_avoidable_work": null, "distinguishing_check": null, "counterexample": null},
+  "task_observations": {"coordinated_semantic_edit_sites": null, "responsibilities_touched": [], "attempts": null, "rework": null, "regressions": null, "elapsed_seconds": null, "tool_wait_seconds": null, "tokens": null, "tool_and_investigation_cost": null, "evidence": []},
+  "judgment": {"decision": null, "rationale": null, "alternatives_including_preservation": [], "subjective_assessment": null},
+  "verification": {"contract_checks": [], "structural_or_runtime_effect": null, "adverse_effects": [], "independent_evidence": [], "unresolved": []},
+  "transfer": {"later_independent_task": null, "unaided_selection_observed": null, "matched_comparison": null, "claim_scope": null}
+}

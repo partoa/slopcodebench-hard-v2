@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "addendum": 2,
+  "status": "READY",
+  "does_not_replace_initial_sources": true,
+  "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+  "source_library_file_id": "libfile_9ecdcee3c6a48191936220771a5f0f64",
+  "files": [
+    {
+      "source_type": "explicitly_authorized_supplemental_original_archive",
+      "archive_member": "engineering-repertoire-final/research/all_engineering_skills/obligation-method-crosswalk/references/core-crosswalk.md",
+      "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+      "source_path": "skills/obligation-method-crosswalk/references/core-crosswalk.md",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_2/clean/skills/obligation-method-crosswalk/references/core-crosswalk.md",
+      "local_sha256": "3f9f9e57c7d795c1e43c103608a9a2ecafcad339d2cd83ea06af6d951df4e36c",
+      "size_bytes": 5210,
+      "parent_skill_compatibility": {
+        "repository": "partoa/slopcodebench-hard-v2",
+        "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+        "source_path": "skills/obligation-method-crosswalk/SKILL.md",
+        "source_blob_sha": "315694d8d0798b3040a680f0c0c4fe76797cb69f",
+        "pinned_sha256": "6600e55a8e669412514f3372a285be39e3c951fa9d50142a02adcff2bd1f7148",
+        "archive_member": "engineering-repertoire-final/research/all_engineering_skills/obligation-method-crosswalk/SKILL.md",
+        "archive_sha256": "f2eb0c4d45c1bef197d64e0ea0fcb66ccbdab37f8fc75ab6198e21e0d695b3ca",
+        "exact_byte_match": false,
+        "verified_difference": "Only two Markdown links were converted to plain text in the pinned SKILL.md. Applying exactly those two substitutions to the archive SKILL.md yields the pinned bytes. No other differences.",
+        "pinned_skill_replaced": false
+      },
+      "content_audit": "Generic applicability procedure or unfilled recording template; no task-specific expected results or implementation material found."
+    },
+    {
+      "source_type": "explicitly_authorized_supplemental_original_archive",
+      "archive_member": "engineering-repertoire-final/research/all_engineering_skills/obligation-method-crosswalk/references/crosswalk-record.example.json",
+      "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+      "source_path": "skills/obligation-method-crosswalk/references/crosswalk-record.example.json",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_2/clean/skills/obligation-method-crosswalk/references/crosswalk-record.example.json",
+      "local_sha256": "898f18b878ebb17f0df6815ee0cd2487a8c6d6b19c049d2e2ac57604d3cc0398",
+      "size_bytes": 1708,
+      "parent_skill_compatibility": {
+        "repository": "partoa/slopcodebench-hard-v2",
+        "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+        "source_path": "skills/obligation-method-crosswalk/SKILL.md",
+        "source_blob_sha": "315694d8d0798b3040a680f0c0c4fe76797cb69f",
+        "pinned_sha256": "6600e55a8e669412514f3372a285be39e3c951fa9d50142a02adcff2bd1f7148",
+        "archive_member": "engineering-repertoire-final/research/all_engineering_skills/obligation-method-crosswalk/SKILL.md",
+        "archive_sha256": "f2eb0c4d45c1bef197d64e0ea0fcb66ccbdab37f8fc75ab6198e21e0d695b3ca",
+        "exact_byte_match": false,
+        "verified_difference": "Only two Markdown links were converted to plain text in the pinned SKILL.md. Applying exactly those two substitutions to the archive SKILL.md yields the pinned bytes. No other differences.",
+        "pinned_skill_replaced": false
+      },
+      "content_audit": "Generic applicability procedure or unfilled recording template; no task-specific expected results or implementation material found."
+    }
+  ],
+  "validation": {
+    "json_template_parsed": true,
+    "template_explicitly_uncompleted": true,
+    "core_axes_count": 8,
+    "all_core_skill_names_available_in_initial_package": true,
+    "only_parent_skill_link_markup_differs": true,
+    "pinned_skill_sha256_unchanged": "6600e55a8e669412514f3372a285be39e3c951fa9d50142a02adcff2bd1f7148"
+  },
+  "generated_files": [
+    {
+      "path": "USAGE_ADDENDUM_2.md",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_2/clean/USAGE_ADDENDUM_2.md",
+      "local_sha256": "1987d00e804fce1bce4098f7fbddc1afb43abb236afd9aa1cddd0b66df1e2d08",
+      "role": "supplemental_companion_invocation_orientation"
+    }
+  ]
+}

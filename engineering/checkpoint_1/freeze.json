@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "problem": "test_translator",
+  "checkpoint": 1,
+  "frozen_utc": "2026-12-04T10:19:01.253376+00:00",
+  "disposition": "LOCAL_FROZEN_READY_FOR_COORDINATOR_PUBLICATION",
+  "engineering_acceptance_scope": "40 explicit requirements VERIFIED_LOCAL using the released contract and recorded interpretations; not official or exhaustive acceptance",
+  "benchmark_commit": "9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "spec_blob_sha": "1d67bd13ae1e01b6f0fd22b1319f3afb247d371b",
+  "prior_implementation_commit": null,
+  "canonical_entrypoint": "problems/test_translator/babel_code_goat.py",
+  "executable_shim": "problems/test_translator/babel_code_goat",
+  "implementation_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "artifact_manifest_sha256": "f980537393d703f65303dbef48151236c7b1f0fda7b298f2def87fa857563d40",
+  "artifact_integrity_count": 1921,
+  "gates": {
+    "requirement_inventory_and_crosswalk": "PASS",
+    "explicit_requirement_fulfillment_local": "PASS",
+    "real_entrypoint_and_runtimes": "PASS",
+    "authored_cumulative_regression": "PASS",
+    "generic_tool_controls": "PASS",
+    "sensor_scope_and_blind_spot_review": "PASS",
+    "top_five_question_reviews": "PASS",
+    "source_and_evidence_integrity": "PASS",
+    "official_evaluation": "NOT_RUN",
+    "github_publication_and_verified_commit": "NOT_RUN"
+  },
+  "results": {
+    "authored_cases": 149,
+    "failures": 0,
+    "skips": 0,
+    "generic_tool_tests": 35,
+    "raw_final_cli_invocations": 280,
+    "explicit_requirements_verified_local": 40
+  },
+  "destination_commit": null,
+  "publication_owner": "coordinator; worker must neither publish nor prefetch next release",
+  "no_unexpected_exposure": true,
+  "limitations": [
+    "Local authored controls are not official or exhaustive acceptance; evaluator tests, failures and scores remain held out.",
+    "Cross-language tuple/list comparison, Python-like truth and detailed failure taxonomy contain explicit provisional choices where the released text is not precise.",
+    "Node 24.22.3 native TypeScript transformation is verified; older runtime compatibility and static TypeScript type checking are not claimed.",
+    "Conservative Node name-candidate resolution is not a full ECMAScript binding analyzer; exotic computed/escaped bindings and arbitrary package/module combinations are not exhaustively verified.",
+    "Node stream capture verifies common console/process/synchronous descriptor writers; arbitrary native/background writers and detached process cleanup are not established. The harness is not a security sandbox.",
+    "Python structural sensors do not measure the Node template. Their complete flag covers only the explicitly requested Python scope. No maintainability/causal improvement is inferred.",
+    "MAINTENANCE_TRACKING.md was unavailable; no claim is made to have applied the missing companion.",
+    "Coordinator publication and verified destination commit are pending; this worker does not commit, push, score, or open a future release."
+  ],
+  "baseline_skill_tool_changes": [],
+  "execution_evidence_helper": {
+    "path": "engineering/capture_command.py",
+    "purpose": "Untruncated raw command logs supplement the supplied bounded-retention audit tool. It was exercised by successful and failed validation runs; no reusable analysis capability or transfer gain is claimed."
+  },
+  "write_stop": "All worker writes stop after emitting this local freeze packet. Await verified publication and a separate authorized release."
+}

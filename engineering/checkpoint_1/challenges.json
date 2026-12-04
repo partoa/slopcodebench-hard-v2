@@ -1,0 +1,301 @@
+{
+  "template_source_sha256": "58e1acef793cf4fd4756f17cde3af8de106b97f9a61e87f14204bea1e2bae985",
+  "records": [
+    {
+      "schema_version": 1,
+      "stage": 1,
+      "issue_id": "CH01_BINDINGS",
+      "ordinary_expected_behavior": {
+        "authority": "release/checkpoint_1.md; exact requirement links in requirements.json",
+        "consumer_outcome": "A supplied unexported function or no-arg class method runs by the selected name.",
+        "normal_case": "Existing named ordinary controls in the final cumulative suite.",
+        "expected_invalid_case": "The related error/mismatch condition is exposed without losing the JSON/coverage contract."
+      },
+      "target": {
+        "boundary": "Node callable resolution",
+        "trust": "mixed",
+        "controls": [
+          "authored solution/test source and runtime invocation"
+        ],
+        "observes": [
+          "real command exit and raw streams",
+          "result JSON",
+          "tester artifact bytes"
+        ],
+        "cannot_observe": [
+          "held-out evaluator",
+          "every arbitrary native process behavior"
+        ]
+      },
+      "challenge": {
+        "kind": "contract_counterexample",
+        "applicability_basis": "A supplied unexported function or no-arg class method runs by the selected name.",
+        "risk_and_exposure": "A valid input or runtime failure can violate an explicit observable contract.",
+        "budget": "Only the named current-checkpoint contrasting cases; no external or hidden-input exploration.",
+        "scenario": "Use declaration words inside strings/comments; use class methods named toString/parseInt/valueOf while unrelated values and runtime globals exist.",
+        "expected_oracle": "The supplied callable still returns the manually chosen value; ambient functions cannot replace it."
+      },
+      "result": {
+        "status": "PASS_LOCAL_AFTER_CORRECTION",
+        "source_commit": null,
+        "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+        "observations": [
+          "Six first-batch failures; two later primitive-member failures.",
+          "All related final controls pass."
+        ],
+        "limitations": "Representative owned real-runtime checks; not independent evaluator acceptance or exhaustive proof."
+      },
+      "blue_team": {
+        "disposition": "PREVENT",
+        "justification": "Observed correctness/reliability issue; no security-service claim is introduced.",
+        "mitigation": "Identifier validation, ambient comparison, supplied prototype ownership and function-only declaration candidates.",
+        "check": [
+          "test_binding_discovery_tolerates_noncode_words",
+          "test_class_method_names_can_overlap_runtime_globals",
+          "test_class_lookup_does_not_select_incidental_primitive_method",
+          "test_callable_forms"
+        ],
+        "benign_non_regression_check": "raw/suite_final.junit.xml: 149 passing cumulative cases"
+      },
+      "unknowns": [
+        "See knowledge.json for active interpretation and boundary limits."
+      ],
+      "skills_revised": []
+    },
+    {
+      "schema_version": 1,
+      "stage": 1,
+      "issue_id": "CH02_RENDERING",
+      "ordinary_expected_behavior": {
+        "authority": "release/checkpoint_1.md; exact requirement links in requirements.json",
+        "consumer_outcome": "Any accepted entrypoint identifier is preserved during generation.",
+        "normal_case": "Existing named ordinary controls in the final cumulative suite.",
+        "expected_invalid_case": "The related error/mismatch condition is exposed without losing the JSON/coverage contract."
+      },
+      "target": {
+        "boundary": "Generation substitution",
+        "trust": "mixed",
+        "controls": [
+          "authored solution/test source and runtime invocation"
+        ],
+        "observes": [
+          "real command exit and raw streams",
+          "result JSON",
+          "tester artifact bytes"
+        ],
+        "cannot_observe": [
+          "held-out evaluator",
+          "every arbitrary native process behavior"
+        ]
+      },
+      "challenge": {
+        "kind": "contract_counterexample",
+        "applicability_basis": "Any accepted entrypoint identifier is preserved during generation.",
+        "risk_and_exposure": "A valid input or runtime failure can violate an explicit observable contract.",
+        "budget": "Only the named current-checkpoint contrasting cases; no external or hidden-input exploration.",
+        "scenario": "Use entrypoint names equal to internal rendering markers and argument strings containing other markers.",
+        "expected_oracle": "Generation succeeds and all three actual runtimes execute the intended callable/value."
+      },
+      "result": {
+        "status": "PASS_LOCAL_AFTER_CORRECTION",
+        "source_commit": null,
+        "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+        "observations": [
+          "Three initial boundary-control failures.",
+          "All final marker-name controls pass."
+        ],
+        "limitations": "Representative owned real-runtime checks; not independent evaluator acceptance or exhaustive proof."
+      },
+      "blue_team": {
+        "disposition": "PREVENT",
+        "justification": "Observed correctness/reliability issue; no security-service claim is introduced.",
+        "mitigation": "Single-pass replacement prevents inserted data from being scanned as template syntax.",
+        "check": [
+          "test_entrypoint_names_do_not_reenter_template_substitution",
+          "test_cli_invocation"
+        ],
+        "benign_non_regression_check": "raw/suite_final.junit.xml: 149 passing cumulative cases"
+      },
+      "unknowns": [
+        "See knowledge.json for active interpretation and boundary limits."
+      ],
+      "skills_revised": []
+    },
+    {
+      "schema_version": 1,
+      "stage": 1,
+      "issue_id": "CH03_METADATA",
+      "ordinary_expected_behavior": {
+        "authority": "release/checkpoint_1.md; exact requirement links in requirements.json",
+        "consumer_outcome": "An existing artifact failure still yields the public error envelope and full coverage.",
+        "normal_case": "Existing named ordinary controls in the final cumulative suite.",
+        "expected_invalid_case": "The related error/mismatch condition is exposed without losing the JSON/coverage contract."
+      },
+      "target": {
+        "boundary": "Tester metadata parsing",
+        "trust": "mixed",
+        "controls": [
+          "authored solution/test source and runtime invocation"
+        ],
+        "observes": [
+          "real command exit and raw streams",
+          "result JSON",
+          "tester artifact bytes"
+        ],
+        "cannot_observe": [
+          "held-out evaluator",
+          "every arbitrary native process behavior"
+        ]
+      },
+      "challenge": {
+        "kind": "contract_counterexample",
+        "applicability_basis": "An existing artifact failure still yields the public error envelope and full coverage.",
+        "risk_and_exposure": "A valid input or runtime failure can violate an explicit observable contract.",
+        "budget": "Only the named current-checkpoint contrasting cases; no external or hidden-input exploration.",
+        "scenario": "Replace metadata with a list or a numeric entrypoint value.",
+        "expected_oracle": "Exactly one error JSON line, exit 2, all discovered IDs failed, tester bytes/timestamp unchanged."
+      },
+      "result": {
+        "status": "PASS_LOCAL_AFTER_CORRECTION",
+        "source_commit": null,
+        "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+        "observations": [
+          "Two initial boundary-control failures bypassed the envelope.",
+          "Both final corrupt-metadata controls pass."
+        ],
+        "limitations": "Representative owned real-runtime checks; not independent evaluator acceptance or exhaustive proof."
+      },
+      "blue_team": {
+        "disposition": "PREVENT",
+        "justification": "Observed correctness/reliability issue; no security-service claim is introduced.",
+        "mitigation": "Check config object and entrypoint string types before member access.",
+        "check": [
+          "test_corrupt_tester_metadata_keeps_error_envelope",
+          "test_result_contract"
+        ],
+        "benign_non_regression_check": "raw/suite_final.junit.xml: 149 passing cumulative cases"
+      },
+      "unknowns": [
+        "See knowledge.json for active interpretation and boundary limits."
+      ],
+      "skills_revised": []
+    },
+    {
+      "schema_version": 1,
+      "stage": 1,
+      "issue_id": "CH04_PARTIAL_RUNTIME",
+      "ordinary_expected_behavior": {
+        "authority": "release/checkpoint_1.md; exact requirement links in requirements.json",
+        "consumer_outcome": "Every discovered ID is reported once, including tests not executed.",
+        "normal_case": "Existing named ordinary controls in the final cumulative suite.",
+        "expected_invalid_case": "The related error/mismatch condition is exposed without losing the JSON/coverage contract."
+      },
+      "target": {
+        "boundary": "Real process and result boundary",
+        "trust": "mixed",
+        "controls": [
+          "authored solution/test source and runtime invocation"
+        ],
+        "observes": [
+          "real command exit and raw streams",
+          "result JSON",
+          "tester artifact bytes"
+        ],
+        "cannot_observe": [
+          "held-out evaluator",
+          "every arbitrary native process behavior"
+        ]
+      },
+      "challenge": {
+        "kind": "reliability_fault",
+        "applicability_basis": "Every discovered ID is reported once, including tests not executed.",
+        "risk_and_exposure": "A valid input or runtime failure can violate an explicit observable contract.",
+        "budget": "Only the named current-checkpoint contrasting cases; no external or hidden-input exploration.",
+        "scenario": "Kill the solution at the first or second call, make it sleep/spin past timeout, remove solution/callable, or corrupt internal progress.",
+        "expected_oracle": "Retain completed passes and mark all unexecuted IDs failed; error statuses use exit 2."
+      },
+      "result": {
+        "status": "PASS_LOCAL",
+        "source_commit": null,
+        "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+        "observations": [
+          "All initial and final controlled failure checks pass."
+        ],
+        "limitations": "Representative owned real-runtime checks; not independent evaluator acceptance or exhaustive proof."
+      },
+      "blue_team": {
+        "disposition": "CONTAIN",
+        "justification": "Observed correctness/reliability issue; no security-service claim is introduced.",
+        "mitigation": "Existing progress persistence and parent-side reconciliation contain these observed failures.",
+        "check": [
+          "test_abrupt_exit_retains_completed_and_covers_unexecuted",
+          "test_unexecuted_tests_are_failed",
+          "test_invalid_private_progress_fails_closed"
+        ],
+        "benign_non_regression_check": "raw/suite_final.junit.xml: 149 passing cumulative cases"
+      },
+      "unknowns": [
+        "See knowledge.json for active interpretation and boundary limits."
+      ],
+      "skills_revised": []
+    },
+    {
+      "schema_version": 1,
+      "stage": 1,
+      "issue_id": "CH05_RAW_TEXT",
+      "ordinary_expected_behavior": {
+        "authority": "release/checkpoint_1.md; exact requirement links in requirements.json",
+        "consumer_outcome": "Immediate stdout/stderr expectation strings compare exact raw text.",
+        "normal_case": "Existing named ordinary controls in the final cumulative suite.",
+        "expected_invalid_case": "The related error/mismatch condition is exposed without losing the JSON/coverage contract."
+      },
+      "target": {
+        "boundary": "Python/Node stream boundary",
+        "trust": "mixed",
+        "controls": [
+          "authored solution/test source and runtime invocation"
+        ],
+        "observes": [
+          "real command exit and raw streams",
+          "result JSON",
+          "tester artifact bytes"
+        ],
+        "cannot_observe": [
+          "held-out evaluator",
+          "every arbitrary native process behavior"
+        ]
+      },
+      "challenge": {
+        "kind": "contract_counterexample",
+        "applicability_basis": "Immediate stdout/stderr expectation strings compare exact raw text.",
+        "risk_and_exposure": "A valid input or runtime failure can violate an explicit observable contract.",
+        "budget": "Only the named current-checkpoint contrasting cases; no external or hidden-input exploration.",
+        "scenario": "Vary CRLF vs LF, Unicode, trailing whitespace, both streams and throws after output.",
+        "expected_oracle": "One-character changes fail even when the return/exception condition is otherwise correct."
+      },
+      "result": {
+        "status": "PASS_LOCAL",
+        "source_commit": null,
+        "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+        "observations": [
+          "All selected stream checks pass."
+        ],
+        "limitations": "Representative owned real-runtime checks; not independent evaluator acceptance or exhaustive proof."
+      },
+      "blue_team": {
+        "disposition": "NOT_NEEDED",
+        "justification": "Observed correctness/reliability issue; no security-service claim is introduced.",
+        "mitigation": "No additional mitigation justified by these controls; broad native/background writer coverage remains unverified.",
+        "check": [
+          "test_raw_stream_expectations",
+          "test_raise_streams_and_unexpected_exception"
+        ],
+        "benign_non_regression_check": "raw/suite_final.junit.xml: 149 passing cumulative cases"
+      },
+      "unknowns": [
+        "See knowledge.json for active interpretation and boundary limits."
+      ],
+      "skills_revised": []
+    }
+  ]
+}

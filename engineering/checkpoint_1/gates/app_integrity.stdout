@@ -1,0 +1,91 @@
+{
+  "valid": true,
+  "count": 14,
+  "checked": [
+    {
+      "path": "problems/test_translator/README.md",
+      "ok": true,
+      "expected": "44d7ba9b8cdc5bb3ac9b2ecf22a53c552b6e138411f4c8bf76ba479b61fa89d7",
+      "observed": "44d7ba9b8cdc5bb3ac9b2ecf22a53c552b6e138411f4c8bf76ba479b61fa89d7"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/conftest.py",
+      "ok": true,
+      "expected": "1207a7480f50eaa4be751796f340af324508069b258dd575f15dcebd54eb50b4",
+      "observed": "1207a7480f50eaa4be751796f340af324508069b258dd575f15dcebd54eb50b4"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_adversarial.py",
+      "ok": true,
+      "expected": "18204328f6c3526f9e70b9d63bd05882df4405371583c7b9fdc59aa0cd8d4f09",
+      "observed": "18204328f6c3526f9e70b9d63bd05882df4405371583c7b9fdc59aa0cd8d4f09"
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_1.py",
+      "ok": true,
+      "expected": "041ebd660ad5de77131a8882814a3f0e60878d16794ffee40c3bd27da3196d1c",
+      "observed": "041ebd660ad5de77131a8882814a3f0e60878d16794ffee40c3bd27da3196d1c"
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat",
+      "ok": true,
+      "expected": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+      "observed": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa"
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat.py",
+      "ok": true,
+      "expected": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+      "observed": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/__init__.py",
+      "ok": true,
+      "expected": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+      "observed": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/cli.py",
+      "ok": true,
+      "expected": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1",
+      "observed": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/discovery.py",
+      "ok": true,
+      "expected": "7928f4456c57370fb7f3ca4e9f60f0559de6eaa49836a73f364c3bdf151f1a3d",
+      "observed": "7928f4456c57370fb7f3ca4e9f60f0559de6eaa49836a73f364c3bdf151f1a3d"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/execution.py",
+      "ok": true,
+      "expected": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7",
+      "observed": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/generation.py",
+      "ok": true,
+      "expected": "4f6e3430502fe0a055f1d80b9f7e0366b50c1920f663d90324bb95017eb2ee7e",
+      "observed": "4f6e3430502fe0a055f1d80b9f7e0366b50c1920f663d90324bb95017eb2ee7e"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/node_tester.js",
+      "ok": true,
+      "expected": "ff1621f2c039da1ceed13c4348c49552e975f04af8b2b2ce36893d81c94ac636",
+      "observed": "ff1621f2c039da1ceed13c4348c49552e975f04af8b2b2ce36893d81c94ac636"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/python_tester.py",
+      "ok": true,
+      "expected": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7",
+      "observed": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7"
+    },
+    {
+      "path": "problems/test_translator/babel_goat/values.py",
+      "ok": true,
+      "expected": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390",
+      "observed": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390"
+    }
+  ],
+  "meaning": "byte integrity only, not contract truth or independent execution"
+}

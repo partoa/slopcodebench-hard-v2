@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "addendum": 3,
+  "status": "READY",
+  "does_not_replace_initial_sources": true,
+  "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+  "source_library_file_id": "libfile_9ecdcee3c6a48191936220771a5f0f64",
+  "files": [
+    {
+      "source_type": "explicitly_authorized_supplemental_original_archive",
+      "archive_member": "engineering-repertoire-final/research/all_engineering_skills/repertoire/CHALLENGE_TEMPLATE.json",
+      "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+      "source_path": "repertoire/CHALLENGE_TEMPLATE.json",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_3/clean/repertoire/CHALLENGE_TEMPLATE.json",
+      "local_sha256": "58e1acef793cf4fd4756f17cde3af8de106b97f9a61e87f14204bea1e2bae985",
+      "size_bytes": 1055,
+      "parent_skill_compatibility": {
+        "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+        "source_path": "baseline/repertoire/skills/try-to-break/SKILL.md",
+        "source_blob_sha": "9a097e2b0d790aa3aecee845c54480710740be0c",
+        "pinned_sha256": "27b4c8c890321d5eb18bae226e15be979cd9b5847d27670d53db5c6d5c1b3df5",
+        "pinned_skill_replaced": false,
+        "assessment": "archive parent differs only by omitted YAML name/description front matter in pinned version; the procedural body and template reference are identical"
+      },
+      "content_audit": "Unfilled generic recording template; no task-specific expected results or implementation material found."
+    },
+    {
+      "source_type": "explicitly_authorized_supplemental_original_archive",
+      "archive_member": "engineering-repertoire-final/research/maintenance_sensing/change-trial.example.json",
+      "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+      "source_path": "tooling/templates/change-trial.example.json",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_3/clean/tooling/templates/change-trial.example.json",
+      "local_sha256": "6c397b03fc666ae0858b595380376b1474825af16bbe7aa8e67acd06f32e5cb9",
+      "size_bytes": 1252,
+      "parent_skill_compatibility": {
+        "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+        "source_path": "baseline/repertoire/skills/investigate-maintenance-pressure/SKILL.md",
+        "source_blob_sha": "d4ad6ab66b579e4939c2f17dbdc4c1195a31f1e3",
+        "pinned_sha256": "53c17346501f6269e27f3f9d5b998b7a64f78cff9cca8dfab3df5c118aff63f3",
+        "pinned_skill_replaced": false,
+        "assessment": "pinned skill adds the change-impact tracking section and explicitly references this template path; generic template schema agrees with supplied change_impact.py"
+      },
+      "content_audit": "Unfilled generic recording template; no task-specific expected results or implementation material found."
+    }
+  ],
+  "validation": {
+    "both_templates_parse_as_json": true,
+    "challenge_status": "UNTRIED",
+    "change_trial_tool_result": {
+      "status": "NOT_MEASURED_TEMPLATE_ONLY",
+      "data": null
+    },
+    "try_to_break_parent_procedure_matches_after_removing_yaml_frontmatter": true,
+    "missing_reference": "MAINTENANCE_TRACKING.md",
+    "pinned_root_reference_lookup": {
+      "path": "MAINTENANCE_TRACKING.md",
+      "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+      "attempts": 1,
+      "status": "404_NOT_FOUND"
+    }
+  },
+  "generated_files": [
+    {
+      "path": "USAGE_ADDENDUM_3.md",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum_3/clean/USAGE_ADDENDUM_3.md",
+      "local_sha256": "d9bd240c04e8e6b04a3391268f6a342f796959a3a639ce5b2260f1cf1bf320b8",
+      "role": "supplemental_template_invocation_orientation"
+    }
+  ]
+}

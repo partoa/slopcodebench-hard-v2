@@ -1,0 +1,19 @@
+{
+  "record_status": "TEMPLATE_NOT_A_COMPLETED_REVIEW",
+  "event": {"id": null, "kind": null, "scope": [], "source_version": null},
+  "obligation": {"id": null, "authority": null, "meaning": null, "assumptions": [], "responsible_boundary": null, "fulfillment_predicate": null},
+  "available_repertoire": {"inventory_reference": null, "versions": {}, "treatment_authority": null},
+  "core_applicability": {
+    "contract-grounding": {"status": "UNRESOLVED", "reason": null},
+    "consumer-outcomes": {"status": "UNRESOLVED", "reason": null},
+    "epistemic-inventory": {"status": "UNRESOLVED", "reason": null},
+    "reasoning-method-selection": {"status": "UNRESOLVED", "reason": null},
+    "boundary-control-externality": {"status": "UNRESOLVED", "reason": null},
+    "integration-realization": {"status": "UNRESOLVED", "reason": null},
+    "verification-and-oracles": {"status": "UNRESOLVED", "reason": null},
+    "evidence-triggered-contemplation": {"status": "UNRESOLVED", "reason": null}
+  },
+  "conditional_routing": [{"problem_classes": [], "obligation_dimension": null, "skill_or_method": null, "applicability": "UNRESOLVED", "reason": null, "available": null, "version": null, "application_state": "NOT_ESTABLISHED", "action_or_artifact": null, "evidence_scope": null}],
+  "realization": {"intended_targets_and_context": [], "commitments_to_preserve": [], "path": [], "relevant_states_and_failure_stages": [], "contract_required_effects": [], "contract_prohibited_effects": []},
+  "review": {"affected_prior_records": [], "decisions": [], "checks": [], "observations": [], "contradictions": [], "remaining_unknowns": [], "disposition": null, "next_distinguishing_check": null, "review_cost": null}
+}

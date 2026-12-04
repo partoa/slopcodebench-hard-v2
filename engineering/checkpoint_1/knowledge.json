@@ -1,0 +1,145 @@
+{
+  "records": [
+    {
+      "id": "Q01",
+      "kind": "question",
+      "statement": "What cross-language tuple/list equality, numeric coercion and empty-container truth rules are owed beyond the explicit deep/structural statement?",
+      "status": "PROVISIONAL",
+      "scope_refs": [
+        "domain:test-source-semantics",
+        "obligation:R21",
+        "obligation:R22",
+        "obligation:R32",
+        "obligation:R34"
+      ],
+      "anchors": [],
+      "priority": {
+        "impact": 4,
+        "uncertainty": 4,
+        "urgency": 2
+      },
+      "last_review_stage": 1,
+      "retention": {
+        "reason": "Explicit ambiguity or observed boundary limitation relevant to current released obligations.",
+        "value_if_retained": "Prevent an unverified interpretation or capability from becoming an inherited guarantee.",
+        "review_trigger": "A released requirement or own regression changes the indicated boundary.",
+        "why_not_existing": "This question distinguishes Q01 from the other source, failure, binding, stream and process concerns.",
+        "maintenance_estimate_minutes": 2
+      }
+    },
+    {
+      "id": "Q02",
+      "kind": "question",
+      "statement": "Which operational failures must be classified as fail versus error when discovery succeeds?",
+      "status": "PROVISIONAL",
+      "scope_refs": [
+        "domain:outcome-taxonomy",
+        "obligation:R10",
+        "obligation:R12"
+      ],
+      "anchors": [],
+      "priority": {
+        "impact": 4,
+        "uncertainty": 3,
+        "urgency": 2
+      },
+      "last_review_stage": 1,
+      "retention": {
+        "reason": "Explicit ambiguity or observed boundary limitation relevant to current released obligations.",
+        "value_if_retained": "Prevent an unverified interpretation or capability from becoming an inherited guarantee.",
+        "review_trigger": "A released requirement or own regression changes the indicated boundary.",
+        "why_not_existing": "This question distinguishes Q02 from the other source, failure, binding, stream and process concerns.",
+        "maintenance_estimate_minutes": 2
+      }
+    },
+    {
+      "id": "Q03",
+      "kind": "question",
+      "statement": "What valid JavaScript/TypeScript callable-binding forms remain outside the conservative name-candidate loader?",
+      "status": "OPEN",
+      "scope_refs": [
+        "file:problems/test_translator/babel_goat/templates/node_tester.js",
+        "obligation:R36",
+        "obligation:R37",
+        "obligation:R39"
+      ],
+      "anchors": [
+        {
+          "path": "problems/test_translator/babel_goat/templates/node_tester.js"
+        }
+      ],
+      "priority": {
+        "impact": 5,
+        "uncertainty": 3,
+        "urgency": 3
+      },
+      "last_review_stage": 1,
+      "retention": {
+        "reason": "Explicit ambiguity or observed boundary limitation relevant to current released obligations.",
+        "value_if_retained": "Prevent an unverified interpretation or capability from becoming an inherited guarantee.",
+        "review_trigger": "A released requirement or own regression changes the indicated boundary.",
+        "why_not_existing": "This question distinguishes Q03 from the other source, failure, binding, stream and process concerns.",
+        "maintenance_estimate_minutes": 2
+      }
+    },
+    {
+      "id": "Q04",
+      "kind": "question",
+      "statement": "Which output mechanisms are established by the runtime stream capture controls?",
+      "status": "OPEN",
+      "scope_refs": [
+        "file:problems/test_translator/babel_goat/templates/python_tester.py",
+        "file:problems/test_translator/babel_goat/templates/node_tester.js",
+        "obligation:R24",
+        "obligation:R25"
+      ],
+      "anchors": [
+        {
+          "path": "problems/test_translator/babel_goat/templates/node_tester.js"
+        }
+      ],
+      "priority": {
+        "impact": 4,
+        "uncertainty": 3,
+        "urgency": 2
+      },
+      "last_review_stage": 1,
+      "retention": {
+        "reason": "Explicit ambiguity or observed boundary limitation relevant to current released obligations.",
+        "value_if_retained": "Prevent an unverified interpretation or capability from becoming an inherited guarantee.",
+        "review_trigger": "A released requirement or own regression changes the indicated boundary.",
+        "why_not_existing": "This question distinguishes Q04 from the other source, failure, binding, stream and process concerns.",
+        "maintenance_estimate_minutes": 2
+      }
+    },
+    {
+      "id": "Q05",
+      "kind": "question",
+      "statement": "What process-lifetime guarantees are established beyond the owned single-process timeout cases?",
+      "status": "OPEN",
+      "scope_refs": [
+        "file:problems/test_translator/babel_goat/execution.py",
+        "obligation:R12"
+      ],
+      "anchors": [
+        {
+          "path": "problems/test_translator/babel_goat/execution.py"
+        }
+      ],
+      "priority": {
+        "impact": 3,
+        "uncertainty": 3,
+        "urgency": 2
+      },
+      "last_review_stage": 1,
+      "retention": {
+        "reason": "Explicit ambiguity or observed boundary limitation relevant to current released obligations.",
+        "value_if_retained": "Prevent an unverified interpretation or capability from becoming an inherited guarantee.",
+        "review_trigger": "A released requirement or own regression changes the indicated boundary.",
+        "why_not_existing": "This question distinguishes Q05 from the other source, failure, binding, stream and process concerns.",
+        "maintenance_estimate_minutes": 2
+      }
+    }
+  ],
+  "links": []
+}

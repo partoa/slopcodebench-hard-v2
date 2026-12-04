@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "language_environment": "python",
+  "entry_file_stem": "babel_code_goat",
+  "rendered_entry_file": "babel_code_goat.py",
+  "invocation": [
+    "python",
+    "babel_code_goat.py"
+  ],
+  "source": {
+    "repository": "SprocketLab/slop-code-bench",
+    "commit": "de70a479acce7b565d2d0c772f48d7c881c15510",
+    "paths": [
+      "configs/environments/local-py.yaml",
+      "configs/environments/docker-python3.12-uv.yaml"
+    ]
+  },
+  "note": "Public environment entrypoint rendering. Raw released spec/config remain unchanged; executable stem shim may coexist. Clarified before checkpoint1 freeze and before any official evaluation."
+}

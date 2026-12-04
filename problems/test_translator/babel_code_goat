@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Command-line entrypoint for the Babel Code Goat test translator."""
+from babel_goat.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

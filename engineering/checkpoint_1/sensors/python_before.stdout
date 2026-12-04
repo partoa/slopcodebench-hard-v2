@@ -1,0 +1,2704 @@
+{
+  "schema_version": 1,
+  "sensor_version": "1.0",
+  "label": "checkpoint-1-initial",
+  "sensor_sha256": "49b16debe6d0b9e9ba24a4a5bc4385db1258178ee233a795b5bf01ced146f628",
+  "scope": {
+    "requested_sources": [
+      "babel_code_goat",
+      "babel_code_goat.py",
+      "babel_goat/__init__.py",
+      "babel_goat/cli.py",
+      "babel_goat/discovery.py",
+      "babel_goat/execution.py",
+      "babel_goat/generation.py",
+      "babel_goat/templates/python_tester.py",
+      "babel_goat/values.py"
+    ],
+    "files": [
+      {
+        "path": "babel_code_goat",
+        "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+        "status": "SCANNED",
+        "functions": 0
+      },
+      {
+        "path": "babel_code_goat.py",
+        "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+        "status": "SCANNED",
+        "functions": 0
+      },
+      {
+        "path": "babel_goat/__init__.py",
+        "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+        "status": "SCANNED",
+        "functions": 0
+      },
+      {
+        "path": "babel_goat/cli.py",
+        "sha256": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1",
+        "status": "SCANNED",
+        "functions": 5
+      },
+      {
+        "path": "babel_goat/discovery.py",
+        "sha256": "41632a316a1fa12e3f5c1a3f32488bdc1472c9fafd313a9a0b582ad2f8b9af3a",
+        "status": "SCANNED",
+        "functions": 10
+      },
+      {
+        "path": "babel_goat/execution.py",
+        "sha256": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7",
+        "status": "SCANNED",
+        "functions": 3
+      },
+      {
+        "path": "babel_goat/generation.py",
+        "sha256": "931b6915e046947e77e17352186b2f8a211a5cc024b1782fe185969a649f14c5",
+        "status": "SCANNED",
+        "functions": 2
+      },
+      {
+        "path": "babel_goat/templates/python_tester.py",
+        "sha256": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7",
+        "status": "SCANNED",
+        "functions": 9
+      },
+      {
+        "path": "babel_goat/values.py",
+        "sha256": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390",
+        "status": "SCANNED",
+        "functions": 2
+      }
+    ],
+    "complete": true
+  },
+  "definition": "CC proxy = 1 + if/loop/except/ternary/assert + boolean extra operands + comprehension generators/filters + non-default or guarded match cases. Nested scopes excluded. Code lines contain non-comment tokens, including docstrings; nested definitions excluded. Definition-time expressions on nested scopes are not attributed.",
+  "limitations": [
+    "Python named functions only; module execution and lambda bodies are not profiled.",
+    "CC is the documented AST decision proxy, not exact scb-check compatibility.",
+    "Calls are lexical sites, not resolved dependencies or runtime execution counts.",
+    "Repeated syntax does not establish stable values, purity, reachability or safe reuse.",
+    "Comparison matches file and qualified name; renames/moves appear as removals/additions.",
+    "Duplicate qualified names use source-order ordinals; their cross-version identity is uncertain.",
+    "No maintenance effort, domain necessity, semantic coupling or defect is inferred."
+  ],
+  "summary": {
+    "functions": 31,
+    "threshold": 10,
+    "total_mass_proxy": 763.5937229349684,
+    "high_mass_proxy": 261.8448828009851,
+    "high_mass_fraction_proxy": 0.34291125625620833,
+    "high_cc_functions": 5,
+    "max_cc_proxy": 16
+  },
+  "functions": [
+    {
+      "id": "babel_goat/cli.py:Parser.error",
+      "qualified_name": "Parser.error",
+      "definition_ordinal": 1,
+      "line": 17,
+      "end_line": 18,
+      "ast_sha256": "9022369324a10ab697c4f8550b4f609396347b9b332e3eca50a4e2c1c108141b",
+      "code_lines": 2,
+      "cc_proxy": 1,
+      "mass_proxy": 1.4142135623730951,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 18,
+          "column": 14,
+          "callee": "UsageError",
+          "expression": "UsageError(message)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/cli.py:parser",
+      "qualified_name": "parser",
+      "definition_ordinal": 1,
+      "line": 21,
+      "end_line": 33,
+      "ast_sha256": "58440bb69ac2cb590e14d747e8a03158afa4636a9cf8053f80ab3c3d5b3adac3",
+      "code_lines": 13,
+      "cc_proxy": 1,
+      "mass_proxy": 3.605551275463989,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 22,
+          "column": 11,
+          "callee": "Parser",
+          "expression": "Parser(prog='babel_code_goat', add_help=False)"
+        },
+        {
+          "line": 23,
+          "column": 15,
+          "callee": "root.add_subparsers",
+          "expression": "root.add_subparsers(dest='command', required=True, parser_class=Parser)"
+        },
+        {
+          "line": 24,
+          "column": 16,
+          "callee": "commands.add_parser",
+          "expression": "commands.add_parser('generate', add_help=False)"
+        },
+        {
+          "line": 25,
+          "column": 4,
+          "callee": "generator.add_argument",
+          "expression": "generator.add_argument('tests_dir')"
+        },
+        {
+          "line": 26,
+          "column": 4,
+          "callee": "generator.add_argument",
+          "expression": "generator.add_argument('--entrypoint', required=True)"
+        },
+        {
+          "line": 27,
+          "column": 4,
+          "callee": "generator.add_argument",
+          "expression": "generator.add_argument('--lang', required=True)"
+        },
+        {
+          "line": 28,
+          "column": 13,
+          "callee": "commands.add_parser",
+          "expression": "commands.add_parser('test', add_help=False)"
+        },
+        {
+          "line": 29,
+          "column": 4,
+          "callee": "runner.add_argument",
+          "expression": "runner.add_argument('solution_path')"
+        },
+        {
+          "line": 30,
+          "column": 4,
+          "callee": "runner.add_argument",
+          "expression": "runner.add_argument('tests_dir')"
+        },
+        {
+          "line": 31,
+          "column": 4,
+          "callee": "runner.add_argument",
+          "expression": "runner.add_argument('--lang', required=True)"
+        },
+        {
+          "line": 32,
+          "column": 4,
+          "callee": "runner.add_argument",
+          "expression": "runner.add_argument('--timeout', type=float, default=30.0)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/cli.py:emit",
+      "qualified_name": "emit",
+      "definition_ordinal": 1,
+      "line": 36,
+      "end_line": 38,
+      "ast_sha256": "c323935cfbd0faabfdff6e39e41f837a08785bc2dc3b372c383a7e3d99a84a90",
+      "code_lines": 3,
+      "cc_proxy": 1,
+      "mass_proxy": 1.7320508075688772,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 37,
+          "column": 4,
+          "callee": "print",
+          "expression": "print(json.dumps(result, ensure_ascii=True, separators=(',', ':')))"
+        },
+        {
+          "line": 37,
+          "column": 10,
+          "callee": "json.dumps",
+          "expression": "json.dumps(result, ensure_ascii=True, separators=(',', ':'))"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/cli.py:usage_failure",
+      "qualified_name": "usage_failure",
+      "definition_ordinal": 1,
+      "line": 41,
+      "end_line": 51,
+      "ast_sha256": "6bd83305cf7c1446d46081911208a3f7bad5533fcb5c22655e398b2d71866f97",
+      "code_lines": 11,
+      "cc_proxy": 6,
+      "mass_proxy": 19.8997487421324,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "If": 2,
+        "BoolOp": 1,
+        "comprehension": 1,
+        "ExceptHandler": 1
+      },
+      "call_sites": [
+        {
+          "line": 42,
+          "column": 4,
+          "callee": "print",
+          "expression": "print(message, file=sys.stderr)"
+        },
+        {
+          "line": 45,
+          "column": 11,
+          "callee": "len",
+          "expression": "len(argv)"
+        },
+        {
+          "line": 47,
+          "column": 46,
+          "callee": "discover",
+          "expression": "discover(argv[2])"
+        },
+        {
+          "line": 50,
+          "column": 15,
+          "callee": "emit",
+          "expression": "emit(error_result(ids))"
+        },
+        {
+          "line": 50,
+          "column": 20,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/cli.py:main",
+      "qualified_name": "main",
+      "definition_ordinal": 1,
+      "line": 54,
+      "end_line": 67,
+      "ast_sha256": "90f5c077229cbd6aefc7b03a3802351372cea804894d85c2d6fa605ee62f0bf0",
+      "code_lines": 14,
+      "cc_proxy": 7,
+      "mass_proxy": 26.19160170741759,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "IfExp": 1,
+        "If": 3,
+        "BoolOp": 1,
+        "ExceptHandler": 1
+      },
+      "call_sites": [
+        {
+          "line": 55,
+          "column": 11,
+          "callee": "list",
+          "expression": "list(sys.argv[1:] if argv is None else argv)"
+        },
+        {
+          "line": 57,
+          "column": 15,
+          "callee": "parser().parse_args",
+          "expression": "parser().parse_args(argv)"
+        },
+        {
+          "line": 57,
+          "column": 15,
+          "callee": "parser",
+          "expression": "parser()"
+        },
+        {
+          "line": 59,
+          "column": 18,
+          "callee": "UsageError",
+          "expression": "UsageError('language must be python, javascript or typescript')"
+        },
+        {
+          "line": 61,
+          "column": 12,
+          "callee": "generate",
+          "expression": "generate(args.tests_dir, args.entrypoint, args.lang)"
+        },
+        {
+          "line": 63,
+          "column": 15,
+          "callee": "math.isfinite",
+          "expression": "math.isfinite(args.timeout)"
+        },
+        {
+          "line": 64,
+          "column": 18,
+          "callee": "UsageError",
+          "expression": "UsageError('timeout must be a finite positive number')"
+        },
+        {
+          "line": 65,
+          "column": 15,
+          "callee": "emit",
+          "expression": "emit(run_tests(args.solution_path, args.tests_dir, args.lang, args.timeout))"
+        },
+        {
+          "line": 65,
+          "column": 20,
+          "callee": "run_tests",
+          "expression": "run_tests(args.solution_path, args.tests_dir, args.lang, args.timeout)"
+        },
+        {
+          "line": 67,
+          "column": 15,
+          "callee": "usage_failure",
+          "expression": "usage_failure(argv, str(exc))"
+        },
+        {
+          "line": 67,
+          "column": 35,
+          "callee": "str",
+          "expression": "str(exc)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:callable_name",
+      "qualified_name": "callable_name",
+      "definition_ordinal": 1,
+      "line": 15,
+      "end_line": 20,
+      "ast_sha256": "98f0a6dc950656b50054762c3f6b0f836e199f4612a33f874ee2e47575216053",
+      "code_lines": 6,
+      "cc_proxy": 3,
+      "mass_proxy": 7.348469228349534,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 2
+      },
+      "call_sites": [
+        {
+          "line": 16,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.Name)"
+        },
+        {
+          "line": 18,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.Attribute)"
+        },
+        {
+          "line": 19,
+          "column": 15,
+          "callee": "callable_name",
+          "expression": "callable_name(node.value)"
+        },
+        {
+          "line": 20,
+          "column": 10,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('test calls must name the entrypoint')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:parse_call",
+      "qualified_name": "parse_call",
+      "definition_ordinal": 1,
+      "line": 23,
+      "end_line": 29,
+      "ast_sha256": "d5c57513fb37a511e55060e3e1c8f57a5f332584da4b440de5153e04bf575268",
+      "code_lines": 7,
+      "cc_proxy": 6,
+      "mass_proxy": 15.874507866387544,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 2,
+        "BoolOp": 1,
+        "comprehension": 2
+      },
+      "call_sites": [
+        {
+          "line": 24,
+          "column": 11,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.Call)"
+        },
+        {
+          "line": 25,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('assertions must call the entrypoint')"
+        },
+        {
+          "line": 26,
+          "column": 24,
+          "callee": "any",
+          "expression": "any((isinstance(arg, ast.Starred) for arg in node.args))"
+        },
+        {
+          "line": 26,
+          "column": 28,
+          "callee": "isinstance",
+          "expression": "isinstance(arg, ast.Starred)"
+        },
+        {
+          "line": 27,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('only positional literal arguments are supported')"
+        },
+        {
+          "line": 28,
+          "column": 25,
+          "callee": "callable_name",
+          "expression": "callable_name(node.func)"
+        },
+        {
+          "line": 29,
+          "column": 21,
+          "callee": "encode_literal",
+          "expression": "encode_literal(arg)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:parse_assert",
+      "qualified_name": "parse_assert",
+      "definition_ordinal": 1,
+      "line": 32,
+      "end_line": 45,
+      "ast_sha256": "e5954f9c53cd36c928865929d785bbee0a225c71fb9683dbffb7bd85a5275779",
+      "code_lines": 14,
+      "cc_proxy": 9,
+      "mass_proxy": 33.67491648096547,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 4,
+        "BoolOp": 2,
+        "IfExp": 1
+      },
+      "call_sites": [
+        {
+          "line": 34,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('assertion messages are outside the test grammar')"
+        },
+        {
+          "line": 36,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(expression, ast.Call)"
+        },
+        {
+          "line": 37,
+          "column": 18,
+          "callee": "parse_call",
+          "expression": "parse_call(expression)"
+        },
+        {
+          "line": 38,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(expression, ast.UnaryOp)"
+        },
+        {
+          "line": 38,
+          "column": 47,
+          "callee": "isinstance",
+          "expression": "isinstance(expression.op, ast.Not)"
+        },
+        {
+          "line": 39,
+          "column": 18,
+          "callee": "parse_call",
+          "expression": "parse_call(expression.operand)"
+        },
+        {
+          "line": 40,
+          "column": 8,
+          "callee": "isinstance",
+          "expression": "isinstance(expression, ast.Compare)"
+        },
+        {
+          "line": 40,
+          "column": 48,
+          "callee": "len",
+          "expression": "len(expression.ops)"
+        },
+        {
+          "line": 41,
+          "column": 16,
+          "callee": "isinstance",
+          "expression": "isinstance(expression.ops[0], (ast.Eq, ast.NotEq))"
+        },
+        {
+          "line": 42,
+          "column": 18,
+          "callee": "parse_call",
+          "expression": "parse_call(expression.left)"
+        },
+        {
+          "line": 43,
+          "column": 30,
+          "callee": "isinstance",
+          "expression": "isinstance(expression.ops[0], ast.Eq)"
+        },
+        {
+          "line": 44,
+          "column": 28,
+          "callee": "encode_literal",
+          "expression": "encode_literal(expression.comparators[0])"
+        },
+        {
+          "line": 45,
+          "column": 10,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('unsupported assertion form')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:parse_raise",
+      "qualified_name": "parse_raise",
+      "definition_ordinal": 1,
+      "line": 48,
+      "end_line": 60,
+      "ast_sha256": "66d2ef606a5c2489fcc71e822996c264b8108a451621238295ec41e55d13dfc6",
+      "code_lines": 13,
+      "cc_proxy": 14,
+      "mass_proxy": 50.47771785649585,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "BoolOp": 2,
+        "If": 2
+      },
+      "call_sites": [
+        {
+          "line": 49,
+          "column": 13,
+          "callee": "len",
+          "expression": "len(node.body)"
+        },
+        {
+          "line": 49,
+          "column": 37,
+          "callee": "isinstance",
+          "expression": "isinstance(node.body[0], ast.Expr)"
+        },
+        {
+          "line": 50,
+          "column": 17,
+          "callee": "isinstance",
+          "expression": "isinstance(node.body[1], ast.Assert)"
+        },
+        {
+          "line": 51,
+          "column": 17,
+          "callee": "isinstance",
+          "expression": "isinstance(node.body[1].test, ast.Constant)"
+        },
+        {
+          "line": 53,
+          "column": 17,
+          "callee": "len",
+          "expression": "len(node.handlers)"
+        },
+        {
+          "line": 55,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('unsupported raise expectation block')"
+        },
+        {
+          "line": 57,
+          "column": 12,
+          "callee": "isinstance",
+          "expression": "isinstance(handler.type, ast.Name)"
+        },
+        {
+          "line": 58,
+          "column": 16,
+          "callee": "len",
+          "expression": "len(handler.body)"
+        },
+        {
+          "line": 58,
+          "column": 43,
+          "callee": "isinstance",
+          "expression": "isinstance(handler.body[0], ast.Pass)"
+        },
+        {
+          "line": 59,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('raise expectations require except Exception: pass')"
+        },
+        {
+          "line": 60,
+          "column": 14,
+          "callee": "parse_call",
+          "expression": "parse_call(node.body[0].value)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:standalone_comments",
+      "qualified_name": "standalone_comments",
+      "definition_ordinal": 1,
+      "line": 63,
+      "end_line": 69,
+      "ast_sha256": "3366d1097da62bea03f45e90e22972f5fff3a031ae24f672a5d8aa6ee12f2863",
+      "code_lines": 7,
+      "cc_proxy": 4,
+      "mass_proxy": 10.583005244258363,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "For": 1,
+        "If": 1,
+        "BoolOp": 1
+      },
+      "call_sites": [
+        {
+          "line": 64,
+          "column": 12,
+          "callee": "source.splitlines",
+          "expression": "source.splitlines()"
+        },
+        {
+          "line": 66,
+          "column": 17,
+          "callee": "tokenize.generate_tokens",
+          "expression": "tokenize.generate_tokens(io.StringIO(source).readline)"
+        },
+        {
+          "line": 66,
+          "column": 42,
+          "callee": "io.StringIO",
+          "expression": "io.StringIO(source)"
+        },
+        {
+          "line": 67,
+          "column": 50,
+          "callee": "lines[token.start[0] - 1][:token.start[1]].strip",
+          "expression": "lines[token.start[0] - 1][:token.start[1]].strip()"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:stream_expectations",
+      "qualified_name": "stream_expectations",
+      "definition_ordinal": 1,
+      "line": 72,
+      "end_line": 89,
+      "ast_sha256": "7d0715ea992b84111dd3219df820f9ad0d979211af9c417227feb9498ecdbcaa",
+      "code_lines": 18,
+      "cc_proxy": 6,
+      "mass_proxy": 25.45584412271571,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "While": 1,
+        "If": 2,
+        "ExceptHandler": 1,
+        "BoolOp": 1
+      },
+      "call_sites": [
+        {
+          "line": 76,
+          "column": 18,
+          "callee": "comments[previous][1:].strip",
+          "expression": "comments[previous][1:].strip()"
+        },
+        {
+          "line": 77,
+          "column": 15,
+          "callee": "comment.startswith",
+          "expression": "comment.startswith(('expect_stdout:', 'expect_stderr:'))"
+        },
+        {
+          "line": 79,
+          "column": 23,
+          "callee": "comment.split",
+          "expression": "comment.split(':', 1)"
+        },
+        {
+          "line": 80,
+          "column": 17,
+          "callee": "key.removeprefix",
+          "expression": "key.removeprefix('expect_')"
+        },
+        {
+          "line": 82,
+          "column": 20,
+          "callee": "ast.literal_eval",
+          "expression": "ast.literal_eval(literal.strip())"
+        },
+        {
+          "line": 82,
+          "column": 37,
+          "callee": "literal.strip",
+          "expression": "literal.strip()"
+        },
+        {
+          "line": 84,
+          "column": 18,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('stream expectation must be a Python string literal')"
+        },
+        {
+          "line": 85,
+          "column": 15,
+          "callee": "isinstance",
+          "expression": "isinstance(value, str)"
+        },
+        {
+          "line": 86,
+          "column": 18,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('stream expectations must be unique strings')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:discover",
+      "qualified_name": "discover",
+      "definition_ordinal": 1,
+      "line": 92,
+      "end_line": 135,
+      "ast_sha256": "24a0f2713ba3cf083de9d48288a3569a9af5b511fa5d7ecbdf910d16edd1f768",
+      "code_lines": 26,
+      "cc_proxy": 7,
+      "mass_proxy": 35.69313659514949,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "comprehension": 1,
+        "For": 1,
+        "If": 2,
+        "ExceptHandler": 2
+      },
+      "call_sites": [
+        {
+          "line": 93,
+          "column": 11,
+          "callee": "Path",
+          "expression": "Path(tests_dir)"
+        },
+        {
+          "line": 95,
+          "column": 17,
+          "callee": "path.read_text",
+          "expression": "path.read_text(encoding='utf-8')"
+        },
+        {
+          "line": 96,
+          "column": 15,
+          "callee": "ast.parse",
+          "expression": "ast.parse(source, filename='tests.py')"
+        },
+        {
+          "line": 97,
+          "column": 19,
+          "callee": "standalone_comments",
+          "expression": "standalone_comments(source)"
+        },
+        {
+          "line": 117,
+          "column": 8,
+          "callee": "visit",
+          "expression": "visit(tree.body)"
+        },
+        {
+          "line": 118,
+          "column": 8,
+          "callee": "found.sort",
+          "expression": "found.sort(key=lambda case: (case['line'], case['column']))"
+        },
+        {
+          "line": 119,
+          "column": 17,
+          "callee": "Counter",
+          "expression": "Counter((case['line'] for case in found))"
+        },
+        {
+          "line": 120,
+          "column": 18,
+          "callee": "Counter",
+          "expression": "Counter()"
+        },
+        {
+          "line": 122,
+          "column": 19,
+          "callee": "case.pop",
+          "expression": "case.pop('line')"
+        },
+        {
+          "line": 123,
+          "column": 12,
+          "callee": "case.pop",
+          "expression": "case.pop('column')"
+        },
+        {
+          "line": 124,
+          "column": 39,
+          "callee": "str",
+          "expression": "str(line)"
+        },
+        {
+          "line": 126,
+          "column": 36,
+          "callee": "str",
+          "expression": "str(ordinal[line])"
+        },
+        {
+          "line": 129,
+          "column": 12,
+          "callee": "validate_binding",
+          "expression": "validate_binding(found, entrypoint)"
+        },
+        {
+          "line": 135,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError(str(exc))"
+        },
+        {
+          "line": 135,
+          "column": 29,
+          "callee": "str",
+          "expression": "str(exc)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:discover.visit",
+      "qualified_name": "discover.visit",
+      "definition_ordinal": 1,
+      "line": 100,
+      "end_line": 115,
+      "ast_sha256": "087afd725f5de5013eddeb83fd417095ce29f578fc9830f7da0f3bced5f26ecf",
+      "code_lines": 16,
+      "cc_proxy": 6,
+      "mass_proxy": 24.0,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "For": 1,
+        "If": 4
+      },
+      "call_sites": [
+        {
+          "line": 102,
+          "column": 19,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.FunctionDef)"
+        },
+        {
+          "line": 104,
+          "column": 30,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('decorators are outside the test grammar')"
+        },
+        {
+          "line": 105,
+          "column": 20,
+          "callee": "visit",
+          "expression": "visit(node.body)"
+        },
+        {
+          "line": 107,
+          "column": 19,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.Assert)"
+        },
+        {
+          "line": 108,
+          "column": 27,
+          "callee": "parse_assert",
+          "expression": "parse_assert(node)"
+        },
+        {
+          "line": 109,
+          "column": 21,
+          "callee": "isinstance",
+          "expression": "isinstance(node, ast.Try)"
+        },
+        {
+          "line": 110,
+          "column": 27,
+          "callee": "parse_raise",
+          "expression": "parse_raise(node)"
+        },
+        {
+          "line": 112,
+          "column": 26,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('unsupported statement on line ' + str(node.lineno))"
+        },
+        {
+          "line": 112,
+          "column": 76,
+          "callee": "str",
+          "expression": "str(node.lineno)"
+        },
+        {
+          "line": 113,
+          "column": 16,
+          "callee": "case.update",
+          "expression": "case.update(line=node.lineno, column=node.col_offset, streams=stream_expectations(node.lineno, comments))"
+        },
+        {
+          "line": 114,
+          "column": 36,
+          "callee": "stream_expectations",
+          "expression": "stream_expectations(node.lineno, comments)"
+        },
+        {
+          "line": 115,
+          "column": 16,
+          "callee": "found.append",
+          "expression": "found.append(case)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:validate_entrypoint",
+      "qualified_name": "validate_entrypoint",
+      "definition_ordinal": 1,
+      "line": 138,
+      "end_line": 140,
+      "ast_sha256": "dab32fc82daa60c420f66242cca832f957303327fb646a532506594d903da95e",
+      "code_lines": 3,
+      "cc_proxy": 4,
+      "mass_proxy": 6.928203230275509,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 1,
+        "BoolOp": 1,
+        "comprehension": 1
+      },
+      "call_sites": [
+        {
+          "line": 139,
+          "column": 29,
+          "callee": "all",
+          "expression": "all((part.isidentifier() for part in entrypoint.split('.')))"
+        },
+        {
+          "line": 139,
+          "column": 33,
+          "callee": "part.isidentifier",
+          "expression": "part.isidentifier()"
+        },
+        {
+          "line": 139,
+          "column": 65,
+          "callee": "entrypoint.split",
+          "expression": "entrypoint.split('.')"
+        },
+        {
+          "line": 140,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('entrypoint must be a function or dotted method name')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/discovery.py:validate_binding",
+      "qualified_name": "validate_binding",
+      "definition_ordinal": 1,
+      "line": 143,
+      "end_line": 147,
+      "ast_sha256": "4ddda3d75fadd7225c47e4ffdab9fa5cf4188f43879e273c8e44cabbd18c312a",
+      "code_lines": 5,
+      "cc_proxy": 3,
+      "mass_proxy": 6.708203932499369,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 1,
+        "comprehension": 1
+      },
+      "call_sites": [
+        {
+          "line": 144,
+          "column": 4,
+          "callee": "validate_entrypoint",
+          "expression": "validate_entrypoint(entrypoint)"
+        },
+        {
+          "line": 145,
+          "column": 25,
+          "callee": "entrypoint.rsplit",
+          "expression": "entrypoint.rsplit('.', 1)"
+        },
+        {
+          "line": 146,
+          "column": 7,
+          "callee": "any",
+          "expression": "any((case['call_name'] not in names for case in cases))"
+        },
+        {
+          "line": 147,
+          "column": 14,
+          "callee": "DiscoveryError",
+          "expression": "DiscoveryError('test call does not match the selected entrypoint')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/execution.py:error_result",
+      "qualified_name": "error_result",
+      "definition_ordinal": 1,
+      "line": 13,
+      "end_line": 14,
+      "ast_sha256": "fd0ca21195cf33130e93d4187920f53dda3444ba7533835f93847c5881e6e389",
+      "code_lines": 2,
+      "cc_proxy": 1,
+      "mass_proxy": 1.4142135623730951,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 14,
+          "column": 55,
+          "callee": "list",
+          "expression": "list(ids)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/execution.py:reconcile",
+      "qualified_name": "reconcile",
+      "definition_ordinal": 1,
+      "line": 17,
+      "end_line": 32,
+      "ast_sha256": "10506c68d512f14709f08dab84c8b7500e5f102c0a7996dcd3a0a776da3aec0d",
+      "code_lines": 16,
+      "cc_proxy": 16,
+      "mass_proxy": 64.0,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 3,
+        "BoolOp": 5,
+        "comprehension": 3,
+        "IfExp": 2
+      },
+      "call_sites": [
+        {
+          "line": 18,
+          "column": 11,
+          "callee": "isinstance",
+          "expression": "isinstance(progress, dict)"
+        },
+        {
+          "line": 19,
+          "column": 15,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 20,
+          "column": 21,
+          "callee": "progress.get",
+          "expression": "progress.get('passed', [])"
+        },
+        {
+          "line": 20,
+          "column": 49,
+          "callee": "progress.get",
+          "expression": "progress.get('failed', [])"
+        },
+        {
+          "line": 21,
+          "column": 11,
+          "callee": "isinstance",
+          "expression": "isinstance(passed, list)"
+        },
+        {
+          "line": 21,
+          "column": 43,
+          "callee": "isinstance",
+          "expression": "isinstance(failed, list)"
+        },
+        {
+          "line": 22,
+          "column": 15,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 24,
+          "column": 8,
+          "callee": "any",
+          "expression": "any((not isinstance(item, str) or item not in ids for item in observed))"
+        },
+        {
+          "line": 24,
+          "column": 16,
+          "callee": "isinstance",
+          "expression": "isinstance(item, str)"
+        },
+        {
+          "line": 25,
+          "column": 15,
+          "callee": "len",
+          "expression": "len(set(observed))"
+        },
+        {
+          "line": 25,
+          "column": 19,
+          "callee": "set",
+          "expression": "set(observed)"
+        },
+        {
+          "line": 25,
+          "column": 37,
+          "callee": "len",
+          "expression": "len(observed)"
+        },
+        {
+          "line": 26,
+          "column": 15,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 27,
+          "column": 15,
+          "callee": "set",
+          "expression": "set(passed)"
+        },
+        {
+          "line": 28,
+          "column": 15,
+          "callee": "progress.get",
+          "expression": "progress.get('complete')"
+        },
+        {
+          "line": 28,
+          "column": 52,
+          "callee": "len",
+          "expression": "len(observed)"
+        },
+        {
+          "line": 28,
+          "column": 69,
+          "callee": "len",
+          "expression": "len(ids)"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "error_result(ids)",
+          "sites": [
+            {
+              "line": 19,
+              "column": 15
+            },
+            {
+              "line": 22,
+              "column": 15
+            },
+            {
+              "line": 26,
+              "column": 15
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        },
+        {
+          "expression": "len(observed)",
+          "sites": [
+            {
+              "line": 25,
+              "column": 37
+            },
+            {
+              "line": 28,
+              "column": 52
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/execution.py:run_tests",
+      "qualified_name": "run_tests",
+      "definition_ordinal": 1,
+      "line": 35,
+      "end_line": 75,
+      "ast_sha256": "1fffb8bb23ce9d7fc19a84ac5b4039232f9ff85166cfcf75cf4788f0b6ff5f54",
+      "code_lines": 41,
+      "cc_proxy": 10,
+      "mass_proxy": 64.03124237432849,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "ExceptHandler": 4,
+        "comprehension": 1,
+        "If": 4
+      },
+      "call_sites": [
+        {
+          "line": 37,
+          "column": 16,
+          "callee": "discover",
+          "expression": "discover(tests_dir)"
+        },
+        {
+          "line": 39,
+          "column": 15,
+          "callee": "error_result",
+          "expression": "error_result()"
+        },
+        {
+          "line": 42,
+          "column": 17,
+          "callee": "(Path(tests_dir) / ('tester.' + EXTENSIONS[language])).resolve",
+          "expression": "(Path(tests_dir) / ('tester.' + EXTENSIONS[language])).resolve()"
+        },
+        {
+          "line": 42,
+          "column": 18,
+          "callee": "Path",
+          "expression": "Path(tests_dir)"
+        },
+        {
+          "line": 43,
+          "column": 15,
+          "callee": "tester.is_file",
+          "expression": "tester.is_file()"
+        },
+        {
+          "line": 44,
+          "column": 19,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 45,
+          "column": 17,
+          "callee": "read_config",
+          "expression": "read_config(tester, language)"
+        },
+        {
+          "line": 46,
+          "column": 8,
+          "callee": "validate_binding",
+          "expression": "validate_binding(cases, config['entrypoint'])"
+        },
+        {
+          "line": 47,
+          "column": 19,
+          "callee": "Path(solution_path).resolve",
+          "expression": "Path(solution_path).resolve()"
+        },
+        {
+          "line": 47,
+          "column": 19,
+          "callee": "Path",
+          "expression": "Path(solution_path)"
+        },
+        {
+          "line": 48,
+          "column": 15,
+          "callee": "solution.is_file",
+          "expression": "solution.is_file()"
+        },
+        {
+          "line": 49,
+          "column": 19,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 51,
+          "column": 39,
+          "callee": "str",
+          "expression": "str(tester)"
+        },
+        {
+          "line": 53,
+          "column": 19,
+          "callee": "shutil.which",
+          "expression": "shutil.which('node')"
+        },
+        {
+          "line": 55,
+          "column": 23,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        },
+        {
+          "line": 56,
+          "column": 75,
+          "callee": "str",
+          "expression": "str(tester)"
+        },
+        {
+          "line": 57,
+          "column": 13,
+          "callee": "tempfile.TemporaryDirectory",
+          "expression": "tempfile.TemporaryDirectory(prefix='babel-goat-')"
+        },
+        {
+          "line": 58,
+          "column": 26,
+          "callee": "Path",
+          "expression": "Path(temporary)"
+        },
+        {
+          "line": 59,
+          "column": 12,
+          "callee": "command.extend",
+          "expression": "command.extend([str(solution), str(result_path)])"
+        },
+        {
+          "line": 59,
+          "column": 28,
+          "callee": "str",
+          "expression": "str(solution)"
+        },
+        {
+          "line": 59,
+          "column": 43,
+          "callee": "str",
+          "expression": "str(result_path)"
+        },
+        {
+          "line": 62,
+          "column": 26,
+          "callee": "subprocess.run",
+          "expression": "subprocess.run(command, input=json.dumps({'cases': cases}), text=True, encoding='utf-8', errors='replace', stdout=subprocess.PIPE, stderr=subprocess.PIPE, cwd=solution.parent, timeout=timeout)"
+        },
+        {
+          "line": 62,
+          "column": 56,
+          "callee": "json.dumps",
+          "expression": "json.dumps({'cases': cases})"
+        },
+        {
+          "line": 70,
+          "column": 27,
+          "callee": "json.loads",
+          "expression": "json.loads(result_path.read_text(encoding='utf-8'))"
+        },
+        {
+          "line": 70,
+          "column": 38,
+          "callee": "result_path.read_text",
+          "expression": "result_path.read_text(encoding='utf-8')"
+        },
+        {
+          "line": 73,
+          "column": 19,
+          "callee": "reconcile",
+          "expression": "reconcile(ids, progress, failed)"
+        },
+        {
+          "line": 75,
+          "column": 15,
+          "callee": "error_result",
+          "expression": "error_result(ids)"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "error_result(ids)",
+          "sites": [
+            {
+              "line": 44,
+              "column": 19
+            },
+            {
+              "line": 49,
+              "column": 19
+            },
+            {
+              "line": 55,
+              "column": 23
+            },
+            {
+              "line": 75,
+              "column": 15
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        },
+        {
+          "expression": "str(tester)",
+          "sites": [
+            {
+              "line": 51,
+              "column": 39
+            },
+            {
+              "line": 56,
+              "column": 75
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/generation.py:generate",
+      "qualified_name": "generate",
+      "definition_ordinal": 1,
+      "line": 13,
+      "end_line": 42,
+      "ast_sha256": "274f71cf5fc48b9966cf9e95d6765777330ac68192bdb34c9caa50afc455596e",
+      "code_lines": 30,
+      "cc_proxy": 4,
+      "mass_proxy": 21.908902300206645,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "IfExp": 1,
+        "If": 2
+      },
+      "call_sites": [
+        {
+          "line": 14,
+          "column": 4,
+          "callee": "validate_entrypoint",
+          "expression": "validate_entrypoint(entrypoint)"
+        },
+        {
+          "line": 15,
+          "column": 12,
+          "callee": "discover",
+          "expression": "discover(tests_dir, entrypoint)"
+        },
+        {
+          "line": 17,
+          "column": 16,
+          "callee": "Path",
+          "expression": "Path(__file__)"
+        },
+        {
+          "line": 19,
+          "column": 13,
+          "callee": "(templates / template).read_text",
+          "expression": "(templates / template).read_text(encoding='utf-8')"
+        },
+        {
+          "line": 20,
+          "column": 18,
+          "callee": "json.dumps",
+          "expression": "json.dumps(config, ensure_ascii=True, separators=(',', ':'))"
+        },
+        {
+          "line": 21,
+          "column": 17,
+          "callee": "json.dumps",
+          "expression": "json.dumps(cases, ensure_ascii=True, separators=(',', ':'))"
+        },
+        {
+          "line": 22,
+          "column": 13,
+          "callee": "source.replace",
+          "expression": "source.replace('__CONFIG_JSON__', config_json)"
+        },
+        {
+          "line": 24,
+          "column": 17,
+          "callee": "source.replace",
+          "expression": "source.replace('__CONFIG_LITERAL__', repr(config_json))"
+        },
+        {
+          "line": 24,
+          "column": 54,
+          "callee": "repr",
+          "expression": "repr(config_json)"
+        },
+        {
+          "line": 25,
+          "column": 17,
+          "callee": "source.replace",
+          "expression": "source.replace('__CASES_LITERAL__', repr(cases_json))"
+        },
+        {
+          "line": 25,
+          "column": 53,
+          "callee": "repr",
+          "expression": "repr(cases_json)"
+        },
+        {
+          "line": 27,
+          "column": 17,
+          "callee": "source.replace",
+          "expression": "source.replace('__CASES_JSON__', cases_json)"
+        },
+        {
+          "line": 28,
+          "column": 13,
+          "callee": "Path",
+          "expression": "Path(tests_dir)"
+        },
+        {
+          "line": 31,
+          "column": 13,
+          "callee": "tempfile.NamedTemporaryFile",
+          "expression": "tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', newline='\\n', prefix='.babel-goat-', dir=target.parent, delete=False)"
+        },
+        {
+          "line": 34,
+          "column": 24,
+          "callee": "Path",
+          "expression": "Path(stream.name)"
+        },
+        {
+          "line": 35,
+          "column": 12,
+          "callee": "stream.write",
+          "expression": "stream.write(source)"
+        },
+        {
+          "line": 36,
+          "column": 12,
+          "callee": "stream.flush",
+          "expression": "stream.flush()"
+        },
+        {
+          "line": 37,
+          "column": 12,
+          "callee": "os.fsync",
+          "expression": "os.fsync(stream.fileno())"
+        },
+        {
+          "line": 37,
+          "column": 21,
+          "callee": "stream.fileno",
+          "expression": "stream.fileno()"
+        },
+        {
+          "line": 38,
+          "column": 8,
+          "callee": "os.replace",
+          "expression": "os.replace(temporary, target)"
+        },
+        {
+          "line": 41,
+          "column": 12,
+          "callee": "temporary.unlink",
+          "expression": "temporary.unlink(missing_ok=True)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/generation.py:read_config",
+      "qualified_name": "read_config",
+      "definition_ordinal": 1,
+      "line": 45,
+      "end_line": 55,
+      "ast_sha256": "843426950d7d2ada3153cf1d2c00d86e1993aca2f1b07ece4e2c772c8361db80",
+      "code_lines": 11,
+      "cc_proxy": 7,
+      "mass_proxy": 23.2163735324878,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "comprehension": 2,
+        "If": 2,
+        "BoolOp": 1
+      },
+      "call_sites": [
+        {
+          "line": 46,
+          "column": 9,
+          "callee": "Path(tester).open",
+          "expression": "Path(tester).open(encoding='utf-8')"
+        },
+        {
+          "line": 46,
+          "column": 9,
+          "callee": "Path",
+          "expression": "Path(tester)"
+        },
+        {
+          "line": 47,
+          "column": 18,
+          "callee": "stream.readline",
+          "expression": "stream.readline()"
+        },
+        {
+          "line": 47,
+          "column": 45,
+          "callee": "range",
+          "expression": "range(3)"
+        },
+        {
+          "line": 48,
+          "column": 15,
+          "callee": "line.split(MARKER, 1)[1].strip",
+          "expression": "line.split(MARKER, 1)[1].strip()"
+        },
+        {
+          "line": 48,
+          "column": 15,
+          "callee": "line.split",
+          "expression": "line.split(MARKER, 1)"
+        },
+        {
+          "line": 49,
+          "column": 7,
+          "callee": "len",
+          "expression": "len(matches)"
+        },
+        {
+          "line": 50,
+          "column": 14,
+          "callee": "ValueError",
+          "expression": "ValueError('tester is not a generated Babel Code Goat artifact')"
+        },
+        {
+          "line": 51,
+          "column": 13,
+          "callee": "json.loads",
+          "expression": "json.loads(matches[0])"
+        },
+        {
+          "line": 52,
+          "column": 7,
+          "callee": "config.get",
+          "expression": "config.get('version')"
+        },
+        {
+          "line": 52,
+          "column": 37,
+          "callee": "config.get",
+          "expression": "config.get('language')"
+        },
+        {
+          "line": 53,
+          "column": 14,
+          "callee": "ValueError",
+          "expression": "ValueError('tester metadata does not match target language')"
+        },
+        {
+          "line": 54,
+          "column": 4,
+          "callee": "validate_entrypoint",
+          "expression": "validate_entrypoint(config.get('entrypoint'))"
+        },
+        {
+          "line": 54,
+          "column": 24,
+          "callee": "config.get",
+          "expression": "config.get('entrypoint')"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:decode",
+      "qualified_name": "decode",
+      "definition_ordinal": 1,
+      "line": 20,
+      "end_line": 35,
+      "ast_sha256": "b3cfab2a9df05267bbfd5d3dc4b400eb2f493650253ffbd88ad44e66c4995953",
+      "code_lines": 16,
+      "cc_proxy": 10,
+      "mass_proxy": 40.0,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 6,
+        "comprehension": 2,
+        "IfExp": 1
+      },
+      "call_sites": [
+        {
+          "line": 27,
+          "column": 15,
+          "callee": "int",
+          "expression": "int(value['v'])"
+        },
+        {
+          "line": 29,
+          "column": 15,
+          "callee": "float",
+          "expression": "float(value['v'])"
+        },
+        {
+          "line": 31,
+          "column": 17,
+          "callee": "decode",
+          "expression": "decode(item)"
+        },
+        {
+          "line": 32,
+          "column": 15,
+          "callee": "tuple",
+          "expression": "tuple(items)"
+        },
+        {
+          "line": 34,
+          "column": 21,
+          "callee": "decode",
+          "expression": "decode(item)"
+        },
+        {
+          "line": 35,
+          "column": 10,
+          "callee": "ValueError",
+          "expression": "ValueError('unsupported encoded value')"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "decode(item)",
+          "sites": [
+            {
+              "line": 31,
+              "column": 17
+            },
+            {
+              "line": 34,
+              "column": 21
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:deep_equal",
+      "qualified_name": "deep_equal",
+      "definition_ordinal": 1,
+      "line": 38,
+      "end_line": 47,
+      "ast_sha256": "b4f050ef936c665c00d517e66ba94d6db6a28be14880584ebb2c5e551f983cd1",
+      "code_lines": 10,
+      "cc_proxy": 12,
+      "mass_proxy": 37.94733192202055,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "If": 3,
+        "BoolOp": 4,
+        "comprehension": 2
+      },
+      "call_sites": [
+        {
+          "line": 39,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(expected, (list, tuple))"
+        },
+        {
+          "line": 40,
+          "column": 16,
+          "callee": "isinstance",
+          "expression": "isinstance(actual, (list, tuple))"
+        },
+        {
+          "line": 40,
+          "column": 54,
+          "callee": "len",
+          "expression": "len(actual)"
+        },
+        {
+          "line": 40,
+          "column": 69,
+          "callee": "len",
+          "expression": "len(expected)"
+        },
+        {
+          "line": 41,
+          "column": 20,
+          "callee": "all",
+          "expression": "all((deep_equal(a, b) for a, b in zip(actual, expected)))"
+        },
+        {
+          "line": 41,
+          "column": 24,
+          "callee": "deep_equal",
+          "expression": "deep_equal(a, b)"
+        },
+        {
+          "line": 41,
+          "column": 53,
+          "callee": "zip",
+          "expression": "zip(actual, expected)"
+        },
+        {
+          "line": 42,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(expected, dict)"
+        },
+        {
+          "line": 43,
+          "column": 16,
+          "callee": "isinstance",
+          "expression": "isinstance(actual, dict)"
+        },
+        {
+          "line": 43,
+          "column": 45,
+          "callee": "actual.keys",
+          "expression": "actual.keys()"
+        },
+        {
+          "line": 43,
+          "column": 62,
+          "callee": "expected.keys",
+          "expression": "expected.keys()"
+        },
+        {
+          "line": 44,
+          "column": 20,
+          "callee": "all",
+          "expression": "all((deep_equal(actual[key], item) for key, item in expected.items()))"
+        },
+        {
+          "line": 44,
+          "column": 24,
+          "callee": "deep_equal",
+          "expression": "deep_equal(actual[key], item)"
+        },
+        {
+          "line": 44,
+          "column": 71,
+          "callee": "expected.items",
+          "expression": "expected.items()"
+        },
+        {
+          "line": 45,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(expected, (bool, int, float))"
+        },
+        {
+          "line": 46,
+          "column": 15,
+          "callee": "isinstance",
+          "expression": "isinstance(actual, (bool, int, float))"
+        },
+        {
+          "line": 47,
+          "column": 11,
+          "callee": "type",
+          "expression": "type(actual)"
+        },
+        {
+          "line": 47,
+          "column": 27,
+          "callee": "type",
+          "expression": "type(expected)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:capture_streams",
+      "qualified_name": "capture_streams",
+      "definition_ordinal": 1,
+      "line": 51,
+      "end_line": 82,
+      "ast_sha256": "300c5c37e7cc84f7943fa44475f3a498db8528bccf9cc37946ee07f32a7c3dc8",
+      "code_lines": 32,
+      "cc_proxy": 8,
+      "mass_proxy": 45.254833995939045,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "For": 6,
+        "ExceptHandler": 1
+      },
+      "call_sites": [
+        {
+          "line": 54,
+          "column": 13,
+          "callee": "os.dup",
+          "expression": "os.dup(1)"
+        },
+        {
+          "line": 54,
+          "column": 24,
+          "callee": "os.dup",
+          "expression": "os.dup(2)"
+        },
+        {
+          "line": 56,
+          "column": 13,
+          "callee": "tempfile.TemporaryFile",
+          "expression": "tempfile.TemporaryFile()"
+        },
+        {
+          "line": 56,
+          "column": 39,
+          "callee": "tempfile.TemporaryFile",
+          "expression": "tempfile.TemporaryFile()"
+        },
+        {
+          "line": 60,
+          "column": 12,
+          "callee": "stream.flush",
+          "expression": "stream.flush()"
+        },
+        {
+          "line": 61,
+          "column": 34,
+          "callee": "zip",
+          "expression": "zip((1, 2), files)"
+        },
+        {
+          "line": 62,
+          "column": 12,
+          "callee": "os.dup2",
+          "expression": "os.dup2(stream.fileno(), descriptor)"
+        },
+        {
+          "line": 62,
+          "column": 20,
+          "callee": "stream.fileno",
+          "expression": "stream.fileno()"
+        },
+        {
+          "line": 63,
+          "column": 12,
+          "callee": "wrappers.append",
+          "expression": "wrappers.append(io.TextIOWrapper(os.fdopen(os.dup(descriptor), 'wb'), encoding='utf-8', newline='', write_through=True))"
+        },
+        {
+          "line": 63,
+          "column": 28,
+          "callee": "io.TextIOWrapper",
+          "expression": "io.TextIOWrapper(os.fdopen(os.dup(descriptor), 'wb'), encoding='utf-8', newline='', write_through=True)"
+        },
+        {
+          "line": 63,
+          "column": 45,
+          "callee": "os.fdopen",
+          "expression": "os.fdopen(os.dup(descriptor), 'wb')"
+        },
+        {
+          "line": 63,
+          "column": 55,
+          "callee": "os.dup",
+          "expression": "os.dup(descriptor)"
+        },
+        {
+          "line": 70,
+          "column": 16,
+          "callee": "wrapper.flush",
+          "expression": "wrapper.flush()"
+        },
+        {
+          "line": 74,
+          "column": 35,
+          "callee": "zip",
+          "expression": "zip((1, 2), saved)"
+        },
+        {
+          "line": 75,
+          "column": 12,
+          "callee": "os.dup2",
+          "expression": "os.dup2(restore, descriptor)"
+        },
+        {
+          "line": 76,
+          "column": 12,
+          "callee": "os.close",
+          "expression": "os.close(restore)"
+        },
+        {
+          "line": 77,
+          "column": 28,
+          "callee": "zip",
+          "expression": "zip(('stdout', 'stderr'), files)"
+        },
+        {
+          "line": 78,
+          "column": 12,
+          "callee": "stream.seek",
+          "expression": "stream.seek(0)"
+        },
+        {
+          "line": 79,
+          "column": 29,
+          "callee": "stream.read().decode",
+          "expression": "stream.read().decode('utf-8', errors='replace')"
+        },
+        {
+          "line": 79,
+          "column": 29,
+          "callee": "stream.read",
+          "expression": "stream.read()"
+        },
+        {
+          "line": 80,
+          "column": 12,
+          "callee": "stream.close",
+          "expression": "stream.close()"
+        },
+        {
+          "line": 82,
+          "column": 12,
+          "callee": "wrapper.close",
+          "expression": "wrapper.close()"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "tempfile.TemporaryFile()",
+          "sites": [
+            {
+              "line": 56,
+              "column": 13
+            },
+            {
+              "line": 56,
+              "column": 39
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:load_solution",
+      "qualified_name": "load_solution",
+      "definition_ordinal": 1,
+      "line": 85,
+      "end_line": 92,
+      "ast_sha256": "15cee3f354f3245d9f2f685659133b7468660a83d7131b1456d29fbb08b2f57a",
+      "code_lines": 8,
+      "cc_proxy": 1,
+      "mass_proxy": 2.8284271247461903,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 86,
+          "column": 4,
+          "callee": "sys.path.insert",
+          "expression": "sys.path.insert(0, str(Path(path).parent))"
+        },
+        {
+          "line": 86,
+          "column": 23,
+          "callee": "str",
+          "expression": "str(Path(path).parent)"
+        },
+        {
+          "line": 86,
+          "column": 27,
+          "callee": "Path",
+          "expression": "Path(path)"
+        },
+        {
+          "line": 87,
+          "column": 13,
+          "callee": "importlib.machinery.SourceFileLoader",
+          "expression": "importlib.machinery.SourceFileLoader('_babel_solution', path)"
+        },
+        {
+          "line": 88,
+          "column": 11,
+          "callee": "importlib.util.spec_from_loader",
+          "expression": "importlib.util.spec_from_loader(loader.name, loader)"
+        },
+        {
+          "line": 89,
+          "column": 13,
+          "callee": "importlib.util.module_from_spec",
+          "expression": "importlib.util.module_from_spec(spec)"
+        },
+        {
+          "line": 91,
+          "column": 4,
+          "callee": "loader.exec_module",
+          "expression": "loader.exec_module(module)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:bind_method",
+      "qualified_name": "bind_method",
+      "definition_ordinal": 1,
+      "line": 95,
+      "end_line": 106,
+      "ast_sha256": "cd10f4764fc4d4f388331f46af3d98b0776c34ab1f5d5ae8f1e8befc48225d16",
+      "code_lines": 12,
+      "cc_proxy": 6,
+      "mass_proxy": 20.784609690826528,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "If": 3,
+        "IfExp": 2
+      },
+      "call_sites": [
+        {
+          "line": 96,
+          "column": 11,
+          "callee": "inspect.isclass",
+          "expression": "inspect.isclass(candidate)"
+        },
+        {
+          "line": 97,
+          "column": 17,
+          "callee": "getattr",
+          "expression": "getattr(candidate, name, None)"
+        },
+        {
+          "line": 98,
+          "column": 25,
+          "callee": "callable",
+          "expression": "callable(method)"
+        },
+        {
+          "line": 99,
+          "column": 17,
+          "callee": "inspect.getattr_static",
+          "expression": "inspect.getattr_static(candidate, name, None)"
+        },
+        {
+          "line": 100,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(descriptor, (staticmethod, classmethod))"
+        },
+        {
+          "line": 101,
+          "column": 17,
+          "callee": "getattr",
+          "expression": "getattr(candidate, name)"
+        },
+        {
+          "line": 102,
+          "column": 9,
+          "callee": "callable",
+          "expression": "callable(descriptor)"
+        },
+        {
+          "line": 103,
+          "column": 17,
+          "callee": "getattr",
+          "expression": "getattr(candidate(), name)"
+        },
+        {
+          "line": 103,
+          "column": 25,
+          "callee": "candidate",
+          "expression": "candidate()"
+        },
+        {
+          "line": 106,
+          "column": 21,
+          "callee": "callable",
+          "expression": "callable(method)"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "callable(method)",
+          "sites": [
+            {
+              "line": 98,
+              "column": 25
+            },
+            {
+              "line": 106,
+              "column": 21
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:resolve_callable",
+      "qualified_name": "resolve_callable",
+      "definition_ordinal": 1,
+      "line": 109,
+      "end_line": 126,
+      "ast_sha256": "468639ee22ca2dd27b2904253933fac05b09415a7526ae0de16cd1460a9aa547",
+      "code_lines": 18,
+      "cc_proxy": 8,
+      "mass_proxy": 33.94112549695428,
+      "max_control_nesting": 3,
+      "decision_sources": {
+        "If": 5,
+        "For": 2
+      },
+      "call_sites": [
+        {
+          "line": 111,
+          "column": 16,
+          "callee": "name.split",
+          "expression": "name.split('.')"
+        },
+        {
+          "line": 114,
+          "column": 20,
+          "callee": "getattr",
+          "expression": "getattr(owner, part)"
+        },
+        {
+          "line": 115,
+          "column": 17,
+          "callee": "bind_method",
+          "expression": "bind_method(owner, parts[-1])"
+        },
+        {
+          "line": 118,
+          "column": 13,
+          "callee": "getattr",
+          "expression": "getattr(module, name, None)"
+        },
+        {
+          "line": 119,
+          "column": 7,
+          "callee": "callable",
+          "expression": "callable(direct)"
+        },
+        {
+          "line": 121,
+          "column": 21,
+          "callee": "vars(module).values",
+          "expression": "vars(module).values()"
+        },
+        {
+          "line": 121,
+          "column": 21,
+          "callee": "vars",
+          "expression": "vars(module)"
+        },
+        {
+          "line": 122,
+          "column": 11,
+          "callee": "inspect.isclass",
+          "expression": "inspect.isclass(candidate)"
+        },
+        {
+          "line": 123,
+          "column": 21,
+          "callee": "bind_method",
+          "expression": "bind_method(candidate, name)"
+        },
+        {
+          "line": 126,
+          "column": 10,
+          "callee": "ValueError",
+          "expression": "ValueError('no callable found for entrypoint ' + name)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:evaluate",
+      "qualified_name": "evaluate",
+      "definition_ordinal": 1,
+      "line": 129,
+      "end_line": 151,
+      "ast_sha256": "77a31d1cad404324c75a12e4915d903d3582cb80971be307f7cac805107b12fb",
+      "code_lines": 23,
+      "cc_proxy": 11,
+      "mass_proxy": 52.75414675643991,
+      "max_control_nesting": 4,
+      "decision_sources": {
+        "comprehension": 2,
+        "If": 5,
+        "ExceptHandler": 1,
+        "IfExp": 1,
+        "BoolOp": 1
+      },
+      "call_sites": [
+        {
+          "line": 132,
+          "column": 9,
+          "callee": "capture_streams",
+          "expression": "capture_streams()"
+        },
+        {
+          "line": 134,
+          "column": 21,
+          "callee": "function",
+          "expression": "function(*(decode(arg) for arg in case['args']))"
+        },
+        {
+          "line": 134,
+          "column": 32,
+          "callee": "decode",
+          "expression": "decode(arg)"
+        },
+        {
+          "line": 135,
+          "column": 15,
+          "callee": "inspect.isawaitable",
+          "expression": "inspect.isawaitable(actual)"
+        },
+        {
+          "line": 136,
+          "column": 25,
+          "callee": "asyncio.run",
+          "expression": "asyncio.run(actual)"
+        },
+        {
+          "line": 145,
+          "column": 17,
+          "callee": "bool",
+          "expression": "bool(actual)"
+        },
+        {
+          "line": 149,
+          "column": 16,
+          "callee": "deep_equal",
+          "expression": "deep_equal(actual, decode(case['expected']))"
+        },
+        {
+          "line": 149,
+          "column": 35,
+          "callee": "decode",
+          "expression": "decode(case['expected'])"
+        },
+        {
+          "line": 151,
+          "column": 22,
+          "callee": "all",
+          "expression": "all((streams[name] == text for name, text in case['streams'].items()))"
+        },
+        {
+          "line": 151,
+          "column": 66,
+          "callee": "case['streams'].items",
+          "expression": "case['streams'].items()"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:persist",
+      "qualified_name": "persist",
+      "definition_ordinal": 1,
+      "line": 154,
+      "end_line": 157,
+      "ast_sha256": "554c364b7b4bc453fd1fbb1f1a443a1b0ead4a3c156c73840da7ac267c430b02",
+      "code_lines": 4,
+      "cc_proxy": 1,
+      "mass_proxy": 2.0,
+      "max_control_nesting": 0,
+      "decision_sources": {},
+      "call_sites": [
+        {
+          "line": 155,
+          "column": 16,
+          "callee": "path.with_suffix",
+          "expression": "path.with_suffix('.tmp')"
+        },
+        {
+          "line": 156,
+          "column": 4,
+          "callee": "temporary.write_text",
+          "expression": "temporary.write_text(json.dumps(progress), encoding='utf-8')"
+        },
+        {
+          "line": 156,
+          "column": 25,
+          "callee": "json.dumps",
+          "expression": "json.dumps(progress)"
+        },
+        {
+          "line": 157,
+          "column": 4,
+          "callee": "os.replace",
+          "expression": "os.replace(temporary, path)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/templates/python_tester.py:main",
+      "qualified_name": "main",
+      "definition_ordinal": 1,
+      "line": 160,
+      "end_line": 179,
+      "ast_sha256": "e6690b4d2dd4ea23a5343f0023a55e2d5f2fa6d732a33ae205be1ca79a8b38e8",
+      "code_lines": 20,
+      "cc_proxy": 5,
+      "mass_proxy": 22.360679774997898,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "IfExp": 2,
+        "For": 1,
+        "ExceptHandler": 1
+      },
+      "call_sites": [
+        {
+          "line": 162,
+          "column": 13,
+          "callee": "Path",
+          "expression": "Path(result)"
+        },
+        {
+          "line": 164,
+          "column": 4,
+          "callee": "persist",
+          "expression": "persist(result, progress)"
+        },
+        {
+          "line": 166,
+          "column": 18,
+          "callee": "sys.stdin.read",
+          "expression": "sys.stdin.read()"
+        },
+        {
+          "line": 167,
+          "column": 16,
+          "callee": "json.loads",
+          "expression": "json.loads(request)"
+        },
+        {
+          "line": 168,
+          "column": 13,
+          "callee": "capture_streams",
+          "expression": "capture_streams()"
+        },
+        {
+          "line": 169,
+          "column": 21,
+          "callee": "load_solution",
+          "expression": "load_solution(solution)"
+        },
+        {
+          "line": 170,
+          "column": 23,
+          "callee": "resolve_callable",
+          "expression": "resolve_callable(module, CONFIG['entrypoint'])"
+        },
+        {
+          "line": 172,
+          "column": 21,
+          "callee": "evaluate",
+          "expression": "evaluate(case, function)"
+        },
+        {
+          "line": 173,
+          "column": 12,
+          "callee": "progress['passed' if passed else 'failed'].append",
+          "expression": "progress['passed' if passed else 'failed'].append(case['id'])"
+        },
+        {
+          "line": 174,
+          "column": 12,
+          "callee": "persist",
+          "expression": "persist(result, progress)"
+        },
+        {
+          "line": 176,
+          "column": 8,
+          "callee": "persist",
+          "expression": "persist(result, progress)"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "persist(result, progress)",
+          "sites": [
+            {
+              "line": 164,
+              "column": 4
+            },
+            {
+              "line": 174,
+              "column": 12
+            },
+            {
+              "line": 176,
+              "column": 8
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "babel_goat/values.py:encode_literal",
+      "qualified_name": "encode_literal",
+      "definition_ordinal": 1,
+      "line": 10,
+      "end_line": 15,
+      "ast_sha256": "2cc63a59892924a8e62c2b95aeae91b0d027705880bd9bce5ce45908b8652267",
+      "code_lines": 6,
+      "cc_proxy": 2,
+      "mass_proxy": 4.898979485566356,
+      "max_control_nesting": 1,
+      "decision_sources": {
+        "ExceptHandler": 1
+      },
+      "call_sites": [
+        {
+          "line": 12,
+          "column": 16,
+          "callee": "ast.literal_eval",
+          "expression": "ast.literal_eval(node)"
+        },
+        {
+          "line": 14,
+          "column": 14,
+          "callee": "ValueErrorInSpec",
+          "expression": "ValueErrorInSpec('argument and expected values must be literals')"
+        },
+        {
+          "line": 15,
+          "column": 11,
+          "callee": "encode_value",
+          "expression": "encode_value(value)"
+        }
+      ],
+      "repeated_call_syntax": []
+    },
+    {
+      "id": "babel_goat/values.py:encode_value",
+      "qualified_name": "encode_value",
+      "definition_ordinal": 1,
+      "line": 18,
+      "end_line": 36,
+      "ast_sha256": "43f4217724203f7ea05fdb84ca0f11872a4e518979d10bde04d8f48c9178230b",
+      "code_lines": 19,
+      "cc_proxy": 13,
+      "mass_proxy": 56.665686266028764,
+      "max_control_nesting": 2,
+      "decision_sources": {
+        "If": 8,
+        "IfExp": 1,
+        "comprehension": 3
+      },
+      "call_sites": [
+        {
+          "line": 21,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, bool)"
+        },
+        {
+          "line": 23,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, int)"
+        },
+        {
+          "line": 24,
+          "column": 33,
+          "callee": "str",
+          "expression": "str(value)"
+        },
+        {
+          "line": 25,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, float)"
+        },
+        {
+          "line": 26,
+          "column": 35,
+          "callee": "repr",
+          "expression": "repr(value)"
+        },
+        {
+          "line": 27,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, str)"
+        },
+        {
+          "line": 29,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, (list, tuple))"
+        },
+        {
+          "line": 30,
+          "column": 32,
+          "callee": "isinstance",
+          "expression": "isinstance(value, tuple)"
+        },
+        {
+          "line": 31,
+          "column": 22,
+          "callee": "encode_value",
+          "expression": "encode_value(item)"
+        },
+        {
+          "line": 32,
+          "column": 7,
+          "callee": "isinstance",
+          "expression": "isinstance(value, dict)"
+        },
+        {
+          "line": 33,
+          "column": 11,
+          "callee": "any",
+          "expression": "any((not isinstance(key, str) for key in value))"
+        },
+        {
+          "line": 33,
+          "column": 19,
+          "callee": "isinstance",
+          "expression": "isinstance(key, str)"
+        },
+        {
+          "line": 34,
+          "column": 18,
+          "callee": "ValueErrorInSpec",
+          "expression": "ValueErrorInSpec('dictionary keys must be strings')"
+        },
+        {
+          "line": 35,
+          "column": 41,
+          "callee": "encode_value",
+          "expression": "encode_value(item)"
+        },
+        {
+          "line": 35,
+          "column": 78,
+          "callee": "value.items",
+          "expression": "value.items()"
+        },
+        {
+          "line": 36,
+          "column": 10,
+          "callee": "ValueErrorInSpec",
+          "expression": "ValueErrorInSpec('unsupported literal type: ' + type(value).__name__)"
+        },
+        {
+          "line": 36,
+          "column": 58,
+          "callee": "type",
+          "expression": "type(value)"
+        }
+      ],
+      "repeated_call_syntax": [
+        {
+          "expression": "encode_value(item)",
+          "sites": [
+            {
+              "line": 31,
+              "column": 22
+            },
+            {
+              "line": 35,
+              "column": 41
+            }
+          ],
+          "status": "REQUIRES_VALUE_EFFECT_AND_EXECUTION_EVIDENCE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "skills": [
+    {
+      "path": "skills/architectural-decomposition/SKILL.md",
+      "sha256": "57834bd202fe7f88271b97df20b9fa7314b510eabb43997e5644cc285c75b496",
+      "name": "architectural-decomposition",
+      "description": "Reconsider responsibility boundaries when evolving code accumulates interacting policies, repeated preparation, compatibility branches, or costly changes; justify decomposition through behavior, ownership and concrete change scenarios rather than metric targets.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/architecture-and-temporal-debt/SKILL.md",
+      "sha256": "d3ba4e34460e1d60c315ee1b0c0caa9f9514a1e698fea4558e162ca9b2d6197e",
+      "name": "architecture-and-temporal-debt",
+      "description": "architecture and temporal debt",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/audit-analysis-findings/SKILL.md",
+      "sha256": "789b95806b7afdcd3314ef58177e58f50674b77bbab59959f9a8bc49d63e6631",
+      "name": "audit-analysis-findings",
+      "description": "Assess whether analysis findings identify a justified engineering responsibility or useful hypothesis, and whether acting on them improves outcomes rather than generating noise or metric-driven changes.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/audit-tool-capabilities/SKILL.md",
+      "sha256": "47c8a74d07d0e1d56c1048cc45f1ef74fe3f36c6c7acfb07dc1433bfffa62040",
+      "name": "audit-tool-capabilities",
+      "description": "Determine whether an engineering analysis tool can answer the actual question it is being used for, by inspecting its implementation, coverage, assumptions and discriminating capability probes.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/audit-tool-operation/SKILL.md",
+      "sha256": "0ea942a0b39c9721c6515a28fe4bf3f46e683aaef81cbc89f2505c2f9d32b4eb",
+      "name": "audit-tool-operation",
+      "description": "Audit whether engineering tools are reachable, reproducible and trustworthy in the agent's actual environment, including evidence integrity, state transitions, failure reporting and operational cost.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/blue-team/SKILL.md",
+      "sha256": "4a1b446bda2e2ca37a5c89e44cea2cac50d9c008d5b6a409302858c95f80389a",
+      "name": "blue-team",
+      "description": "Blue team: defensive design and resilience response",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/boundary-control-externality/SKILL.md",
+      "sha256": "b0266d70099a00869a6acec56610c1722cce234b66425e856a93589190a46423",
+      "name": "boundary-control-externality",
+      "description": "boundary control externality",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/classification-contracts/SKILL.md",
+      "sha256": "d84153bb678b560c0c4ea77334fade3ded4210bf5e03e6b2ed4fd6ff2b753f58",
+      "name": "classification-contracts",
+      "description": "Establish and validate category membership for statuses, outcomes, policies, routing, permissions, or diagnostics when choosing the wrong class changes externally observable behavior.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/concurrency-and-distribution/SKILL.md",
+      "sha256": "7f6a1e476d411da05508c5e15d55315032ad2ddc6d6837bea104c639a33dce05",
+      "name": "concurrency-and-distribution",
+      "description": "concurrency and distribution",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/consumer-outcomes/SKILL.md",
+      "sha256": "b99001cc133a42574f581ac94304bb4c247072643da70ca56b278e23758c4328",
+      "name": "consumer-outcomes",
+      "description": "consumer outcomes",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/contract-grounding/SKILL.md",
+      "sha256": "058ab9ccd972c19a4d7ec09f8f7e9fd62eb7977236fda620e7488ac8648d85de",
+      "name": "contract-grounding",
+      "description": "Derive and validate observable engineering obligations when interface behavior, domain semantics, or consumer expectations could otherwise be decided by assumptions or implementation preference.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/contract-interpretation/SKILL.md",
+      "sha256": "252f8319b0fa32ec7b56ff44391ab520cecb4739e32b70abf2df53bd9290ac42",
+      "name": "contract-interpretation",
+      "description": "contract interpretation",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/counterfactual-and-falsification/SKILL.md",
+      "sha256": "06182a7909349dd973398969286c35e47b7bc67dfffb7cb3e962e4a6b3710ee7",
+      "name": "counterfactual-and-falsification",
+      "description": "counterfactual and falsification",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/data-and-relational-constraints/SKILL.md",
+      "sha256": "c6b5bb21d363a9db406309e9541102fa3c1d557b37fe1a57730b1abac099917e",
+      "name": "data-and-relational-constraints",
+      "description": "data and relational constraints",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/domain-field-mapping/SKILL.md",
+      "sha256": "09e715596bcbb468bdd647e3c8762cbc324f00455d261aa5535c24cf0aaac42b",
+      "name": "domain-field-mapping",
+      "description": "domain field mapping",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/epistemic-inventory/SKILL.md",
+      "sha256": "a06e844ad815c86dd779a3759fc95c9c10005c54adae5332aa1a2836bd231cb2",
+      "name": "epistemic-inventory",
+      "description": "epistemic inventory",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/error-contracts/SKILL.md",
+      "sha256": "a9948a57f4818a60b4fff7709b367b6d9cd1daccf1ea3a7f254af5efcbc3aa79",
+      "name": "error-contracts",
+      "description": "error contracts",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/evidence-triggered-contemplation/SKILL.md",
+      "sha256": "f728d51d96a1c029f2f693c2b26feba84172a788f46c02cca5145b68dab12063",
+      "name": "evidence-triggered-contemplation",
+      "description": "Evidence-triggered contemplation and retrospective revision",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/human-operational-decisions/SKILL.md",
+      "sha256": "38b1fcc8d444356e2b60f632e5848ac735540f7691034297684b3daa62ed75b2",
+      "name": "human-operational-decisions",
+      "description": "human operational decisions",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/improve-analysis-tools/SKILL.md",
+      "sha256": "3095c762b45851fddf10e0f4ba4432acfd4f5d96b9839064a32178d93f697630",
+      "name": "improve-analysis-tools",
+      "description": "Autonomously develop, evaluate and retain a proportionate improvement to an engineering tool when an observed capability or utility gap blocks a justified decision, within the assigned treatment and access permissions.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/integration-realization/SKILL.md",
+      "sha256": "9873fd09d1ee826fedfdd49051310f763127765a69db68c0fabd514b1e4a885a",
+      "name": "integration-realization",
+      "description": "integration realization",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/investigate-maintenance-pressure/SKILL.md",
+      "sha256": "53c17346501f6269e27f3f9d5b998b7a64f78cff9cca8dfab3df5c118aff63f3",
+      "name": "investigate-maintenance-pressure",
+      "description": "Investigate growing complexity, scattered changes, repeated work or architectural erosion using function histories and concrete maintenance tasks; distinguish necessary complexity from demonstrated change difficulty before proposing a refactor.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/learning-and-generalization/SKILL.md",
+      "sha256": "7a04a2b3c826749a68296a513c815b32b5f595c9b9365a958ee214b4d0017eda",
+      "name": "learning-and-generalization",
+      "description": "learning and generalization",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/localize-failure/SKILL.md",
+      "sha256": "bc21e76a5a01d55bb207def2e7cd941b436988b8f168df369560d77de55a1c83",
+      "name": "localize-failure",
+      "description": "localize failure",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/migration-and-compatibility/SKILL.md",
+      "sha256": "e39044e1a7f70bab24f82333bbe455083e2c5b2527ff0dc8d517ca32c1d7cb83",
+      "name": "migration-and-compatibility",
+      "description": "migration and compatibility",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/numbers-units-and-types/SKILL.md",
+      "sha256": "e2d16bc694591e91751a61944f1ae0ca12b9abd7dddc9cf5b726b4a90f5e9122",
+      "name": "numbers-units-and-types",
+      "description": "numbers units and types",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/performance-and-resources/SKILL.md",
+      "sha256": "2c073fb972fcfabb94dc8c16210b3ead2b0b4ea71f0c7caa2172aabbc15b732c",
+      "name": "performance-and-resources",
+      "description": "performance and resources",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/privacy-and-governance/SKILL.md",
+      "sha256": "d416e061357622f6a4c9b20b0d0e2c7b8b4716576c97d7b4ce62b7e5d29315cc",
+      "name": "privacy-and-governance",
+      "description": "privacy and governance",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/reasoning-method-selection/SKILL.md",
+      "sha256": "7a9e72bc8891bb3522e37d09130f3266e3ef855d8f9169649d1a26e1f221fdac",
+      "name": "reasoning-method-selection",
+      "description": "Select, adapt, or construct a reasoning method when an engineering task has an unclear obligation, unfamiliar structure, unresolved decision, or method that is not producing useful evidence.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/recovery-and-operations/SKILL.md",
+      "sha256": "39762fd0a40490fade52f2ab012937b364b4840ca9e14dd4809a3c3d834a2d5e",
+      "name": "recovery-and-operations",
+      "description": "recovery and operations",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/recovery-under-fixed-evaluation/SKILL.md",
+      "sha256": "89d2b9eca832b094ba02d7f36f60bcb5ca109e7ea191f944cf8a1eb005008b9b",
+      "name": "recovery-under-fixed-evaluation",
+      "description": "Recover without contaminating the independent evaluator",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/state-machine-lifecycle/SKILL.md",
+      "sha256": "cf9568ff6c81e65cafd78d8750694b2c4212108d41cb0453f757b08fa7ade69d",
+      "name": "state-machine-lifecycle",
+      "description": "state machine lifecycle",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/structured-reference-contracts/SKILL.md",
+      "sha256": "86f35a97277ca318c1a0fb7cc29137f09d3045db29941d9ae43399fe75d912aa",
+      "name": "structured-reference-contracts",
+      "description": "Construct, interpret, compose, or validate references such as resource names, URIs, paths, pointers, selectors, or source locations when identity, resolution context, or location specificity matters to a consumer.",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/temporal-order-and-causality/SKILL.md",
+      "sha256": "c46ba5c1798a1ae8a109a40e33357e9840ae01f232a0c1f2da769177c0147a7a",
+      "name": "temporal-order-and-causality",
+      "description": "temporal order and causality",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/trust-and-security/SKILL.md",
+      "sha256": "0d7f3c760dfd29d13e8624fe52208896e126bab4909af0617c9c1f1535a6538f",
+      "name": "trust-and-security",
+      "description": "trust and security",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/try-to-break/SKILL.md",
+      "sha256": "27b4c8c890321d5eb18bae226e15be979cd9b5847d27670d53db5c6d5c1b3df5",
+      "name": "try-to-break",
+      "description": "Try to break: risk-calibrated challenge and defense",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/unknown-unknown-expedition/SKILL.md",
+      "sha256": "5e877b21456d9c55622cbf4d79b6730ead796c192e00a2cb4566f90854f2a126",
+      "name": "unknown-unknown-expedition",
+      "description": "unknown unknown expedition",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    },
+    {
+      "path": "skills/verification-and-oracles/SKILL.md",
+      "sha256": "9d6ab7b5383fa266167aecac3ba5f31e6f748700c8184403273d89cc502b1a5e",
+      "name": "verification-and-oracles",
+      "description": "verification and oracles",
+      "index_status": "CANDIDATE_FOR_CONTEXTUAL_REVIEW"
+    }
+  ],
+  "count": 38,
+  "selector_limit": "heading-independent indexing; lexical matching alone does not prove applicability"
+}

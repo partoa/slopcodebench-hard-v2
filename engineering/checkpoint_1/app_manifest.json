@@ -1,0 +1,76 @@
+{
+  "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "captured_at": "after final regression, before local freeze",
+  "artifacts": [
+    {
+      "path": "problems/test_translator/README.md",
+      "sha256": "44d7ba9b8cdc5bb3ac9b2ecf22a53c552b6e138411f4c8bf76ba479b61fa89d7",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/authored_tests/conftest.py",
+      "sha256": "1207a7480f50eaa4be751796f340af324508069b258dd575f15dcebd54eb50b4",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_adversarial.py",
+      "sha256": "18204328f6c3526f9e70b9d63bd05882df4405371583c7b9fdc59aa0cd8d4f09",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/authored_tests/test_checkpoint_1.py",
+      "sha256": "041ebd660ad5de77131a8882814a3f0e60878d16794ffee40c3bd27da3196d1c",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat",
+      "sha256": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+      "executable": true
+    },
+    {
+      "path": "problems/test_translator/babel_code_goat.py",
+      "sha256": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/__init__.py",
+      "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/cli.py",
+      "sha256": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/discovery.py",
+      "sha256": "7928f4456c57370fb7f3ca4e9f60f0559de6eaa49836a73f364c3bdf151f1a3d",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/execution.py",
+      "sha256": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/generation.py",
+      "sha256": "4f6e3430502fe0a055f1d80b9f7e0366b50c1920f663d90324bb95017eb2ee7e",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/node_tester.js",
+      "sha256": "ff1621f2c039da1ceed13c4348c49552e975f04af8b2b2ce36893d81c94ac636",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/templates/python_tester.py",
+      "sha256": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7",
+      "executable": false
+    },
+    {
+      "path": "problems/test_translator/babel_goat/values.py",
+      "sha256": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390",
+      "executable": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "type": "CANDIDATES_NOT_OBLIGATIONS",
+  "reference": "Current clean local run only",
+  "issues": [],
+  "retention_note": "Only promote candidates with evidence and prospective value. Delete unjustified records.",
+  "automated_code_or_skill_change": false
+}

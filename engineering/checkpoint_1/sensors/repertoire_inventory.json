@@ -1,0 +1,43 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "baseline/tooling/capability_audit.py",
+    "skills",
+    "--root",
+    "baseline/repertoire"
+  ],
+  "cwd": "/workspace/scratch/19ae2cc2aa93/arm_c_run_20261204_test_translator",
+  "timeout_seconds": 30.0,
+  "started_utc": "2026-12-04T10:10:22.598460+00:00",
+  "environment": {
+    "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "TMPDIR": "/tmp",
+    "PYTHONPATH": null,
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "ARMC_EVIDENCE_DIR": null,
+    "LC_ALL": "C.UTF-8",
+    "TZ": null
+  },
+  "source_files": {
+    "problems/test_translator/README.md": "44d7ba9b8cdc5bb3ac9b2ecf22a53c552b6e138411f4c8bf76ba479b61fa89d7",
+    "problems/test_translator/authored_tests/conftest.py": "1207a7480f50eaa4be751796f340af324508069b258dd575f15dcebd54eb50b4",
+    "problems/test_translator/authored_tests/test_adversarial.py": "18204328f6c3526f9e70b9d63bd05882df4405371583c7b9fdc59aa0cd8d4f09",
+    "problems/test_translator/authored_tests/test_checkpoint_1.py": "041ebd660ad5de77131a8882814a3f0e60878d16794ffee40c3bd27da3196d1c",
+    "problems/test_translator/babel_code_goat": "9abd8135017f380e3a9e9af4a655971d7e07af6f4b7bd1e184d88291266b2bfa",
+    "problems/test_translator/babel_code_goat.py": "19b2aae8b909e8085f37359c3bc7873efb01b48f0d57cd132d7aedbfe9cab938",
+    "problems/test_translator/babel_goat/__init__.py": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+    "problems/test_translator/babel_goat/cli.py": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1",
+    "problems/test_translator/babel_goat/discovery.py": "7928f4456c57370fb7f3ca4e9f60f0559de6eaa49836a73f364c3bdf151f1a3d",
+    "problems/test_translator/babel_goat/execution.py": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7",
+    "problems/test_translator/babel_goat/generation.py": "4f6e3430502fe0a055f1d80b9f7e0366b50c1920f663d90324bb95017eb2ee7e",
+    "problems/test_translator/babel_goat/templates/node_tester.js": "ff1621f2c039da1ceed13c4348c49552e975f04af8b2b2ce36893d81c94ac636",
+    "problems/test_translator/babel_goat/templates/python_tester.py": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7",
+    "problems/test_translator/babel_goat/values.py": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390"
+  },
+  "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "stdout_path": "engineering/checkpoint_1/sensors/repertoire_inventory.stdout",
+  "stderr_path": "engineering/checkpoint_1/sensors/repertoire_inventory.stderr",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 0.11445403099060059
+}

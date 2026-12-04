@@ -1,0 +1,12 @@
+{
+  "question_id": "Q01",
+  "question_sha256": "09dd777e9a5420f485c5e6377abe7e3fd1d889c485ca2750e226080c301ea8da",
+  "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "event": "CP1_FREEZE_REVIEW",
+  "independent_reasoning": "The public text gives Python assertion shapes and deep/structural equality but does not distinguish tuple/list cross-type equality or boolean-number coercion. Current transport retains Python tuple arguments, uses target arrays in Node, compares sequences structurally and uses Python-like emptiness. The final round-trip, deep-equality and truth controls support those choices locally; they do not resolve the normative ambiguity. Retain the interpretation without adding unsupported requirements.",
+  "evidence_examined": [
+    "oracles_and_questions.md",
+    "raw/suite_final.junit.xml"
+  ],
+  "disposition": "Retain a scoped unresolved interpretation/capability question; no further change justified for this freeze."
+}

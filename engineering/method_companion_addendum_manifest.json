@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "addendum": 1,
+  "status": "READY",
+  "does_not_replace_initial_sources": true,
+  "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+  "archive_size_bytes": 545008,
+  "source_library_file_id": "libfile_9ecdcee3c6a48191936220771a5f0f64",
+  "files": [
+    {
+      "source_type": "explicitly_authorized_original_archive",
+      "archive_member": "engineering-repertoire-final/research/all_engineering_skills/contract-grounding/references/contract-inventory.md",
+      "archive_sha256": "a0ab25b44e8e0baf958fc1f1eac58f8102f0b5b0f13fcd8cecda56711d7ae5d3",
+      "source_path": "baseline/repertoire/skills/contract-grounding/references/contract-inventory.md",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum/clean/baseline/repertoire/skills/contract-grounding/references/contract-inventory.md",
+      "local_sha256": "523e23a2da834df027f88212d09df8475b345803cc543fcf701097da5f7ab2c6",
+      "size_bytes": 25673,
+      "matched_parent_skill": {
+        "repository": "partoa/slopcodebench-hard-v2",
+        "source_commit": "ee0fc4d34ab51268675afba2a48095e2724e53e1",
+        "source_path": "baseline/repertoire/skills/contract-grounding/SKILL.md",
+        "archive_member": "engineering-repertoire-final/research/all_engineering_skills/contract-grounding/SKILL.md",
+        "sha256": "058ab9ccd972c19a4d7ec09f8f7e9fd62eb7977236fda620e7488ac8648d85de",
+        "exact_byte_match": true
+      },
+      "content_audit": "Generic contract-discovery reference; no task-specific expected results or implementation material found."
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "USAGE_ADDENDUM_1.md",
+      "local_path": "/workspace/scratch/19ae2cc2aa93/arm_c_method_staging/companion_addendum/clean/USAGE_ADDENDUM_1.md",
+      "local_sha256": "e308bd7c9d725747eaa9e535ebdac8807556877761e0f6c1e2dba19d12a7019b",
+      "role": "companion_invocation_orientation"
+    }
+  ]
+}

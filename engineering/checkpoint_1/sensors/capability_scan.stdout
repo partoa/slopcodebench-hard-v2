@@ -1,0 +1,7204 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETE_FOR_SYNTAX",
+  "coverage": {
+    "considered": 7,
+    "parsed": 7,
+    "failed": 0,
+    "excluded": 0,
+    "language": "python",
+    "frontend": "stdlib.ast",
+    "frontend_python": "3.12.16"
+  },
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha256": "6532e585906f5682f825eb443a58e93cea4393795229a27acf3ec8250317fead",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [
+            {
+              "name": "__version__",
+              "line": 3,
+              "col": 0
+            }
+          ],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        }
+      ]
+    },
+    {
+      "path": "cli.py",
+      "sha256": "423f5c8726d4a02a2e465fb8f7d5bd1d88ab94d95b0ffa81cd583ed5f5a2c9a1",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "Parser.error",
+          "reads": [
+            {
+              "name": "UsageError",
+              "line": 18,
+              "col": 14
+            },
+            {
+              "name": "message",
+              "line": 18,
+              "col": 25
+            }
+          ],
+          "writes": [],
+          "call_sites": [
+            {
+              "callee_syntax": "UsageError",
+              "line": 18,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "parser",
+          "reads": [
+            {
+              "name": "Parser",
+              "line": 22,
+              "col": 11
+            },
+            {
+              "name": "root",
+              "line": 23,
+              "col": 15
+            },
+            {
+              "name": "Parser",
+              "line": 23,
+              "col": 79
+            },
+            {
+              "name": "commands",
+              "line": 24,
+              "col": 16
+            },
+            {
+              "name": "generator",
+              "line": 25,
+              "col": 4
+            },
+            {
+              "name": "generator",
+              "line": 26,
+              "col": 4
+            },
+            {
+              "name": "generator",
+              "line": 27,
+              "col": 4
+            },
+            {
+              "name": "commands",
+              "line": 28,
+              "col": 13
+            },
+            {
+              "name": "runner",
+              "line": 29,
+              "col": 4
+            },
+            {
+              "name": "runner",
+              "line": 30,
+              "col": 4
+            },
+            {
+              "name": "runner",
+              "line": 31,
+              "col": 4
+            },
+            {
+              "name": "runner",
+              "line": 32,
+              "col": 4
+            },
+            {
+              "name": "float",
+              "line": 32,
+              "col": 42
+            },
+            {
+              "name": "root",
+              "line": 33,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "root",
+              "line": 22,
+              "col": 4
+            },
+            {
+              "name": "commands",
+              "line": 23,
+              "col": 4
+            },
+            {
+              "name": "generator",
+              "line": 24,
+              "col": 4
+            },
+            {
+              "name": "runner",
+              "line": 28,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "Parser",
+              "line": 22,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "root.add_subparsers",
+              "line": 23,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "commands.add_parser",
+              "line": 24,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "generator.add_argument",
+              "line": 25,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "generator.add_argument",
+              "line": 26,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "generator.add_argument",
+              "line": 27,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "commands.add_parser",
+              "line": 28,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "runner.add_argument",
+              "line": 29,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "runner.add_argument",
+              "line": 30,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "runner.add_argument",
+              "line": 31,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "runner.add_argument",
+              "line": 32,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "commands.add_parser": 2,
+            "generator.add_argument": 3,
+            "runner.add_argument": 4
+          }
+        },
+        {
+          "name": "emit",
+          "reads": [
+            {
+              "name": "print",
+              "line": 37,
+              "col": 4
+            },
+            {
+              "name": "json",
+              "line": 37,
+              "col": 10
+            },
+            {
+              "name": "result",
+              "line": 37,
+              "col": 21
+            },
+            {
+              "name": "result",
+              "line": 38,
+              "col": 46
+            }
+          ],
+          "writes": [],
+          "call_sites": [
+            {
+              "callee_syntax": "print",
+              "line": 37,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.dumps",
+              "line": 37,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "usage_failure",
+          "reads": [
+            {
+              "name": "print",
+              "line": 42,
+              "col": 4
+            },
+            {
+              "name": "message",
+              "line": 42,
+              "col": 10
+            },
+            {
+              "name": "sys",
+              "line": 42,
+              "col": 24
+            },
+            {
+              "name": "argv",
+              "line": 43,
+              "col": 7
+            },
+            {
+              "name": "argv",
+              "line": 43,
+              "col": 16
+            },
+            {
+              "name": "len",
+              "line": 45,
+              "col": 11
+            },
+            {
+              "name": "argv",
+              "line": 45,
+              "col": 15
+            },
+            {
+              "name": "case",
+              "line": 47,
+              "col": 23
+            },
+            {
+              "name": "discover",
+              "line": 47,
+              "col": 46
+            },
+            {
+              "name": "argv",
+              "line": 47,
+              "col": 55
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 48,
+              "col": 19
+            },
+            {
+              "name": "emit",
+              "line": 50,
+              "col": 15
+            },
+            {
+              "name": "error_result",
+              "line": 50,
+              "col": 20
+            },
+            {
+              "name": "ids",
+              "line": 50,
+              "col": 33
+            }
+          ],
+          "writes": [
+            {
+              "name": "ids",
+              "line": 44,
+              "col": 8
+            },
+            {
+              "name": "ids",
+              "line": 47,
+              "col": 16
+            },
+            {
+              "name": "case",
+              "line": 47,
+              "col": 38
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "print",
+              "line": 42,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 45,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "discover",
+              "line": 47,
+              "col": 46,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "emit",
+              "line": 50,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 50,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "main",
+          "reads": [
+            {
+              "name": "list",
+              "line": 55,
+              "col": 11
+            },
+            {
+              "name": "argv",
+              "line": 55,
+              "col": 32
+            },
+            {
+              "name": "sys",
+              "line": 55,
+              "col": 16
+            },
+            {
+              "name": "argv",
+              "line": 55,
+              "col": 50
+            },
+            {
+              "name": "parser",
+              "line": 57,
+              "col": 15
+            },
+            {
+              "name": "argv",
+              "line": 57,
+              "col": 35
+            },
+            {
+              "name": "args",
+              "line": 58,
+              "col": 11
+            },
+            {
+              "name": "EXTENSIONS",
+              "line": 58,
+              "col": 28
+            },
+            {
+              "name": "UsageError",
+              "line": 59,
+              "col": 18
+            },
+            {
+              "name": "args",
+              "line": 60,
+              "col": 11
+            },
+            {
+              "name": "generate",
+              "line": 61,
+              "col": 12
+            },
+            {
+              "name": "args",
+              "line": 61,
+              "col": 21
+            },
+            {
+              "name": "args",
+              "line": 61,
+              "col": 37
+            },
+            {
+              "name": "args",
+              "line": 61,
+              "col": 54
+            },
+            {
+              "name": "math",
+              "line": 63,
+              "col": 15
+            },
+            {
+              "name": "args",
+              "line": 63,
+              "col": 29
+            },
+            {
+              "name": "args",
+              "line": 63,
+              "col": 46
+            },
+            {
+              "name": "UsageError",
+              "line": 64,
+              "col": 18
+            },
+            {
+              "name": "emit",
+              "line": 65,
+              "col": 15
+            },
+            {
+              "name": "run_tests",
+              "line": 65,
+              "col": 20
+            },
+            {
+              "name": "args",
+              "line": 65,
+              "col": 30
+            },
+            {
+              "name": "args",
+              "line": 65,
+              "col": 50
+            },
+            {
+              "name": "args",
+              "line": 65,
+              "col": 66
+            },
+            {
+              "name": "args",
+              "line": 65,
+              "col": 77
+            },
+            {
+              "name": "UsageError",
+              "line": 66,
+              "col": 12
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 66,
+              "col": 24
+            },
+            {
+              "name": "OSError",
+              "line": 66,
+              "col": 40
+            },
+            {
+              "name": "ValueError",
+              "line": 66,
+              "col": 49
+            },
+            {
+              "name": "TypeError",
+              "line": 66,
+              "col": 61
+            },
+            {
+              "name": "usage_failure",
+              "line": 67,
+              "col": 15
+            },
+            {
+              "name": "argv",
+              "line": 67,
+              "col": 29
+            },
+            {
+              "name": "str",
+              "line": 67,
+              "col": 35
+            },
+            {
+              "name": "exc",
+              "line": 67,
+              "col": 39
+            }
+          ],
+          "writes": [
+            {
+              "name": "argv",
+              "line": 55,
+              "col": 4
+            },
+            {
+              "name": "args",
+              "line": 57,
+              "col": 8
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "list",
+              "line": 55,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parser().parse_args",
+              "line": 57,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parser",
+              "line": 57,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "UsageError",
+              "line": 59,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "generate",
+              "line": 61,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "math.isfinite",
+              "line": 63,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "UsageError",
+              "line": 64,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "emit",
+              "line": 65,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "run_tests",
+              "line": 65,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "usage_failure",
+              "line": 67,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 67,
+              "col": 35,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "UsageError": 2
+          }
+        }
+      ]
+    },
+    {
+      "path": "discovery.py",
+      "sha256": "7928f4456c57370fb7f3ca4e9f60f0559de6eaa49836a73f364c3bdf151f1a3d",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "callable_name",
+          "reads": [
+            {
+              "name": "isinstance",
+              "line": 16,
+              "col": 7
+            },
+            {
+              "name": "node",
+              "line": 16,
+              "col": 18
+            },
+            {
+              "name": "ast",
+              "line": 16,
+              "col": 24
+            },
+            {
+              "name": "node",
+              "line": 17,
+              "col": 15
+            },
+            {
+              "name": "isinstance",
+              "line": 18,
+              "col": 7
+            },
+            {
+              "name": "node",
+              "line": 18,
+              "col": 18
+            },
+            {
+              "name": "ast",
+              "line": 18,
+              "col": 24
+            },
+            {
+              "name": "callable_name",
+              "line": 19,
+              "col": 15
+            },
+            {
+              "name": "node",
+              "line": 19,
+              "col": 29
+            },
+            {
+              "name": "node",
+              "line": 19,
+              "col": 49
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 20,
+              "col": 10
+            }
+          ],
+          "writes": [],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 16,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 18,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable_name",
+              "line": 19,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 20,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 2
+          }
+        },
+        {
+          "name": "parse_call",
+          "reads": [
+            {
+              "name": "isinstance",
+              "line": 24,
+              "col": 11
+            },
+            {
+              "name": "node",
+              "line": 24,
+              "col": 22
+            },
+            {
+              "name": "ast",
+              "line": 24,
+              "col": 28
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 25,
+              "col": 14
+            },
+            {
+              "name": "node",
+              "line": 26,
+              "col": 7
+            },
+            {
+              "name": "any",
+              "line": 26,
+              "col": 24
+            },
+            {
+              "name": "isinstance",
+              "line": 26,
+              "col": 28
+            },
+            {
+              "name": "arg",
+              "line": 26,
+              "col": 39
+            },
+            {
+              "name": "ast",
+              "line": 26,
+              "col": 44
+            },
+            {
+              "name": "node",
+              "line": 26,
+              "col": 68
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 27,
+              "col": 14
+            },
+            {
+              "name": "callable_name",
+              "line": 28,
+              "col": 25
+            },
+            {
+              "name": "node",
+              "line": 28,
+              "col": 39
+            },
+            {
+              "name": "encode_literal",
+              "line": 29,
+              "col": 21
+            },
+            {
+              "name": "arg",
+              "line": 29,
+              "col": 36
+            },
+            {
+              "name": "node",
+              "line": 29,
+              "col": 52
+            }
+          ],
+          "writes": [
+            {
+              "name": "arg",
+              "line": 26,
+              "col": 61
+            },
+            {
+              "name": "arg",
+              "line": 29,
+              "col": 45
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 24,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 25,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "any",
+              "line": 26,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 26,
+              "col": 28,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 27,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable_name",
+              "line": 28,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "encode_literal",
+              "line": 29,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 2,
+            "DiscoveryError": 2
+          }
+        },
+        {
+          "name": "parse_assert",
+          "reads": [
+            {
+              "name": "node",
+              "line": 33,
+              "col": 7
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 34,
+              "col": 14
+            },
+            {
+              "name": "node",
+              "line": 35,
+              "col": 17
+            },
+            {
+              "name": "isinstance",
+              "line": 36,
+              "col": 7
+            },
+            {
+              "name": "expression",
+              "line": 36,
+              "col": 18
+            },
+            {
+              "name": "ast",
+              "line": 36,
+              "col": 30
+            },
+            {
+              "name": "parse_call",
+              "line": 37,
+              "col": 18
+            },
+            {
+              "name": "expression",
+              "line": 37,
+              "col": 29
+            },
+            {
+              "name": "isinstance",
+              "line": 38,
+              "col": 7
+            },
+            {
+              "name": "expression",
+              "line": 38,
+              "col": 18
+            },
+            {
+              "name": "ast",
+              "line": 38,
+              "col": 30
+            },
+            {
+              "name": "isinstance",
+              "line": 38,
+              "col": 47
+            },
+            {
+              "name": "expression",
+              "line": 38,
+              "col": 58
+            },
+            {
+              "name": "ast",
+              "line": 38,
+              "col": 73
+            },
+            {
+              "name": "parse_call",
+              "line": 39,
+              "col": 18
+            },
+            {
+              "name": "expression",
+              "line": 39,
+              "col": 29
+            },
+            {
+              "name": "isinstance",
+              "line": 40,
+              "col": 8
+            },
+            {
+              "name": "expression",
+              "line": 40,
+              "col": 19
+            },
+            {
+              "name": "ast",
+              "line": 40,
+              "col": 31
+            },
+            {
+              "name": "len",
+              "line": 40,
+              "col": 48
+            },
+            {
+              "name": "expression",
+              "line": 40,
+              "col": 52
+            },
+            {
+              "name": "isinstance",
+              "line": 41,
+              "col": 16
+            },
+            {
+              "name": "expression",
+              "line": 41,
+              "col": 27
+            },
+            {
+              "name": "ast",
+              "line": 41,
+              "col": 47
+            },
+            {
+              "name": "ast",
+              "line": 41,
+              "col": 55
+            },
+            {
+              "name": "parse_call",
+              "line": 42,
+              "col": 18
+            },
+            {
+              "name": "expression",
+              "line": 42,
+              "col": 29
+            },
+            {
+              "name": "isinstance",
+              "line": 43,
+              "col": 30
+            },
+            {
+              "name": "expression",
+              "line": 43,
+              "col": 41
+            },
+            {
+              "name": "ast",
+              "line": 43,
+              "col": 60
+            },
+            {
+              "name": "encode_literal",
+              "line": 44,
+              "col": 28
+            },
+            {
+              "name": "expression",
+              "line": 44,
+              "col": 43
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 45,
+              "col": 10
+            }
+          ],
+          "writes": [
+            {
+              "name": "expression",
+              "line": 35,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 34,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 36,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_call",
+              "line": 37,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 38,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 38,
+              "col": 47,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_call",
+              "line": 39,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 40,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 40,
+              "col": 48,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 41,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_call",
+              "line": 42,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 43,
+              "col": 30,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "encode_literal",
+              "line": 44,
+              "col": 28,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 45,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "DiscoveryError": 2,
+            "isinstance": 6,
+            "parse_call": 3
+          }
+        },
+        {
+          "name": "parse_raise",
+          "reads": [
+            {
+              "name": "len",
+              "line": 49,
+              "col": 13
+            },
+            {
+              "name": "node",
+              "line": 49,
+              "col": 17
+            },
+            {
+              "name": "isinstance",
+              "line": 49,
+              "col": 37
+            },
+            {
+              "name": "node",
+              "line": 49,
+              "col": 48
+            },
+            {
+              "name": "ast",
+              "line": 49,
+              "col": 62
+            },
+            {
+              "name": "isinstance",
+              "line": 50,
+              "col": 17
+            },
+            {
+              "name": "node",
+              "line": 50,
+              "col": 28
+            },
+            {
+              "name": "ast",
+              "line": 50,
+              "col": 42
+            },
+            {
+              "name": "isinstance",
+              "line": 51,
+              "col": 17
+            },
+            {
+              "name": "node",
+              "line": 51,
+              "col": 28
+            },
+            {
+              "name": "ast",
+              "line": 51,
+              "col": 47
+            },
+            {
+              "name": "node",
+              "line": 52,
+              "col": 17
+            },
+            {
+              "name": "node",
+              "line": 52,
+              "col": 54
+            },
+            {
+              "name": "len",
+              "line": 53,
+              "col": 17
+            },
+            {
+              "name": "node",
+              "line": 53,
+              "col": 21
+            },
+            {
+              "name": "node",
+              "line": 53,
+              "col": 49
+            },
+            {
+              "name": "node",
+              "line": 53,
+              "col": 69
+            },
+            {
+              "name": "valid",
+              "line": 54,
+              "col": 11
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 55,
+              "col": 14
+            },
+            {
+              "name": "node",
+              "line": 56,
+              "col": 14
+            },
+            {
+              "name": "isinstance",
+              "line": 57,
+              "col": 12
+            },
+            {
+              "name": "handler",
+              "line": 57,
+              "col": 23
+            },
+            {
+              "name": "ast",
+              "line": 57,
+              "col": 37
+            },
+            {
+              "name": "handler",
+              "line": 57,
+              "col": 51
+            },
+            {
+              "name": "len",
+              "line": 58,
+              "col": 16
+            },
+            {
+              "name": "handler",
+              "line": 58,
+              "col": 20
+            },
+            {
+              "name": "isinstance",
+              "line": 58,
+              "col": 43
+            },
+            {
+              "name": "handler",
+              "line": 58,
+              "col": 54
+            },
+            {
+              "name": "ast",
+              "line": 58,
+              "col": 71
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 59,
+              "col": 14
+            },
+            {
+              "name": "parse_call",
+              "line": 60,
+              "col": 14
+            },
+            {
+              "name": "node",
+              "line": 60,
+              "col": 25
+            }
+          ],
+          "writes": [
+            {
+              "name": "valid",
+              "line": 49,
+              "col": 4
+            },
+            {
+              "name": "handler",
+              "line": 56,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "len",
+              "line": 49,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 49,
+              "col": 37,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 50,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 51,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 53,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 55,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 57,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 58,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 58,
+              "col": 43,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 59,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_call",
+              "line": 60,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "len": 3,
+            "isinstance": 5,
+            "DiscoveryError": 2
+          }
+        },
+        {
+          "name": "standalone_comments",
+          "reads": [
+            {
+              "name": "source",
+              "line": 64,
+              "col": 12
+            },
+            {
+              "name": "tokenize",
+              "line": 66,
+              "col": 17
+            },
+            {
+              "name": "io",
+              "line": 66,
+              "col": 42
+            },
+            {
+              "name": "source",
+              "line": 66,
+              "col": 54
+            },
+            {
+              "name": "token",
+              "line": 67,
+              "col": 11
+            },
+            {
+              "name": "tokenize",
+              "line": 67,
+              "col": 25
+            },
+            {
+              "name": "lines",
+              "line": 67,
+              "col": 50
+            },
+            {
+              "name": "token",
+              "line": 67,
+              "col": 56
+            },
+            {
+              "name": "token",
+              "line": 67,
+              "col": 77
+            },
+            {
+              "name": "comments",
+              "line": 68,
+              "col": 12
+            },
+            {
+              "name": "token",
+              "line": 68,
+              "col": 21
+            },
+            {
+              "name": "token",
+              "line": 68,
+              "col": 39
+            },
+            {
+              "name": "comments",
+              "line": 69,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "lines",
+              "line": 64,
+              "col": 4
+            },
+            {
+              "name": "comments",
+              "line": 65,
+              "col": 4
+            },
+            {
+              "name": "token",
+              "line": 66,
+              "col": 8
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "source.splitlines",
+              "line": 64,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tokenize.generate_tokens",
+              "line": 66,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "io.StringIO",
+              "line": 66,
+              "col": 42,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "lines[token.start[0] - 1][:token.start[1]].strip",
+              "line": 67,
+              "col": 50,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "stream_expectations",
+          "reads": [
+            {
+              "name": "line",
+              "line": 74,
+              "col": 15
+            },
+            {
+              "name": "previous",
+              "line": 75,
+              "col": 10
+            },
+            {
+              "name": "comments",
+              "line": 75,
+              "col": 22
+            },
+            {
+              "name": "comments",
+              "line": 76,
+              "col": 18
+            },
+            {
+              "name": "previous",
+              "line": 76,
+              "col": 27
+            },
+            {
+              "name": "comment",
+              "line": 77,
+              "col": 15
+            },
+            {
+              "name": "comment",
+              "line": 79,
+              "col": 23
+            },
+            {
+              "name": "key",
+              "line": 80,
+              "col": 17
+            },
+            {
+              "name": "ast",
+              "line": 82,
+              "col": 20
+            },
+            {
+              "name": "literal",
+              "line": 82,
+              "col": 37
+            },
+            {
+              "name": "SyntaxError",
+              "line": 83,
+              "col": 16
+            },
+            {
+              "name": "ValueError",
+              "line": 83,
+              "col": 29
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 84,
+              "col": 18
+            },
+            {
+              "name": "exc",
+              "line": 84,
+              "col": 92
+            },
+            {
+              "name": "isinstance",
+              "line": 85,
+              "col": 15
+            },
+            {
+              "name": "value",
+              "line": 85,
+              "col": 26
+            },
+            {
+              "name": "str",
+              "line": 85,
+              "col": 33
+            },
+            {
+              "name": "stream",
+              "line": 85,
+              "col": 41
+            },
+            {
+              "name": "result",
+              "line": 85,
+              "col": 51
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 86,
+              "col": 18
+            },
+            {
+              "name": "result",
+              "line": 87,
+              "col": 8
+            },
+            {
+              "name": "stream",
+              "line": 87,
+              "col": 15
+            },
+            {
+              "name": "value",
+              "line": 87,
+              "col": 25
+            },
+            {
+              "name": "result",
+              "line": 89,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "result",
+              "line": 73,
+              "col": 4
+            },
+            {
+              "name": "previous",
+              "line": 74,
+              "col": 4
+            },
+            {
+              "name": "comment",
+              "line": 76,
+              "col": 8
+            },
+            {
+              "name": "key",
+              "line": 79,
+              "col": 8
+            },
+            {
+              "name": "literal",
+              "line": 79,
+              "col": 13
+            },
+            {
+              "name": "stream",
+              "line": 80,
+              "col": 8
+            },
+            {
+              "name": "value",
+              "line": 82,
+              "col": 12
+            },
+            {
+              "name": "previous",
+              "line": 88,
+              "col": 8
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "comments[previous][1:].strip",
+              "line": 76,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "comment.startswith",
+              "line": 77,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "comment.split",
+              "line": 79,
+              "col": 23,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "key.removeprefix",
+              "line": 80,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ast.literal_eval",
+              "line": 82,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "literal.strip",
+              "line": 82,
+              "col": 37,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 84,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 85,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 86,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "DiscoveryError": 2
+          }
+        },
+        {
+          "name": "discover",
+          "reads": [
+            {
+              "name": "Path",
+              "line": 93,
+              "col": 11
+            },
+            {
+              "name": "tests_dir",
+              "line": 93,
+              "col": 16
+            },
+            {
+              "name": "path",
+              "line": 95,
+              "col": 17
+            },
+            {
+              "name": "ast",
+              "line": 96,
+              "col": 15
+            },
+            {
+              "name": "source",
+              "line": 96,
+              "col": 25
+            },
+            {
+              "name": "standalone_comments",
+              "line": 97,
+              "col": 19
+            },
+            {
+              "name": "source",
+              "line": 97,
+              "col": 39
+            },
+            {
+              "name": "visit",
+              "line": 117,
+              "col": 8
+            },
+            {
+              "name": "tree",
+              "line": 117,
+              "col": 14
+            },
+            {
+              "name": "found",
+              "line": 118,
+              "col": 8
+            },
+            {
+              "name": "case",
+              "line": 118,
+              "col": 37
+            },
+            {
+              "name": "case",
+              "line": 118,
+              "col": 51
+            },
+            {
+              "name": "Counter",
+              "line": 119,
+              "col": 17
+            },
+            {
+              "name": "case",
+              "line": 119,
+              "col": 25
+            },
+            {
+              "name": "found",
+              "line": 119,
+              "col": 50
+            },
+            {
+              "name": "Counter",
+              "line": 120,
+              "col": 18
+            },
+            {
+              "name": "found",
+              "line": 121,
+              "col": 20
+            },
+            {
+              "name": "case",
+              "line": 122,
+              "col": 19
+            },
+            {
+              "name": "case",
+              "line": 123,
+              "col": 12
+            },
+            {
+              "name": "case",
+              "line": 124,
+              "col": 12
+            },
+            {
+              "name": "str",
+              "line": 124,
+              "col": 39
+            },
+            {
+              "name": "line",
+              "line": 124,
+              "col": 43
+            },
+            {
+              "name": "counts",
+              "line": 125,
+              "col": 15
+            },
+            {
+              "name": "line",
+              "line": 125,
+              "col": 22
+            },
+            {
+              "name": "case",
+              "line": 126,
+              "col": 16
+            },
+            {
+              "name": "str",
+              "line": 126,
+              "col": 36
+            },
+            {
+              "name": "ordinal",
+              "line": 126,
+              "col": 40
+            },
+            {
+              "name": "line",
+              "line": 126,
+              "col": 48
+            },
+            {
+              "name": "ordinal",
+              "line": 127,
+              "col": 16
+            },
+            {
+              "name": "line",
+              "line": 127,
+              "col": 24
+            },
+            {
+              "name": "entrypoint",
+              "line": 128,
+              "col": 11
+            },
+            {
+              "name": "validate_binding",
+              "line": 129,
+              "col": 12
+            },
+            {
+              "name": "found",
+              "line": 129,
+              "col": 29
+            },
+            {
+              "name": "entrypoint",
+              "line": 129,
+              "col": 36
+            },
+            {
+              "name": "found",
+              "line": 130,
+              "col": 15
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 131,
+              "col": 11
+            },
+            {
+              "name": "OSError",
+              "line": 133,
+              "col": 12
+            },
+            {
+              "name": "UnicodeError",
+              "line": 133,
+              "col": 21
+            },
+            {
+              "name": "SyntaxError",
+              "line": 133,
+              "col": 35
+            },
+            {
+              "name": "tokenize",
+              "line": 133,
+              "col": 48
+            },
+            {
+              "name": "ValueErrorInSpec",
+              "line": 134,
+              "col": 12
+            },
+            {
+              "name": "RecursionError",
+              "line": 134,
+              "col": 30
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 135,
+              "col": 14
+            },
+            {
+              "name": "str",
+              "line": 135,
+              "col": 29
+            },
+            {
+              "name": "exc",
+              "line": 135,
+              "col": 33
+            },
+            {
+              "name": "exc",
+              "line": 135,
+              "col": 44
+            }
+          ],
+          "writes": [
+            {
+              "name": "path",
+              "line": 93,
+              "col": 4
+            },
+            {
+              "name": "source",
+              "line": 95,
+              "col": 8
+            },
+            {
+              "name": "tree",
+              "line": 96,
+              "col": 8
+            },
+            {
+              "name": "comments",
+              "line": 97,
+              "col": 8
+            },
+            {
+              "name": "found",
+              "line": 98,
+              "col": 8
+            },
+            {
+              "name": "counts",
+              "line": 119,
+              "col": 8
+            },
+            {
+              "name": "case",
+              "line": 119,
+              "col": 42
+            },
+            {
+              "name": "ordinal",
+              "line": 120,
+              "col": 8
+            },
+            {
+              "name": "case",
+              "line": 121,
+              "col": 12
+            },
+            {
+              "name": "line",
+              "line": 122,
+              "col": 12
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "Path",
+              "line": 93,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "path.read_text",
+              "line": 95,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ast.parse",
+              "line": 96,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "standalone_comments",
+              "line": 97,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "visit",
+              "line": 117,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "found.sort",
+              "line": 118,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Counter",
+              "line": 119,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Counter",
+              "line": 120,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "case.pop",
+              "line": 122,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "case.pop",
+              "line": 123,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 124,
+              "col": 39,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 126,
+              "col": 36,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "validate_binding",
+              "line": 129,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 135,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 135,
+              "col": 29,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "Counter": 2,
+            "case.pop": 2,
+            "str": 3
+          }
+        },
+        {
+          "name": "discover.visit",
+          "reads": [
+            {
+              "name": "statements",
+              "line": 101,
+              "col": 24
+            },
+            {
+              "name": "isinstance",
+              "line": 102,
+              "col": 19
+            },
+            {
+              "name": "node",
+              "line": 102,
+              "col": 30
+            },
+            {
+              "name": "ast",
+              "line": 102,
+              "col": 36
+            },
+            {
+              "name": "node",
+              "line": 103,
+              "col": 23
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 104,
+              "col": 30
+            },
+            {
+              "name": "visit",
+              "line": 105,
+              "col": 20
+            },
+            {
+              "name": "node",
+              "line": 105,
+              "col": 26
+            },
+            {
+              "name": "isinstance",
+              "line": 107,
+              "col": 19
+            },
+            {
+              "name": "node",
+              "line": 107,
+              "col": 30
+            },
+            {
+              "name": "ast",
+              "line": 107,
+              "col": 36
+            },
+            {
+              "name": "parse_assert",
+              "line": 108,
+              "col": 27
+            },
+            {
+              "name": "node",
+              "line": 108,
+              "col": 40
+            },
+            {
+              "name": "isinstance",
+              "line": 109,
+              "col": 21
+            },
+            {
+              "name": "node",
+              "line": 109,
+              "col": 32
+            },
+            {
+              "name": "ast",
+              "line": 109,
+              "col": 38
+            },
+            {
+              "name": "parse_raise",
+              "line": 110,
+              "col": 27
+            },
+            {
+              "name": "node",
+              "line": 110,
+              "col": 39
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 112,
+              "col": 26
+            },
+            {
+              "name": "str",
+              "line": 112,
+              "col": 76
+            },
+            {
+              "name": "node",
+              "line": 112,
+              "col": 80
+            },
+            {
+              "name": "case",
+              "line": 113,
+              "col": 16
+            },
+            {
+              "name": "node",
+              "line": 113,
+              "col": 33
+            },
+            {
+              "name": "node",
+              "line": 113,
+              "col": 53
+            },
+            {
+              "name": "stream_expectations",
+              "line": 114,
+              "col": 36
+            },
+            {
+              "name": "node",
+              "line": 114,
+              "col": 56
+            },
+            {
+              "name": "comments",
+              "line": 114,
+              "col": 69
+            },
+            {
+              "name": "found",
+              "line": 115,
+              "col": 16
+            },
+            {
+              "name": "case",
+              "line": 115,
+              "col": 29
+            }
+          ],
+          "writes": [
+            {
+              "name": "node",
+              "line": 101,
+              "col": 16
+            },
+            {
+              "name": "case",
+              "line": 108,
+              "col": 20
+            },
+            {
+              "name": "case",
+              "line": 110,
+              "col": 20
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 102,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 104,
+              "col": 30,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "visit",
+              "line": 105,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 107,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_assert",
+              "line": 108,
+              "col": 27,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 109,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "parse_raise",
+              "line": 110,
+              "col": 27,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 112,
+              "col": 26,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 112,
+              "col": 76,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "case.update",
+              "line": 113,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream_expectations",
+              "line": 114,
+              "col": 36,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "found.append",
+              "line": 115,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 3,
+            "DiscoveryError": 2
+          }
+        },
+        {
+          "name": "validate_entrypoint",
+          "reads": [
+            {
+              "name": "isinstance",
+              "line": 139,
+              "col": 11
+            },
+            {
+              "name": "entrypoint",
+              "line": 139,
+              "col": 22
+            },
+            {
+              "name": "str",
+              "line": 139,
+              "col": 34
+            },
+            {
+              "name": "entrypoint",
+              "line": 139,
+              "col": 46
+            },
+            {
+              "name": "all",
+              "line": 139,
+              "col": 64
+            },
+            {
+              "name": "part",
+              "line": 139,
+              "col": 68
+            },
+            {
+              "name": "entrypoint",
+              "line": 139,
+              "col": 100
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 140,
+              "col": 14
+            }
+          ],
+          "writes": [
+            {
+              "name": "part",
+              "line": 139,
+              "col": 92
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 139,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "all",
+              "line": 139,
+              "col": 64,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "part.isidentifier",
+              "line": 139,
+              "col": 68,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "entrypoint.split",
+              "line": 139,
+              "col": 100,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 140,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "validate_binding",
+          "reads": [
+            {
+              "name": "validate_entrypoint",
+              "line": 144,
+              "col": 4
+            },
+            {
+              "name": "entrypoint",
+              "line": 144,
+              "col": 24
+            },
+            {
+              "name": "entrypoint",
+              "line": 145,
+              "col": 13
+            },
+            {
+              "name": "entrypoint",
+              "line": 145,
+              "col": 25
+            },
+            {
+              "name": "any",
+              "line": 146,
+              "col": 7
+            },
+            {
+              "name": "case",
+              "line": 146,
+              "col": 11
+            },
+            {
+              "name": "names",
+              "line": 146,
+              "col": 36
+            },
+            {
+              "name": "cases",
+              "line": 146,
+              "col": 54
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 147,
+              "col": 14
+            }
+          ],
+          "writes": [
+            {
+              "name": "names",
+              "line": 145,
+              "col": 4
+            },
+            {
+              "name": "case",
+              "line": 146,
+              "col": 46
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "validate_entrypoint",
+              "line": 144,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "entrypoint.rsplit",
+              "line": 145,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "any",
+              "line": 146,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "DiscoveryError",
+              "line": 147,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        }
+      ]
+    },
+    {
+      "path": "execution.py",
+      "sha256": "f4bf02f8424c451c63ff751c25b71c450b4492dc598064595b03c7781570cee7",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "error_result",
+          "reads": [
+            {
+              "name": "list",
+              "line": 14,
+              "col": 55
+            },
+            {
+              "name": "ids",
+              "line": 14,
+              "col": 60
+            }
+          ],
+          "writes": [],
+          "call_sites": [
+            {
+              "callee_syntax": "list",
+              "line": 14,
+              "col": 55,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "reconcile",
+          "reads": [
+            {
+              "name": "isinstance",
+              "line": 18,
+              "col": 11
+            },
+            {
+              "name": "progress",
+              "line": 18,
+              "col": 22
+            },
+            {
+              "name": "dict",
+              "line": 18,
+              "col": 32
+            },
+            {
+              "name": "error_result",
+              "line": 19,
+              "col": 15
+            },
+            {
+              "name": "ids",
+              "line": 19,
+              "col": 28
+            },
+            {
+              "name": "progress",
+              "line": 20,
+              "col": 21
+            },
+            {
+              "name": "progress",
+              "line": 20,
+              "col": 49
+            },
+            {
+              "name": "isinstance",
+              "line": 21,
+              "col": 11
+            },
+            {
+              "name": "passed",
+              "line": 21,
+              "col": 22
+            },
+            {
+              "name": "list",
+              "line": 21,
+              "col": 30
+            },
+            {
+              "name": "isinstance",
+              "line": 21,
+              "col": 43
+            },
+            {
+              "name": "failed",
+              "line": 21,
+              "col": 54
+            },
+            {
+              "name": "list",
+              "line": 21,
+              "col": 62
+            },
+            {
+              "name": "error_result",
+              "line": 22,
+              "col": 15
+            },
+            {
+              "name": "ids",
+              "line": 22,
+              "col": 28
+            },
+            {
+              "name": "passed",
+              "line": 23,
+              "col": 15
+            },
+            {
+              "name": "failed",
+              "line": 23,
+              "col": 24
+            },
+            {
+              "name": "any",
+              "line": 24,
+              "col": 8
+            },
+            {
+              "name": "isinstance",
+              "line": 24,
+              "col": 16
+            },
+            {
+              "name": "item",
+              "line": 24,
+              "col": 27
+            },
+            {
+              "name": "str",
+              "line": 24,
+              "col": 33
+            },
+            {
+              "name": "item",
+              "line": 24,
+              "col": 41
+            },
+            {
+              "name": "ids",
+              "line": 24,
+              "col": 53
+            },
+            {
+              "name": "observed",
+              "line": 24,
+              "col": 69
+            },
+            {
+              "name": "len",
+              "line": 25,
+              "col": 15
+            },
+            {
+              "name": "set",
+              "line": 25,
+              "col": 19
+            },
+            {
+              "name": "observed",
+              "line": 25,
+              "col": 23
+            },
+            {
+              "name": "len",
+              "line": 25,
+              "col": 37
+            },
+            {
+              "name": "observed",
+              "line": 25,
+              "col": 41
+            },
+            {
+              "name": "error_result",
+              "line": 26,
+              "col": 15
+            },
+            {
+              "name": "ids",
+              "line": 26,
+              "col": 28
+            },
+            {
+              "name": "set",
+              "line": 27,
+              "col": 15
+            },
+            {
+              "name": "passed",
+              "line": 27,
+              "col": 19
+            },
+            {
+              "name": "progress",
+              "line": 28,
+              "col": 15
+            },
+            {
+              "name": "len",
+              "line": 28,
+              "col": 52
+            },
+            {
+              "name": "observed",
+              "line": 28,
+              "col": 56
+            },
+            {
+              "name": "len",
+              "line": 28,
+              "col": 69
+            },
+            {
+              "name": "ids",
+              "line": 28,
+              "col": 73
+            },
+            {
+              "name": "process_failed",
+              "line": 29,
+              "col": 24
+            },
+            {
+              "name": "complete",
+              "line": 29,
+              "col": 46
+            },
+            {
+              "name": "failed",
+              "line": 29,
+              "col": 71
+            },
+            {
+              "name": "status",
+              "line": 30,
+              "col": 22
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 23
+            },
+            {
+              "name": "ids",
+              "line": 31,
+              "col": 40
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 47
+            },
+            {
+              "name": "pass_set",
+              "line": 31,
+              "col": 55
+            },
+            {
+              "name": "item",
+              "line": 32,
+              "col": 23
+            },
+            {
+              "name": "ids",
+              "line": 32,
+              "col": 40
+            },
+            {
+              "name": "item",
+              "line": 32,
+              "col": 47
+            },
+            {
+              "name": "pass_set",
+              "line": 32,
+              "col": 59
+            }
+          ],
+          "writes": [
+            {
+              "name": "passed",
+              "line": 20,
+              "col": 4
+            },
+            {
+              "name": "failed",
+              "line": 20,
+              "col": 12
+            },
+            {
+              "name": "observed",
+              "line": 23,
+              "col": 4
+            },
+            {
+              "name": "item",
+              "line": 24,
+              "col": 61
+            },
+            {
+              "name": "pass_set",
+              "line": 27,
+              "col": 4
+            },
+            {
+              "name": "complete",
+              "line": 28,
+              "col": 4
+            },
+            {
+              "name": "status",
+              "line": 29,
+              "col": 4
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 32
+            },
+            {
+              "name": "item",
+              "line": 32,
+              "col": 32
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 18,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 19,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "progress.get",
+              "line": 20,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "progress.get",
+              "line": 20,
+              "col": 49,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 21,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 21,
+              "col": 43,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 22,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "any",
+              "line": 24,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 24,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 25,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "set",
+              "line": 25,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 25,
+              "col": 37,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 26,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "set",
+              "line": 27,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "progress.get",
+              "line": 28,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 28,
+              "col": 52,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 28,
+              "col": 69,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 4,
+            "error_result": 3,
+            "progress.get": 3,
+            "len": 4,
+            "set": 2
+          }
+        },
+        {
+          "name": "run_tests",
+          "reads": [
+            {
+              "name": "discover",
+              "line": 37,
+              "col": 16
+            },
+            {
+              "name": "tests_dir",
+              "line": 37,
+              "col": 25
+            },
+            {
+              "name": "DiscoveryError",
+              "line": 38,
+              "col": 11
+            },
+            {
+              "name": "error_result",
+              "line": 39,
+              "col": 15
+            },
+            {
+              "name": "case",
+              "line": 40,
+              "col": 11
+            },
+            {
+              "name": "cases",
+              "line": 40,
+              "col": 34
+            },
+            {
+              "name": "Path",
+              "line": 42,
+              "col": 18
+            },
+            {
+              "name": "tests_dir",
+              "line": 42,
+              "col": 23
+            },
+            {
+              "name": "EXTENSIONS",
+              "line": 42,
+              "col": 49
+            },
+            {
+              "name": "language",
+              "line": 42,
+              "col": 60
+            },
+            {
+              "name": "tester",
+              "line": 43,
+              "col": 15
+            },
+            {
+              "name": "error_result",
+              "line": 44,
+              "col": 19
+            },
+            {
+              "name": "ids",
+              "line": 44,
+              "col": 32
+            },
+            {
+              "name": "read_config",
+              "line": 45,
+              "col": 17
+            },
+            {
+              "name": "tester",
+              "line": 45,
+              "col": 29
+            },
+            {
+              "name": "language",
+              "line": 45,
+              "col": 37
+            },
+            {
+              "name": "validate_binding",
+              "line": 46,
+              "col": 8
+            },
+            {
+              "name": "cases",
+              "line": 46,
+              "col": 25
+            },
+            {
+              "name": "config",
+              "line": 46,
+              "col": 32
+            },
+            {
+              "name": "Path",
+              "line": 47,
+              "col": 19
+            },
+            {
+              "name": "solution_path",
+              "line": 47,
+              "col": 24
+            },
+            {
+              "name": "solution",
+              "line": 48,
+              "col": 15
+            },
+            {
+              "name": "error_result",
+              "line": 49,
+              "col": 19
+            },
+            {
+              "name": "ids",
+              "line": 49,
+              "col": 32
+            },
+            {
+              "name": "language",
+              "line": 50,
+              "col": 11
+            },
+            {
+              "name": "sys",
+              "line": 51,
+              "col": 23
+            },
+            {
+              "name": "str",
+              "line": 51,
+              "col": 39
+            },
+            {
+              "name": "tester",
+              "line": 51,
+              "col": 43
+            },
+            {
+              "name": "shutil",
+              "line": 53,
+              "col": 19
+            },
+            {
+              "name": "node",
+              "line": 54,
+              "col": 15
+            },
+            {
+              "name": "error_result",
+              "line": 55,
+              "col": 23
+            },
+            {
+              "name": "ids",
+              "line": 55,
+              "col": 36
+            },
+            {
+              "name": "node",
+              "line": 56,
+              "col": 23
+            },
+            {
+              "name": "str",
+              "line": 56,
+              "col": 75
+            },
+            {
+              "name": "tester",
+              "line": 56,
+              "col": 79
+            },
+            {
+              "name": "tempfile",
+              "line": 57,
+              "col": 13
+            },
+            {
+              "name": "Path",
+              "line": 58,
+              "col": 26
+            },
+            {
+              "name": "temporary",
+              "line": 58,
+              "col": 31
+            },
+            {
+              "name": "command",
+              "line": 59,
+              "col": 12
+            },
+            {
+              "name": "str",
+              "line": 59,
+              "col": 28
+            },
+            {
+              "name": "solution",
+              "line": 59,
+              "col": 32
+            },
+            {
+              "name": "str",
+              "line": 59,
+              "col": 43
+            },
+            {
+              "name": "result_path",
+              "line": 59,
+              "col": 47
+            },
+            {
+              "name": "subprocess",
+              "line": 62,
+              "col": 26
+            },
+            {
+              "name": "command",
+              "line": 62,
+              "col": 41
+            },
+            {
+              "name": "json",
+              "line": 62,
+              "col": 56
+            },
+            {
+              "name": "cases",
+              "line": 62,
+              "col": 77
+            },
+            {
+              "name": "subprocess",
+              "line": 64,
+              "col": 48
+            },
+            {
+              "name": "subprocess",
+              "line": 64,
+              "col": 72
+            },
+            {
+              "name": "solution",
+              "line": 65,
+              "col": 45
+            },
+            {
+              "name": "timeout",
+              "line": 65,
+              "col": 70
+            },
+            {
+              "name": "process",
+              "line": 66,
+              "col": 25
+            },
+            {
+              "name": "subprocess",
+              "line": 67,
+              "col": 19
+            },
+            {
+              "name": "json",
+              "line": 70,
+              "col": 27
+            },
+            {
+              "name": "result_path",
+              "line": 70,
+              "col": 38
+            },
+            {
+              "name": "OSError",
+              "line": 71,
+              "col": 20
+            },
+            {
+              "name": "ValueError",
+              "line": 71,
+              "col": 29
+            },
+            {
+              "name": "reconcile",
+              "line": 73,
+              "col": 19
+            },
+            {
+              "name": "ids",
+              "line": 73,
+              "col": 29
+            },
+            {
+              "name": "progress",
+              "line": 73,
+              "col": 34
+            },
+            {
+              "name": "failed",
+              "line": 73,
+              "col": 44
+            },
+            {
+              "name": "OSError",
+              "line": 74,
+              "col": 12
+            },
+            {
+              "name": "ValueError",
+              "line": 74,
+              "col": 21
+            },
+            {
+              "name": "TypeError",
+              "line": 74,
+              "col": 33
+            },
+            {
+              "name": "KeyError",
+              "line": 74,
+              "col": 44
+            },
+            {
+              "name": "error_result",
+              "line": 75,
+              "col": 15
+            },
+            {
+              "name": "ids",
+              "line": 75,
+              "col": 28
+            }
+          ],
+          "writes": [
+            {
+              "name": "cases",
+              "line": 37,
+              "col": 8
+            },
+            {
+              "name": "ids",
+              "line": 40,
+              "col": 4
+            },
+            {
+              "name": "case",
+              "line": 40,
+              "col": 26
+            },
+            {
+              "name": "tester",
+              "line": 42,
+              "col": 8
+            },
+            {
+              "name": "config",
+              "line": 45,
+              "col": 8
+            },
+            {
+              "name": "solution",
+              "line": 47,
+              "col": 8
+            },
+            {
+              "name": "command",
+              "line": 51,
+              "col": 12
+            },
+            {
+              "name": "node",
+              "line": 53,
+              "col": 12
+            },
+            {
+              "name": "command",
+              "line": 56,
+              "col": 12
+            },
+            {
+              "name": "temporary",
+              "line": 57,
+              "col": 66
+            },
+            {
+              "name": "result_path",
+              "line": 58,
+              "col": 12
+            },
+            {
+              "name": "failed",
+              "line": 60,
+              "col": 12
+            },
+            {
+              "name": "process",
+              "line": 62,
+              "col": 16
+            },
+            {
+              "name": "failed",
+              "line": 66,
+              "col": 16
+            },
+            {
+              "name": "failed",
+              "line": 68,
+              "col": 16
+            },
+            {
+              "name": "progress",
+              "line": 70,
+              "col": 16
+            },
+            {
+              "name": "progress",
+              "line": 72,
+              "col": 16
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "discover",
+              "line": 37,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 39,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "(Path(tests_dir) / ('tester.' + EXTENSIONS[language])).resolve",
+              "line": 42,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 42,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tester.is_file",
+              "line": 43,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 44,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "read_config",
+              "line": 45,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "validate_binding",
+              "line": 46,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path(solution_path).resolve",
+              "line": 47,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 47,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "solution.is_file",
+              "line": 48,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 49,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 51,
+              "col": 39,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "shutil.which",
+              "line": 53,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 55,
+              "col": 23,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 56,
+              "col": 75,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tempfile.TemporaryDirectory",
+              "line": 57,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 58,
+              "col": 26,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "command.extend",
+              "line": 59,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 59,
+              "col": 28,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 59,
+              "col": 43,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "subprocess.run",
+              "line": 62,
+              "col": 26,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.dumps",
+              "line": 62,
+              "col": 56,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.loads",
+              "line": 70,
+              "col": 27,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "result_path.read_text",
+              "line": 70,
+              "col": 38,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "reconcile",
+              "line": 73,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "error_result",
+              "line": 75,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "error_result": 5,
+            "Path": 3,
+            "str": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "generation.py",
+      "sha256": "4f6e3430502fe0a055f1d80b9f7e0366b50c1920f663d90324bb95017eb2ee7e",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [
+            {
+              "name": "EXTENSIONS",
+              "line": 10,
+              "col": 0
+            },
+            {
+              "name": "MARKER",
+              "line": 11,
+              "col": 0
+            }
+          ],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "generate",
+          "reads": [
+            {
+              "name": "validate_entrypoint",
+              "line": 15,
+              "col": 4
+            },
+            {
+              "name": "entrypoint",
+              "line": 15,
+              "col": 24
+            },
+            {
+              "name": "discover",
+              "line": 16,
+              "col": 12
+            },
+            {
+              "name": "tests_dir",
+              "line": 16,
+              "col": 21
+            },
+            {
+              "name": "entrypoint",
+              "line": 16,
+              "col": 32
+            },
+            {
+              "name": "entrypoint",
+              "line": 17,
+              "col": 42
+            },
+            {
+              "name": "language",
+              "line": 17,
+              "col": 66
+            },
+            {
+              "name": "Path",
+              "line": 18,
+              "col": 16
+            },
+            {
+              "name": "__file__",
+              "line": 18,
+              "col": 21
+            },
+            {
+              "name": "language",
+              "line": 19,
+              "col": 37
+            },
+            {
+              "name": "templates",
+              "line": 20,
+              "col": 14
+            },
+            {
+              "name": "template",
+              "line": 20,
+              "col": 26
+            },
+            {
+              "name": "json",
+              "line": 21,
+              "col": 18
+            },
+            {
+              "name": "config",
+              "line": 21,
+              "col": 29
+            },
+            {
+              "name": "json",
+              "line": 22,
+              "col": 17
+            },
+            {
+              "name": "cases",
+              "line": 22,
+              "col": 28
+            },
+            {
+              "name": "config_json",
+              "line": 23,
+              "col": 36
+            },
+            {
+              "name": "repr",
+              "line": 23,
+              "col": 67
+            },
+            {
+              "name": "config_json",
+              "line": 23,
+              "col": 72
+            },
+            {
+              "name": "repr",
+              "line": 24,
+              "col": 38
+            },
+            {
+              "name": "cases_json",
+              "line": 24,
+              "col": 43
+            },
+            {
+              "name": "cases_json",
+              "line": 24,
+              "col": 70
+            },
+            {
+              "name": "re",
+              "line": 25,
+              "col": 13
+            },
+            {
+              "name": "substitutions",
+              "line": 26,
+              "col": 34
+            },
+            {
+              "name": "match",
+              "line": 26,
+              "col": 48
+            },
+            {
+              "name": "source",
+              "line": 26,
+              "col": 65
+            },
+            {
+              "name": "Path",
+              "line": 27,
+              "col": 13
+            },
+            {
+              "name": "tests_dir",
+              "line": 27,
+              "col": 18
+            },
+            {
+              "name": "EXTENSIONS",
+              "line": 27,
+              "col": 44
+            },
+            {
+              "name": "language",
+              "line": 27,
+              "col": 55
+            },
+            {
+              "name": "tempfile",
+              "line": 30,
+              "col": 13
+            },
+            {
+              "name": "target",
+              "line": 31,
+              "col": 68
+            },
+            {
+              "name": "Path",
+              "line": 33,
+              "col": 24
+            },
+            {
+              "name": "stream",
+              "line": 33,
+              "col": 29
+            },
+            {
+              "name": "stream",
+              "line": 34,
+              "col": 12
+            },
+            {
+              "name": "source",
+              "line": 34,
+              "col": 25
+            },
+            {
+              "name": "stream",
+              "line": 35,
+              "col": 12
+            },
+            {
+              "name": "os",
+              "line": 36,
+              "col": 12
+            },
+            {
+              "name": "stream",
+              "line": 36,
+              "col": 21
+            },
+            {
+              "name": "os",
+              "line": 37,
+              "col": 8
+            },
+            {
+              "name": "temporary",
+              "line": 37,
+              "col": 19
+            },
+            {
+              "name": "target",
+              "line": 37,
+              "col": 30
+            },
+            {
+              "name": "temporary",
+              "line": 39,
+              "col": 11
+            },
+            {
+              "name": "temporary",
+              "line": 40,
+              "col": 12
+            },
+            {
+              "name": "target",
+              "line": 41,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "cases",
+              "line": 16,
+              "col": 4
+            },
+            {
+              "name": "config",
+              "line": 17,
+              "col": 4
+            },
+            {
+              "name": "templates",
+              "line": 18,
+              "col": 4
+            },
+            {
+              "name": "template",
+              "line": 19,
+              "col": 4
+            },
+            {
+              "name": "source",
+              "line": 20,
+              "col": 4
+            },
+            {
+              "name": "config_json",
+              "line": 21,
+              "col": 4
+            },
+            {
+              "name": "cases_json",
+              "line": 22,
+              "col": 4
+            },
+            {
+              "name": "substitutions",
+              "line": 23,
+              "col": 4
+            },
+            {
+              "name": "source",
+              "line": 25,
+              "col": 4
+            },
+            {
+              "name": "target",
+              "line": 27,
+              "col": 4
+            },
+            {
+              "name": "temporary",
+              "line": 28,
+              "col": 4
+            },
+            {
+              "name": "stream",
+              "line": 32,
+              "col": 58
+            },
+            {
+              "name": "temporary",
+              "line": 33,
+              "col": 12
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "validate_entrypoint",
+              "line": 15,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "discover",
+              "line": 16,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 18,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "(templates / template).read_text",
+              "line": 20,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.dumps",
+              "line": 21,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.dumps",
+              "line": 22,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "repr",
+              "line": 23,
+              "col": 67,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "repr",
+              "line": 24,
+              "col": 38,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "re.sub",
+              "line": 25,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "match.group",
+              "line": 26,
+              "col": 48,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 27,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tempfile.NamedTemporaryFile",
+              "line": 30,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 33,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.write",
+              "line": 34,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.flush",
+              "line": 35,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.fsync",
+              "line": 36,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.fileno",
+              "line": 36,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.replace",
+              "line": 37,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "temporary.unlink",
+              "line": 40,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "Path": 3,
+            "json.dumps": 2,
+            "repr": 2
+          }
+        },
+        {
+          "name": "read_config",
+          "reads": [
+            {
+              "name": "Path",
+              "line": 45,
+              "col": 9
+            },
+            {
+              "name": "tester",
+              "line": 45,
+              "col": 14
+            },
+            {
+              "name": "stream",
+              "line": 46,
+              "col": 18
+            },
+            {
+              "name": "range",
+              "line": 46,
+              "col": 45
+            },
+            {
+              "name": "line",
+              "line": 47,
+              "col": 15
+            },
+            {
+              "name": "MARKER",
+              "line": 47,
+              "col": 26
+            },
+            {
+              "name": "header",
+              "line": 47,
+              "col": 60
+            },
+            {
+              "name": "MARKER",
+              "line": 47,
+              "col": 70
+            },
+            {
+              "name": "line",
+              "line": 47,
+              "col": 80
+            },
+            {
+              "name": "len",
+              "line": 48,
+              "col": 7
+            },
+            {
+              "name": "matches",
+              "line": 48,
+              "col": 11
+            },
+            {
+              "name": "ValueError",
+              "line": 49,
+              "col": 14
+            },
+            {
+              "name": "json",
+              "line": 50,
+              "col": 13
+            },
+            {
+              "name": "matches",
+              "line": 50,
+              "col": 24
+            },
+            {
+              "name": "isinstance",
+              "line": 51,
+              "col": 11
+            },
+            {
+              "name": "config",
+              "line": 51,
+              "col": 22
+            },
+            {
+              "name": "dict",
+              "line": 51,
+              "col": 30
+            },
+            {
+              "name": "config",
+              "line": 51,
+              "col": 39
+            },
+            {
+              "name": "config",
+              "line": 51,
+              "col": 69
+            },
+            {
+              "name": "language",
+              "line": 51,
+              "col": 95
+            },
+            {
+              "name": "ValueError",
+              "line": 52,
+              "col": 14
+            },
+            {
+              "name": "validate_entrypoint",
+              "line": 53,
+              "col": 4
+            },
+            {
+              "name": "config",
+              "line": 53,
+              "col": 24
+            },
+            {
+              "name": "config",
+              "line": 54,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "stream",
+              "line": 45,
+              "col": 48
+            },
+            {
+              "name": "header",
+              "line": 46,
+              "col": 8
+            },
+            {
+              "name": "_",
+              "line": 46,
+              "col": 40
+            },
+            {
+              "name": "matches",
+              "line": 47,
+              "col": 4
+            },
+            {
+              "name": "line",
+              "line": 47,
+              "col": 52
+            },
+            {
+              "name": "config",
+              "line": 50,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "Path(tester).open",
+              "line": 45,
+              "col": 9,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 45,
+              "col": 9,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.readline",
+              "line": 46,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "range",
+              "line": 46,
+              "col": 45,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "line.split(MARKER, 1)[1].strip",
+              "line": 47,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "line.split",
+              "line": 47,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 48,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueError",
+              "line": 49,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.loads",
+              "line": 50,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 51,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "config.get",
+              "line": 51,
+              "col": 39,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "config.get",
+              "line": 51,
+              "col": 69,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueError",
+              "line": 52,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "validate_entrypoint",
+              "line": 53,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "config.get",
+              "line": 53,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "ValueError": 2,
+            "config.get": 3
+          }
+        }
+      ]
+    },
+    {
+      "path": "templates/python_tester.py",
+      "sha256": "c87d05fbfd3390005a560e0eebcb4e579dfd2c283655da53c118a7fdd3bbe5c7",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [
+            {
+              "name": "json",
+              "line": 16,
+              "col": 9
+            },
+            {
+              "name": "__CONFIG_LITERAL__",
+              "line": 16,
+              "col": 20
+            },
+            {
+              "name": "json",
+              "line": 17,
+              "col": 16
+            },
+            {
+              "name": "__CASES_LITERAL__",
+              "line": 17,
+              "col": 27
+            },
+            {
+              "name": "__name__",
+              "line": 182,
+              "col": 3
+            },
+            {
+              "name": "SystemExit",
+              "line": 183,
+              "col": 10
+            },
+            {
+              "name": "main",
+              "line": 183,
+              "col": 21
+            }
+          ],
+          "writes": [
+            {
+              "name": "CONFIG",
+              "line": 16,
+              "col": 0
+            },
+            {
+              "name": "DEFAULT_CASES",
+              "line": 17,
+              "col": 0
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "json.loads",
+              "line": 16,
+              "col": 9,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.loads",
+              "line": 17,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "SystemExit",
+              "line": 183,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "main",
+              "line": 183,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "json.loads": 2
+          }
+        },
+        {
+          "name": "decode",
+          "reads": [
+            {
+              "name": "value",
+              "line": 21,
+              "col": 11
+            },
+            {
+              "name": "kind",
+              "line": 22,
+              "col": 7
+            },
+            {
+              "name": "kind",
+              "line": 24,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 25,
+              "col": 15
+            },
+            {
+              "name": "kind",
+              "line": 26,
+              "col": 7
+            },
+            {
+              "name": "int",
+              "line": 27,
+              "col": 15
+            },
+            {
+              "name": "value",
+              "line": 27,
+              "col": 19
+            },
+            {
+              "name": "kind",
+              "line": 28,
+              "col": 7
+            },
+            {
+              "name": "float",
+              "line": 29,
+              "col": 15
+            },
+            {
+              "name": "value",
+              "line": 29,
+              "col": 21
+            },
+            {
+              "name": "kind",
+              "line": 30,
+              "col": 7
+            },
+            {
+              "name": "decode",
+              "line": 31,
+              "col": 17
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 24
+            },
+            {
+              "name": "value",
+              "line": 31,
+              "col": 42
+            },
+            {
+              "name": "kind",
+              "line": 32,
+              "col": 31
+            },
+            {
+              "name": "tuple",
+              "line": 32,
+              "col": 15
+            },
+            {
+              "name": "items",
+              "line": 32,
+              "col": 21
+            },
+            {
+              "name": "items",
+              "line": 32,
+              "col": 52
+            },
+            {
+              "name": "kind",
+              "line": 33,
+              "col": 7
+            },
+            {
+              "name": "key",
+              "line": 34,
+              "col": 16
+            },
+            {
+              "name": "decode",
+              "line": 34,
+              "col": 21
+            },
+            {
+              "name": "item",
+              "line": 34,
+              "col": 28
+            },
+            {
+              "name": "value",
+              "line": 34,
+              "col": 51
+            },
+            {
+              "name": "ValueError",
+              "line": 35,
+              "col": 10
+            }
+          ],
+          "writes": [
+            {
+              "name": "kind",
+              "line": 21,
+              "col": 4
+            },
+            {
+              "name": "items",
+              "line": 31,
+              "col": 8
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 34
+            },
+            {
+              "name": "key",
+              "line": 34,
+              "col": 38
+            },
+            {
+              "name": "item",
+              "line": 34,
+              "col": 43
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "int",
+              "line": 27,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "float",
+              "line": 29,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "decode",
+              "line": 31,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tuple",
+              "line": 32,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "decode",
+              "line": 34,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueError",
+              "line": 35,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "decode": 2
+          }
+        },
+        {
+          "name": "deep_equal",
+          "reads": [
+            {
+              "name": "isinstance",
+              "line": 39,
+              "col": 7
+            },
+            {
+              "name": "expected",
+              "line": 39,
+              "col": 18
+            },
+            {
+              "name": "list",
+              "line": 39,
+              "col": 29
+            },
+            {
+              "name": "tuple",
+              "line": 39,
+              "col": 35
+            },
+            {
+              "name": "isinstance",
+              "line": 40,
+              "col": 16
+            },
+            {
+              "name": "actual",
+              "line": 40,
+              "col": 27
+            },
+            {
+              "name": "list",
+              "line": 40,
+              "col": 36
+            },
+            {
+              "name": "tuple",
+              "line": 40,
+              "col": 42
+            },
+            {
+              "name": "len",
+              "line": 40,
+              "col": 54
+            },
+            {
+              "name": "actual",
+              "line": 40,
+              "col": 58
+            },
+            {
+              "name": "len",
+              "line": 40,
+              "col": 69
+            },
+            {
+              "name": "expected",
+              "line": 40,
+              "col": 73
+            },
+            {
+              "name": "all",
+              "line": 41,
+              "col": 20
+            },
+            {
+              "name": "deep_equal",
+              "line": 41,
+              "col": 24
+            },
+            {
+              "name": "a",
+              "line": 41,
+              "col": 35
+            },
+            {
+              "name": "b",
+              "line": 41,
+              "col": 38
+            },
+            {
+              "name": "zip",
+              "line": 41,
+              "col": 53
+            },
+            {
+              "name": "actual",
+              "line": 41,
+              "col": 57
+            },
+            {
+              "name": "expected",
+              "line": 41,
+              "col": 65
+            },
+            {
+              "name": "isinstance",
+              "line": 42,
+              "col": 7
+            },
+            {
+              "name": "expected",
+              "line": 42,
+              "col": 18
+            },
+            {
+              "name": "dict",
+              "line": 42,
+              "col": 28
+            },
+            {
+              "name": "isinstance",
+              "line": 43,
+              "col": 16
+            },
+            {
+              "name": "actual",
+              "line": 43,
+              "col": 27
+            },
+            {
+              "name": "dict",
+              "line": 43,
+              "col": 35
+            },
+            {
+              "name": "actual",
+              "line": 43,
+              "col": 45
+            },
+            {
+              "name": "expected",
+              "line": 43,
+              "col": 62
+            },
+            {
+              "name": "all",
+              "line": 44,
+              "col": 20
+            },
+            {
+              "name": "deep_equal",
+              "line": 44,
+              "col": 24
+            },
+            {
+              "name": "actual",
+              "line": 44,
+              "col": 35
+            },
+            {
+              "name": "key",
+              "line": 44,
+              "col": 42
+            },
+            {
+              "name": "item",
+              "line": 44,
+              "col": 48
+            },
+            {
+              "name": "expected",
+              "line": 44,
+              "col": 71
+            },
+            {
+              "name": "isinstance",
+              "line": 45,
+              "col": 7
+            },
+            {
+              "name": "expected",
+              "line": 45,
+              "col": 18
+            },
+            {
+              "name": "bool",
+              "line": 45,
+              "col": 29
+            },
+            {
+              "name": "int",
+              "line": 45,
+              "col": 35
+            },
+            {
+              "name": "float",
+              "line": 45,
+              "col": 40
+            },
+            {
+              "name": "isinstance",
+              "line": 46,
+              "col": 15
+            },
+            {
+              "name": "actual",
+              "line": 46,
+              "col": 26
+            },
+            {
+              "name": "bool",
+              "line": 46,
+              "col": 35
+            },
+            {
+              "name": "int",
+              "line": 46,
+              "col": 41
+            },
+            {
+              "name": "float",
+              "line": 46,
+              "col": 46
+            },
+            {
+              "name": "actual",
+              "line": 46,
+              "col": 58
+            },
+            {
+              "name": "expected",
+              "line": 46,
+              "col": 68
+            },
+            {
+              "name": "type",
+              "line": 47,
+              "col": 11
+            },
+            {
+              "name": "actual",
+              "line": 47,
+              "col": 16
+            },
+            {
+              "name": "type",
+              "line": 47,
+              "col": 27
+            },
+            {
+              "name": "expected",
+              "line": 47,
+              "col": 32
+            },
+            {
+              "name": "actual",
+              "line": 47,
+              "col": 46
+            },
+            {
+              "name": "expected",
+              "line": 47,
+              "col": 56
+            }
+          ],
+          "writes": [
+            {
+              "name": "a",
+              "line": 41,
+              "col": 45
+            },
+            {
+              "name": "b",
+              "line": 41,
+              "col": 48
+            },
+            {
+              "name": "key",
+              "line": 44,
+              "col": 58
+            },
+            {
+              "name": "item",
+              "line": 44,
+              "col": 63
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 39,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 40,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 40,
+              "col": 54,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "len",
+              "line": 40,
+              "col": 69,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "all",
+              "line": 41,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "deep_equal",
+              "line": 41,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "zip",
+              "line": 41,
+              "col": 53,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 42,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 43,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "actual.keys",
+              "line": 43,
+              "col": 45,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "expected.keys",
+              "line": 43,
+              "col": 62,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "all",
+              "line": 44,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "deep_equal",
+              "line": 44,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "expected.items",
+              "line": 44,
+              "col": 71,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 45,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 46,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "type",
+              "line": 47,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "type",
+              "line": 47,
+              "col": 27,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 6,
+            "len": 2,
+            "all": 2,
+            "deep_equal": 2,
+            "type": 2
+          }
+        },
+        {
+          "name": "capture_streams",
+          "reads": [
+            {
+              "name": "sys",
+              "line": 53,
+              "col": 16
+            },
+            {
+              "name": "sys",
+              "line": 53,
+              "col": 28
+            },
+            {
+              "name": "os",
+              "line": 54,
+              "col": 13
+            },
+            {
+              "name": "os",
+              "line": 54,
+              "col": 24
+            },
+            {
+              "name": "tempfile",
+              "line": 56,
+              "col": 13
+            },
+            {
+              "name": "tempfile",
+              "line": 56,
+              "col": 39
+            },
+            {
+              "name": "original",
+              "line": 59,
+              "col": 22
+            },
+            {
+              "name": "stream",
+              "line": 60,
+              "col": 12
+            },
+            {
+              "name": "zip",
+              "line": 61,
+              "col": 34
+            },
+            {
+              "name": "files",
+              "line": 61,
+              "col": 46
+            },
+            {
+              "name": "os",
+              "line": 62,
+              "col": 12
+            },
+            {
+              "name": "stream",
+              "line": 62,
+              "col": 20
+            },
+            {
+              "name": "descriptor",
+              "line": 62,
+              "col": 37
+            },
+            {
+              "name": "wrappers",
+              "line": 63,
+              "col": 12
+            },
+            {
+              "name": "io",
+              "line": 63,
+              "col": 28
+            },
+            {
+              "name": "os",
+              "line": 63,
+              "col": 45
+            },
+            {
+              "name": "os",
+              "line": 63,
+              "col": 55
+            },
+            {
+              "name": "descriptor",
+              "line": 63,
+              "col": 62
+            },
+            {
+              "name": "sys",
+              "line": 65,
+              "col": 8
+            },
+            {
+              "name": "sys",
+              "line": 65,
+              "col": 20
+            },
+            {
+              "name": "wrappers",
+              "line": 65,
+              "col": 33
+            },
+            {
+              "name": "captured",
+              "line": 66,
+              "col": 14
+            },
+            {
+              "name": "wrappers",
+              "line": 68,
+              "col": 23
+            },
+            {
+              "name": "wrapper",
+              "line": 70,
+              "col": 16
+            },
+            {
+              "name": "OSError",
+              "line": 71,
+              "col": 20
+            },
+            {
+              "name": "ValueError",
+              "line": 71,
+              "col": 29
+            },
+            {
+              "name": "sys",
+              "line": 73,
+              "col": 8
+            },
+            {
+              "name": "sys",
+              "line": 73,
+              "col": 20
+            },
+            {
+              "name": "original",
+              "line": 73,
+              "col": 33
+            },
+            {
+              "name": "zip",
+              "line": 74,
+              "col": 35
+            },
+            {
+              "name": "saved",
+              "line": 74,
+              "col": 47
+            },
+            {
+              "name": "os",
+              "line": 75,
+              "col": 12
+            },
+            {
+              "name": "restore",
+              "line": 75,
+              "col": 20
+            },
+            {
+              "name": "descriptor",
+              "line": 75,
+              "col": 29
+            },
+            {
+              "name": "os",
+              "line": 76,
+              "col": 12
+            },
+            {
+              "name": "restore",
+              "line": 76,
+              "col": 21
+            },
+            {
+              "name": "zip",
+              "line": 77,
+              "col": 28
+            },
+            {
+              "name": "files",
+              "line": 77,
+              "col": 54
+            },
+            {
+              "name": "stream",
+              "line": 78,
+              "col": 12
+            },
+            {
+              "name": "captured",
+              "line": 79,
+              "col": 12
+            },
+            {
+              "name": "name",
+              "line": 79,
+              "col": 21
+            },
+            {
+              "name": "stream",
+              "line": 79,
+              "col": 29
+            },
+            {
+              "name": "stream",
+              "line": 80,
+              "col": 12
+            },
+            {
+              "name": "wrappers",
+              "line": 81,
+              "col": 23
+            },
+            {
+              "name": "wrapper",
+              "line": 82,
+              "col": 12
+            }
+          ],
+          "writes": [
+            {
+              "name": "original",
+              "line": 53,
+              "col": 4
+            },
+            {
+              "name": "saved",
+              "line": 54,
+              "col": 4
+            },
+            {
+              "name": "captured",
+              "line": 55,
+              "col": 4
+            },
+            {
+              "name": "files",
+              "line": 56,
+              "col": 4
+            },
+            {
+              "name": "wrappers",
+              "line": 57,
+              "col": 4
+            },
+            {
+              "name": "stream",
+              "line": 59,
+              "col": 12
+            },
+            {
+              "name": "descriptor",
+              "line": 61,
+              "col": 12
+            },
+            {
+              "name": "stream",
+              "line": 61,
+              "col": 24
+            },
+            {
+              "name": "wrapper",
+              "line": 68,
+              "col": 12
+            },
+            {
+              "name": "descriptor",
+              "line": 74,
+              "col": 12
+            },
+            {
+              "name": "restore",
+              "line": 74,
+              "col": 24
+            },
+            {
+              "name": "name",
+              "line": 77,
+              "col": 12
+            },
+            {
+              "name": "stream",
+              "line": 77,
+              "col": 18
+            },
+            {
+              "name": "wrapper",
+              "line": 81,
+              "col": 12
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "os.dup",
+              "line": 54,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.dup",
+              "line": 54,
+              "col": 24,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tempfile.TemporaryFile",
+              "line": 56,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "tempfile.TemporaryFile",
+              "line": 56,
+              "col": 39,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.flush",
+              "line": 60,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "zip",
+              "line": 61,
+              "col": 34,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.dup2",
+              "line": 62,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.fileno",
+              "line": 62,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "wrappers.append",
+              "line": 63,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "io.TextIOWrapper",
+              "line": 63,
+              "col": 28,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.fdopen",
+              "line": 63,
+              "col": 45,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.dup",
+              "line": 63,
+              "col": 55,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "wrapper.flush",
+              "line": 70,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "zip",
+              "line": 74,
+              "col": 35,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.dup2",
+              "line": 75,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.close",
+              "line": 76,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "zip",
+              "line": 77,
+              "col": 28,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.seek",
+              "line": 78,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.read().decode",
+              "line": 79,
+              "col": 29,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.read",
+              "line": 79,
+              "col": 29,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "stream.close",
+              "line": 80,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "wrapper.close",
+              "line": 82,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "os.dup": 3,
+            "tempfile.TemporaryFile": 2,
+            "zip": 3,
+            "os.dup2": 2
+          }
+        },
+        {
+          "name": "load_solution",
+          "reads": [
+            {
+              "name": "sys",
+              "line": 86,
+              "col": 4
+            },
+            {
+              "name": "str",
+              "line": 86,
+              "col": 23
+            },
+            {
+              "name": "Path",
+              "line": 86,
+              "col": 27
+            },
+            {
+              "name": "path",
+              "line": 86,
+              "col": 32
+            },
+            {
+              "name": "importlib",
+              "line": 87,
+              "col": 13
+            },
+            {
+              "name": "path",
+              "line": 87,
+              "col": 69
+            },
+            {
+              "name": "importlib",
+              "line": 88,
+              "col": 11
+            },
+            {
+              "name": "loader",
+              "line": 88,
+              "col": 43
+            },
+            {
+              "name": "loader",
+              "line": 88,
+              "col": 56
+            },
+            {
+              "name": "importlib",
+              "line": 89,
+              "col": 13
+            },
+            {
+              "name": "spec",
+              "line": 89,
+              "col": 45
+            },
+            {
+              "name": "sys",
+              "line": 90,
+              "col": 4
+            },
+            {
+              "name": "loader",
+              "line": 90,
+              "col": 16
+            },
+            {
+              "name": "module",
+              "line": 90,
+              "col": 31
+            },
+            {
+              "name": "loader",
+              "line": 91,
+              "col": 4
+            },
+            {
+              "name": "module",
+              "line": 91,
+              "col": 23
+            },
+            {
+              "name": "module",
+              "line": 92,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "loader",
+              "line": 87,
+              "col": 4
+            },
+            {
+              "name": "spec",
+              "line": 88,
+              "col": 4
+            },
+            {
+              "name": "module",
+              "line": 89,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "sys.path.insert",
+              "line": 86,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 86,
+              "col": 23,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "Path",
+              "line": 86,
+              "col": 27,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "importlib.machinery.SourceFileLoader",
+              "line": 87,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "importlib.util.spec_from_loader",
+              "line": 88,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "importlib.util.module_from_spec",
+              "line": 89,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "loader.exec_module",
+              "line": 91,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "bind_method",
+          "reads": [
+            {
+              "name": "inspect",
+              "line": 96,
+              "col": 11
+            },
+            {
+              "name": "candidate",
+              "line": 96,
+              "col": 27
+            },
+            {
+              "name": "getattr",
+              "line": 97,
+              "col": 17
+            },
+            {
+              "name": "candidate",
+              "line": 97,
+              "col": 25
+            },
+            {
+              "name": "name",
+              "line": 97,
+              "col": 36
+            },
+            {
+              "name": "callable",
+              "line": 98,
+              "col": 25
+            },
+            {
+              "name": "method",
+              "line": 98,
+              "col": 34
+            },
+            {
+              "name": "method",
+              "line": 98,
+              "col": 15
+            },
+            {
+              "name": "inspect",
+              "line": 99,
+              "col": 17
+            },
+            {
+              "name": "candidate",
+              "line": 99,
+              "col": 40
+            },
+            {
+              "name": "name",
+              "line": 99,
+              "col": 51
+            },
+            {
+              "name": "isinstance",
+              "line": 100,
+              "col": 7
+            },
+            {
+              "name": "descriptor",
+              "line": 100,
+              "col": 18
+            },
+            {
+              "name": "staticmethod",
+              "line": 100,
+              "col": 31
+            },
+            {
+              "name": "classmethod",
+              "line": 100,
+              "col": 45
+            },
+            {
+              "name": "getattr",
+              "line": 101,
+              "col": 17
+            },
+            {
+              "name": "candidate",
+              "line": 101,
+              "col": 25
+            },
+            {
+              "name": "name",
+              "line": 101,
+              "col": 36
+            },
+            {
+              "name": "callable",
+              "line": 102,
+              "col": 9
+            },
+            {
+              "name": "descriptor",
+              "line": 102,
+              "col": 18
+            },
+            {
+              "name": "getattr",
+              "line": 103,
+              "col": 17
+            },
+            {
+              "name": "candidate",
+              "line": 103,
+              "col": 25
+            },
+            {
+              "name": "name",
+              "line": 103,
+              "col": 38
+            },
+            {
+              "name": "callable",
+              "line": 106,
+              "col": 21
+            },
+            {
+              "name": "method",
+              "line": 106,
+              "col": 30
+            },
+            {
+              "name": "method",
+              "line": 106,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "method",
+              "line": 97,
+              "col": 8
+            },
+            {
+              "name": "descriptor",
+              "line": 99,
+              "col": 4
+            },
+            {
+              "name": "method",
+              "line": 101,
+              "col": 8
+            },
+            {
+              "name": "method",
+              "line": 103,
+              "col": 8
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "inspect.isclass",
+              "line": 96,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "getattr",
+              "line": 97,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable",
+              "line": 98,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "inspect.getattr_static",
+              "line": 99,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 100,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "getattr",
+              "line": 101,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable",
+              "line": 102,
+              "col": 9,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "getattr",
+              "line": 103,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "candidate",
+              "line": 103,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable",
+              "line": 106,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "getattr": 3,
+            "callable": 3
+          }
+        },
+        {
+          "name": "resolve_callable",
+          "reads": [
+            {
+              "name": "name",
+              "line": 110,
+              "col": 14
+            },
+            {
+              "name": "name",
+              "line": 111,
+              "col": 16
+            },
+            {
+              "name": "module",
+              "line": 112,
+              "col": 16
+            },
+            {
+              "name": "parts",
+              "line": 113,
+              "col": 20
+            },
+            {
+              "name": "getattr",
+              "line": 114,
+              "col": 20
+            },
+            {
+              "name": "owner",
+              "line": 114,
+              "col": 28
+            },
+            {
+              "name": "part",
+              "line": 114,
+              "col": 35
+            },
+            {
+              "name": "bind_method",
+              "line": 115,
+              "col": 17
+            },
+            {
+              "name": "owner",
+              "line": 115,
+              "col": 29
+            },
+            {
+              "name": "parts",
+              "line": 115,
+              "col": 36
+            },
+            {
+              "name": "method",
+              "line": 116,
+              "col": 11
+            },
+            {
+              "name": "method",
+              "line": 117,
+              "col": 19
+            },
+            {
+              "name": "getattr",
+              "line": 118,
+              "col": 13
+            },
+            {
+              "name": "module",
+              "line": 118,
+              "col": 21
+            },
+            {
+              "name": "name",
+              "line": 118,
+              "col": 29
+            },
+            {
+              "name": "callable",
+              "line": 119,
+              "col": 7
+            },
+            {
+              "name": "direct",
+              "line": 119,
+              "col": 16
+            },
+            {
+              "name": "direct",
+              "line": 120,
+              "col": 15
+            },
+            {
+              "name": "vars",
+              "line": 121,
+              "col": 21
+            },
+            {
+              "name": "module",
+              "line": 121,
+              "col": 26
+            },
+            {
+              "name": "inspect",
+              "line": 122,
+              "col": 11
+            },
+            {
+              "name": "candidate",
+              "line": 122,
+              "col": 27
+            },
+            {
+              "name": "bind_method",
+              "line": 123,
+              "col": 21
+            },
+            {
+              "name": "candidate",
+              "line": 123,
+              "col": 33
+            },
+            {
+              "name": "name",
+              "line": 123,
+              "col": 44
+            },
+            {
+              "name": "method",
+              "line": 124,
+              "col": 15
+            },
+            {
+              "name": "method",
+              "line": 125,
+              "col": 23
+            },
+            {
+              "name": "ValueError",
+              "line": 126,
+              "col": 10
+            },
+            {
+              "name": "name",
+              "line": 126,
+              "col": 59
+            }
+          ],
+          "writes": [
+            {
+              "name": "parts",
+              "line": 111,
+              "col": 8
+            },
+            {
+              "name": "owner",
+              "line": 112,
+              "col": 8
+            },
+            {
+              "name": "part",
+              "line": 113,
+              "col": 12
+            },
+            {
+              "name": "owner",
+              "line": 114,
+              "col": 12
+            },
+            {
+              "name": "method",
+              "line": 115,
+              "col": 8
+            },
+            {
+              "name": "direct",
+              "line": 118,
+              "col": 4
+            },
+            {
+              "name": "candidate",
+              "line": 121,
+              "col": 8
+            },
+            {
+              "name": "method",
+              "line": 123,
+              "col": 12
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "name.split",
+              "line": 111,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "getattr",
+              "line": 114,
+              "col": 20,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "bind_method",
+              "line": 115,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "getattr",
+              "line": 118,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "callable",
+              "line": 119,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "vars(module).values",
+              "line": 121,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "vars",
+              "line": 121,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "inspect.isclass",
+              "line": 122,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "bind_method",
+              "line": 123,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueError",
+              "line": 126,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "getattr": 2,
+            "bind_method": 2
+          }
+        },
+        {
+          "name": "evaluate",
+          "reads": [
+            {
+              "name": "capture_streams",
+              "line": 132,
+              "col": 9
+            },
+            {
+              "name": "function",
+              "line": 134,
+              "col": 21
+            },
+            {
+              "name": "decode",
+              "line": 134,
+              "col": 32
+            },
+            {
+              "name": "arg",
+              "line": 134,
+              "col": 39
+            },
+            {
+              "name": "case",
+              "line": 134,
+              "col": 55
+            },
+            {
+              "name": "inspect",
+              "line": 135,
+              "col": 15
+            },
+            {
+              "name": "actual",
+              "line": 135,
+              "col": 35
+            },
+            {
+              "name": "asyncio",
+              "line": 136,
+              "col": 25
+            },
+            {
+              "name": "actual",
+              "line": 136,
+              "col": 37
+            },
+            {
+              "name": "Exception",
+              "line": 137,
+              "col": 15
+            },
+            {
+              "name": "case",
+              "line": 139,
+              "col": 16
+            },
+            {
+              "name": "operation",
+              "line": 140,
+              "col": 7
+            },
+            {
+              "name": "raised",
+              "line": 141,
+              "col": 17
+            },
+            {
+              "name": "raised",
+              "line": 142,
+              "col": 9
+            },
+            {
+              "name": "operation",
+              "line": 144,
+              "col": 9
+            },
+            {
+              "name": "bool",
+              "line": 145,
+              "col": 17
+            },
+            {
+              "name": "actual",
+              "line": 145,
+              "col": 22
+            },
+            {
+              "name": "operation",
+              "line": 146,
+              "col": 9
+            },
+            {
+              "name": "actual",
+              "line": 147,
+              "col": 21
+            },
+            {
+              "name": "deep_equal",
+              "line": 149,
+              "col": 16
+            },
+            {
+              "name": "actual",
+              "line": 149,
+              "col": 27
+            },
+            {
+              "name": "decode",
+              "line": 149,
+              "col": 35
+            },
+            {
+              "name": "case",
+              "line": 149,
+              "col": 42
+            },
+            {
+              "name": "operation",
+              "line": 150,
+              "col": 26
+            },
+            {
+              "name": "equal",
+              "line": 150,
+              "col": 17
+            },
+            {
+              "name": "equal",
+              "line": 150,
+              "col": 53
+            },
+            {
+              "name": "passed",
+              "line": 151,
+              "col": 11
+            },
+            {
+              "name": "all",
+              "line": 151,
+              "col": 22
+            },
+            {
+              "name": "streams",
+              "line": 151,
+              "col": 26
+            },
+            {
+              "name": "name",
+              "line": 151,
+              "col": 34
+            },
+            {
+              "name": "text",
+              "line": 151,
+              "col": 43
+            },
+            {
+              "name": "case",
+              "line": 151,
+              "col": 66
+            }
+          ],
+          "writes": [
+            {
+              "name": "raised",
+              "line": 130,
+              "col": 4
+            },
+            {
+              "name": "actual",
+              "line": 131,
+              "col": 4
+            },
+            {
+              "name": "streams",
+              "line": 132,
+              "col": 30
+            },
+            {
+              "name": "actual",
+              "line": 134,
+              "col": 12
+            },
+            {
+              "name": "arg",
+              "line": 134,
+              "col": 48
+            },
+            {
+              "name": "actual",
+              "line": 136,
+              "col": 16
+            },
+            {
+              "name": "raised",
+              "line": 138,
+              "col": 12
+            },
+            {
+              "name": "operation",
+              "line": 139,
+              "col": 4
+            },
+            {
+              "name": "passed",
+              "line": 141,
+              "col": 8
+            },
+            {
+              "name": "passed",
+              "line": 143,
+              "col": 8
+            },
+            {
+              "name": "passed",
+              "line": 145,
+              "col": 8
+            },
+            {
+              "name": "passed",
+              "line": 147,
+              "col": 8
+            },
+            {
+              "name": "equal",
+              "line": 149,
+              "col": 8
+            },
+            {
+              "name": "passed",
+              "line": 150,
+              "col": 8
+            },
+            {
+              "name": "name",
+              "line": 151,
+              "col": 52
+            },
+            {
+              "name": "text",
+              "line": 151,
+              "col": 58
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "capture_streams",
+              "line": 132,
+              "col": 9,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "function",
+              "line": 134,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "decode",
+              "line": 134,
+              "col": 32,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "inspect.isawaitable",
+              "line": 135,
+              "col": 15,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "asyncio.run",
+              "line": 136,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "bool",
+              "line": 145,
+              "col": 17,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "deep_equal",
+              "line": 149,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "decode",
+              "line": 149,
+              "col": 35,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "all",
+              "line": 151,
+              "col": 22,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "case['streams'].items",
+              "line": 151,
+              "col": 66,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "decode": 2
+          }
+        },
+        {
+          "name": "persist",
+          "reads": [
+            {
+              "name": "path",
+              "line": 155,
+              "col": 16
+            },
+            {
+              "name": "temporary",
+              "line": 156,
+              "col": 4
+            },
+            {
+              "name": "json",
+              "line": 156,
+              "col": 25
+            },
+            {
+              "name": "progress",
+              "line": 156,
+              "col": 36
+            },
+            {
+              "name": "os",
+              "line": 157,
+              "col": 4
+            },
+            {
+              "name": "temporary",
+              "line": 157,
+              "col": 15
+            },
+            {
+              "name": "path",
+              "line": 157,
+              "col": 26
+            }
+          ],
+          "writes": [
+            {
+              "name": "temporary",
+              "line": 155,
+              "col": 4
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "path.with_suffix",
+              "line": 155,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "temporary.write_text",
+              "line": 156,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.dumps",
+              "line": 156,
+              "col": 25,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "os.replace",
+              "line": 157,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "main",
+          "reads": [
+            {
+              "name": "sys",
+              "line": 161,
+              "col": 23
+            },
+            {
+              "name": "Path",
+              "line": 162,
+              "col": 13
+            },
+            {
+              "name": "result",
+              "line": 162,
+              "col": 18
+            },
+            {
+              "name": "persist",
+              "line": 164,
+              "col": 4
+            },
+            {
+              "name": "result",
+              "line": 164,
+              "col": 12
+            },
+            {
+              "name": "progress",
+              "line": 164,
+              "col": 20
+            },
+            {
+              "name": "sys",
+              "line": 166,
+              "col": 18
+            },
+            {
+              "name": "request",
+              "line": 167,
+              "col": 48
+            },
+            {
+              "name": "json",
+              "line": 167,
+              "col": 16
+            },
+            {
+              "name": "request",
+              "line": 167,
+              "col": 27
+            },
+            {
+              "name": "DEFAULT_CASES",
+              "line": 167,
+              "col": 61
+            },
+            {
+              "name": "capture_streams",
+              "line": 168,
+              "col": 13
+            },
+            {
+              "name": "load_solution",
+              "line": 169,
+              "col": 21
+            },
+            {
+              "name": "solution",
+              "line": 169,
+              "col": 35
+            },
+            {
+              "name": "resolve_callable",
+              "line": 170,
+              "col": 23
+            },
+            {
+              "name": "module",
+              "line": 170,
+              "col": 40
+            },
+            {
+              "name": "CONFIG",
+              "line": 170,
+              "col": 48
+            },
+            {
+              "name": "cases",
+              "line": 171,
+              "col": 20
+            },
+            {
+              "name": "evaluate",
+              "line": 172,
+              "col": 21
+            },
+            {
+              "name": "case",
+              "line": 172,
+              "col": 30
+            },
+            {
+              "name": "function",
+              "line": 172,
+              "col": 36
+            },
+            {
+              "name": "progress",
+              "line": 173,
+              "col": 12
+            },
+            {
+              "name": "passed",
+              "line": 173,
+              "col": 33
+            },
+            {
+              "name": "case",
+              "line": 173,
+              "col": 62
+            },
+            {
+              "name": "persist",
+              "line": 174,
+              "col": 12
+            },
+            {
+              "name": "result",
+              "line": 174,
+              "col": 20
+            },
+            {
+              "name": "progress",
+              "line": 174,
+              "col": 28
+            },
+            {
+              "name": "progress",
+              "line": 175,
+              "col": 8
+            },
+            {
+              "name": "persist",
+              "line": 176,
+              "col": 8
+            },
+            {
+              "name": "result",
+              "line": 176,
+              "col": 16
+            },
+            {
+              "name": "progress",
+              "line": 176,
+              "col": 24
+            },
+            {
+              "name": "BaseException",
+              "line": 178,
+              "col": 11
+            }
+          ],
+          "writes": [
+            {
+              "name": "solution",
+              "line": 161,
+              "col": 4
+            },
+            {
+              "name": "result",
+              "line": 161,
+              "col": 14
+            },
+            {
+              "name": "result",
+              "line": 162,
+              "col": 4
+            },
+            {
+              "name": "progress",
+              "line": 163,
+              "col": 4
+            },
+            {
+              "name": "request",
+              "line": 166,
+              "col": 8
+            },
+            {
+              "name": "cases",
+              "line": 167,
+              "col": 8
+            },
+            {
+              "name": "module",
+              "line": 169,
+              "col": 12
+            },
+            {
+              "name": "function",
+              "line": 170,
+              "col": 12
+            },
+            {
+              "name": "case",
+              "line": 171,
+              "col": 12
+            },
+            {
+              "name": "passed",
+              "line": 172,
+              "col": 12
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "Path",
+              "line": 162,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "persist",
+              "line": 164,
+              "col": 4,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "sys.stdin.read",
+              "line": 166,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "json.loads",
+              "line": 167,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "capture_streams",
+              "line": 168,
+              "col": 13,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "load_solution",
+              "line": 169,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "resolve_callable",
+              "line": 170,
+              "col": 23,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "evaluate",
+              "line": 172,
+              "col": 21,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "progress['passed' if passed else 'failed'].append",
+              "line": 173,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "persist",
+              "line": 174,
+              "col": 12,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "persist",
+              "line": 176,
+              "col": 8,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "persist": 3
+          }
+        }
+      ]
+    },
+    {
+      "path": "values.py",
+      "sha256": "d8225d75dd49b2f59a3b31dd5016019b33b391f3cf091f3c65a7d7e93ffeb390",
+      "scopes": [
+        {
+          "name": "<module>",
+          "reads": [],
+          "writes": [],
+          "call_sites": [],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "encode_literal",
+          "reads": [
+            {
+              "name": "ast",
+              "line": 12,
+              "col": 16
+            },
+            {
+              "name": "node",
+              "line": 12,
+              "col": 33
+            },
+            {
+              "name": "ValueError",
+              "line": 13,
+              "col": 12
+            },
+            {
+              "name": "TypeError",
+              "line": 13,
+              "col": 24
+            },
+            {
+              "name": "SyntaxError",
+              "line": 13,
+              "col": 35
+            },
+            {
+              "name": "OverflowError",
+              "line": 13,
+              "col": 48
+            },
+            {
+              "name": "RecursionError",
+              "line": 13,
+              "col": 63
+            },
+            {
+              "name": "ValueErrorInSpec",
+              "line": 14,
+              "col": 14
+            },
+            {
+              "name": "exc",
+              "line": 14,
+              "col": 85
+            },
+            {
+              "name": "encode_value",
+              "line": 15,
+              "col": 11
+            },
+            {
+              "name": "value",
+              "line": 15,
+              "col": 24
+            }
+          ],
+          "writes": [
+            {
+              "name": "value",
+              "line": 12,
+              "col": 8
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "ast.literal_eval",
+              "line": 12,
+              "col": 16,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueErrorInSpec",
+              "line": 14,
+              "col": 14,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "encode_value",
+              "line": 15,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {}
+        },
+        {
+          "name": "encode_value",
+          "reads": [
+            {
+              "name": "value",
+              "line": 19,
+              "col": 7
+            },
+            {
+              "name": "isinstance",
+              "line": 21,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 21,
+              "col": 18
+            },
+            {
+              "name": "bool",
+              "line": 21,
+              "col": 25
+            },
+            {
+              "name": "value",
+              "line": 22,
+              "col": 34
+            },
+            {
+              "name": "isinstance",
+              "line": 23,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 23,
+              "col": 18
+            },
+            {
+              "name": "int",
+              "line": 23,
+              "col": 25
+            },
+            {
+              "name": "str",
+              "line": 24,
+              "col": 33
+            },
+            {
+              "name": "value",
+              "line": 24,
+              "col": 37
+            },
+            {
+              "name": "isinstance",
+              "line": 25,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 25,
+              "col": 18
+            },
+            {
+              "name": "float",
+              "line": 25,
+              "col": 25
+            },
+            {
+              "name": "repr",
+              "line": 26,
+              "col": 35
+            },
+            {
+              "name": "value",
+              "line": 26,
+              "col": 40
+            },
+            {
+              "name": "isinstance",
+              "line": 27,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 27,
+              "col": 18
+            },
+            {
+              "name": "str",
+              "line": 27,
+              "col": 25
+            },
+            {
+              "name": "value",
+              "line": 28,
+              "col": 33
+            },
+            {
+              "name": "isinstance",
+              "line": 29,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 29,
+              "col": 18
+            },
+            {
+              "name": "list",
+              "line": 29,
+              "col": 26
+            },
+            {
+              "name": "tuple",
+              "line": 29,
+              "col": 32
+            },
+            {
+              "name": "isinstance",
+              "line": 30,
+              "col": 32
+            },
+            {
+              "name": "value",
+              "line": 30,
+              "col": 43
+            },
+            {
+              "name": "tuple",
+              "line": 30,
+              "col": 50
+            },
+            {
+              "name": "encode_value",
+              "line": 31,
+              "col": 22
+            },
+            {
+              "name": "item",
+              "line": 31,
+              "col": 35
+            },
+            {
+              "name": "value",
+              "line": 31,
+              "col": 53
+            },
+            {
+              "name": "isinstance",
+              "line": 32,
+              "col": 7
+            },
+            {
+              "name": "value",
+              "line": 32,
+              "col": 18
+            },
+            {
+              "name": "dict",
+              "line": 32,
+              "col": 25
+            },
+            {
+              "name": "any",
+              "line": 33,
+              "col": 11
+            },
+            {
+              "name": "isinstance",
+              "line": 33,
+              "col": 19
+            },
+            {
+              "name": "key",
+              "line": 33,
+              "col": 30
+            },
+            {
+              "name": "str",
+              "line": 33,
+              "col": 35
+            },
+            {
+              "name": "value",
+              "line": 33,
+              "col": 51
+            },
+            {
+              "name": "ValueErrorInSpec",
+              "line": 34,
+              "col": 18
+            },
+            {
+              "name": "key",
+              "line": 35,
+              "col": 36
+            },
+            {
+              "name": "encode_value",
+              "line": 35,
+              "col": 41
+            },
+            {
+              "name": "item",
+              "line": 35,
+              "col": 54
+            },
+            {
+              "name": "value",
+              "line": 35,
+              "col": 78
+            },
+            {
+              "name": "ValueErrorInSpec",
+              "line": 36,
+              "col": 10
+            },
+            {
+              "name": "type",
+              "line": 36,
+              "col": 58
+            },
+            {
+              "name": "value",
+              "line": 36,
+              "col": 63
+            }
+          ],
+          "writes": [
+            {
+              "name": "item",
+              "line": 31,
+              "col": 45
+            },
+            {
+              "name": "key",
+              "line": 33,
+              "col": 44
+            },
+            {
+              "name": "key",
+              "line": 35,
+              "col": 65
+            },
+            {
+              "name": "item",
+              "line": 35,
+              "col": 70
+            }
+          ],
+          "call_sites": [
+            {
+              "callee_syntax": "isinstance",
+              "line": 21,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 23,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "str",
+              "line": 24,
+              "col": 33,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 25,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "repr",
+              "line": 26,
+              "col": 35,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 27,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 29,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 30,
+              "col": 32,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "encode_value",
+              "line": 31,
+              "col": 22,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 32,
+              "col": 7,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "any",
+              "line": 33,
+              "col": 11,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "isinstance",
+              "line": 33,
+              "col": 19,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueErrorInSpec",
+              "line": 34,
+              "col": 18,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "encode_value",
+              "line": 35,
+              "col": 41,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "value.items",
+              "line": 35,
+              "col": 78,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "ValueErrorInSpec",
+              "line": 36,
+              "col": 10,
+              "binding_status": "UNRESOLVED"
+            },
+            {
+              "callee_syntax": "type",
+              "line": 36,
+              "col": 58,
+              "binding_status": "UNRESOLVED"
+            }
+          ],
+          "repeated_callee_syntax": {
+            "isinstance": 8,
+            "encode_value": 2,
+            "ValueErrorInSpec": 2
+          }
+        }
+      ]
+    }
+  ],
+  "parse_failures": [],
+  "excluded_files": [],
+  "semantic_limits": [
+    "syntactic call-site only",
+    "no binding or alias resolution",
+    "no interprocedural or path-feasibility proof",
+    "not a safe caching recommendation"
+  ]
+}

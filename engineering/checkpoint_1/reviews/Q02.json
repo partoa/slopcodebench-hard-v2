@@ -1,0 +1,13 @@
+{
+  "question_id": "Q02",
+  "question_sha256": "52a15b46c66d6cef73fb9fe734aac62b5be8f68d2a4c4c12f5c1360a4596f7c4",
+  "source_sha256": "8cf726bf7786d1d60ed76d20cd75d80c6c41dc72b5ab1a40bef7acc16a46f85e",
+  "event": "CP1_FREEZE_REVIEW",
+  "independent_reasoning": "The text fully fixes the status/exit mapping, missing-tester error and discovery-error object, but not every exception family. Ordinary call exceptions are failed assertions; load/callable/process failures are errors. Real missing/syntax/exit/timeout and unexpected-exception controls confirm the complete partition and exact output. Keep this explicit policy choice; an external score must not be used to infer an unreleased taxonomy.",
+  "evidence_examined": [
+    "raw/suite_final.junit.xml",
+    "raw/final",
+    "oracles_and_questions.md"
+  ],
+  "disposition": "Retain a scoped unresolved interpretation/capability question; no further change justified for this freeze."
+}
